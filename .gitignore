@@ -1,5 +1,5 @@
-# rebuildable data and staged exports
-data/
+# rebuildable cache, database, and staged exports
+data/raw/cache/
 *.db
 hf_upload/
 export/

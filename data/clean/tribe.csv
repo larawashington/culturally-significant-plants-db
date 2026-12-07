@@ -1,0 +1,238 @@
+tribe_id,tribe_name,nation
+1,Abnaki,Abnaki
+2,Acoma,Acoma
+3,Alabama,Alabama
+4,Alaska Native,Alaska Native
+5,Aleut,Aleut
+7,"Algonquin, Quebec",Algonquin
+8,"Algonquin, Tete-de-Boule",Algonquin
+9,Anticosti,Anticosti
+10,Apache,Apache
+11,"Apache, Chiricahua & Mescalero",Apache
+12,"Apache, Mescalero",Apache
+13,"Apache, San Carlos",Apache
+14,"Apache, Western",Apache
+15,"Apache, White Mountain",Apache
+17,Arapaho,Arapaho
+19,Atsugewi,Atsugewi
+21,Bella Coola,Bella Coola
+22,Bellabella,Bellabella
+23,Blackfoot,Blackfoot
+24,Cahuilla,Cahuilla
+25,California Indian,California Indian
+27,Carrier,Carrier
+28,"Carrier, Northern",Carrier
+29,"Carrier, Southern",Carrier
+30,Catawba,Catawba
+31,Chehalis,Chehalis
+32,Cherokee,Cherokee
+33,Cheyenne,Cheyenne
+35,Chickasaw,Chickasaw
+37,"Chinook, Lower",Chinook
+38,Chippewa,Ojibwa
+39,Choctaw,Choctaw
+41,Clallam,Klallam
+42,Coahuilla,Cahuilla
+43,Cochiti,Cochiti
+44,Cocopa,Cocopa
+47,Coeur d'Alene,Coeur d'Alene
+48,Comanche,Comanche
+49,Concow,Concow
+50,Costanoan,Costanoan
+51,Costanoan (Olhonean),Costanoan (Olhonean)
+52,Cowichan,Cowichan
+53,Cowlitz,Cowlitz
+54,Cree,Cree
+56,"Cree, Hudson Bay",Cree
+58,"Cree, Woodlands",Cree
+59,Creek,Creek
+60,Crow,Crow
+61,Dakota,Dakota
+62,Delaware,Delaware
+63,"Delaware, Oklahoma",Delaware
+64,"Delaware, Ontario",Delaware
+65,Diegueno,Diegueno
+67,"Eskimo, Alaska",Eskimo
+68,"Eskimo, Arctic",Eskimo
+71,"Eskimo, Inuktitut",Eskimo
+72,"Eskimo, Inupiat",Eskimo
+73,"Eskimo, Kuskokwagmiut",Eskimo
+74,"Eskimo, Nunivak",Eskimo
+75,"Eskimo, Western",Eskimo
+76,Flathead,Flathead
+78,Gitksan,Gitksan
+79,Gosiute,Gosiute
+80,Great Basin Indian,Great Basin Indian
+81,Green River Group,Green River Group
+82,Gros Ventre,Gros Ventre
+83,Hahwunkwut,Hahwunkwut
+86,Haisla,Haisla
+87,Haisla and Hanaksiala,Haisla and Hanaksiala
+88,Hanaksiala,Hanaksiala
+89,Havasupai,Havasupai
+90,Hawaiian,Hawaiian
+92,Hesquiat,Hesquiat
+94,Hoh,Hoh
+95,Hopi,Hopi
+96,Houma,Houma
+97,Hualapai,Hualapai
+98,Hupa,Hupa
+99,Huron,Huron
+100,Iroquois,Iroquois
+101,Isleta,Isleta
+102,Jemez,Jemez
+103,Kamia,Kamia
+104,Kansa,Kansa
+105,Karok,Karok
+106,Kawaiisu,Kawaiisu
+107,"Keres, Western",Keres
+108,Keresan,Keresan
+110,Kimsquit,Kimsquit
+111,Kiowa,Kiowa
+112,Kitasoo,Kitasoo
+114,Klallam,Klallam
+115,Klamath,Klamath
+116,Koasati,Koasati
+118,Koyukon,Koyukon
+120,Kutenai,Kutenai
+121,Kwakiutl,Kwakwaka'wakw
+122,"Kwakiutl, Southern",Kwakwaka'wakw
+123,Kwakwaka'wakw,Kwakwaka'wakw
+124,Laguna,Laguna
+125,Lakota,Lakota
+126,Lillooet,Lillooet
+128,Luiseno,Luiseno
+129,Lummi,Lummi
+131,Mahuna,Mahuna
+132,Maidu,Maidu
+133,Makah,Makah
+134,Malecite,Malecite
+135,Mandan,Mandan
+136,Maricopa,Maricopa
+137,Mendocino Indian,Mendocino Indian
+138,Menominee,Menominee
+139,Meskwaki,Meskwaki
+140,Mewuk,Mewuk
+141,Micmac,Micmac
+142,Midoo,Midoo
+143,Missouri River Indian,Missouri River Indian
+144,Miwok,Miwok
+145,Modesse,Modesse
+146,Modoc,Modoc
+147,Mohave,Mohave
+149,Mohegan,Mohegan
+150,Montagnais,Montagnais
+151,Montana Indian,Montana Indian
+153,Nanaimo,Nanaimo
+154,Nanticoke,Nanticoke
+156,Natchez,Natchez
+157,Navajo,Navajo
+158,"Navajo, Kayenta",Navajo
+159,"Navajo, Ramah",Navajo
+160,Neeshenam,Neeshenam
+161,Nevada Indian,Nevada Indian
+162,Nez Perce,Nez Perce
+163,Nimpkish,Nimpkish
+164,Nisga,Nisga
+165,Nisqually,Nisqually
+166,Nitinaht,Nitinaht
+167,Nootka,Nootka
+169,Northwest Indian,Northwest Indian
+170,Numlaki,Numlaki
+171,Nuxalkmc,Bella Coola
+172,Oglala,Oglala
+173,Ojibwa,Ojibwa
+174,"Ojibwa, South",Ojibwa
+175,Okanagan-Colville,Okanagan-Colville
+176,Okanagon,Okanagan-Colville
+177,Omaha,Omaha
+178,Oregon Indian,Oregon Indian
+179,"Oregon Indian, Warm Springs",Oregon Indian
+180,Oto,Oto
+181,Oweekeno,Oweekeno
+183,Paiute,Paiute
+185,"Paiute, Northern",Paiute
+187,Panamint,Panamint
+188,Papago,Papago
+189,Papago and Pima,Papago and Pima
+190,Pawnee,Pawnee
+191,"Pend d'Oreille, Upper",Pend d'Oreille
+192,Penobscot,Penobscot
+193,Pima,Pima
+195,"Pima, Gila River",Pima
+198,Plains Indian,Plains Indian
+199,Poliklah,Poliklah
+200,Pomo,Pomo
+202,"Pomo, Kashaya",Pomo
+203,"Pomo, Little Lakes",Pomo
+204,"Pomo, Potter Valley",Pomo
+205,Ponca,Ponca
+206,Potawatomi,Potawatomi
+207,Pueblo,Pueblo
+209,Quileute,Quileute
+210,Quinault,Quinault
+211,Rappahannock,Rappahannock
+212,Ree,Ree
+214,Round Valley Indian,Round Valley Indian
+215,Saanich,Saanich
+216,Salish,Salish
+217,"Salish, Coast",Salish
+218,"Salish, Cowichan",Salish
+219,"Salish, Halkomelem",Salish
+220,"Salish, Straits",Salish
+222,San Felipe,San Felipe
+223,San Ildefonso,San Ildefonso
+225,Sanpoil,Sanpoil
+226,Sanpoil and Nespelem,Sanpoil and Nespelem
+227,Santa Clara,Santa Clara
+228,Seminole,Seminole
+229,Seri,Seri
+230,Shasta,Shasta
+232,Shoshoni,Shoshoni
+233,Shuswap,Shuswap
+234,Sia,Sia
+236,Sikani,Sikani
+238,Sioux,Sioux
+240,"Sioux, Teton",Sioux
+241,Skagit,Skagit
+242,"Skagit, Upper",Skagit
+243,Skokomish,Skokomish
+245,Snohomish,Snohomish
+246,Snuqualmie,Snuqualmie
+247,Songish,Songish
+248,Southwest Indians,Southwest Indians
+249,Spanish American,Spanish American
+250,Spokan,Spokan
+251,Squaxin,Squaxin
+252,Stony Indian,Stony Indian
+253,Swinomish,Swinomish
+255,"Tanana, Upper",Tanana
+257,Tewa,Tewa
+258,Tewa of Hano,Tewa of Hano
+259,Thompson,Thompson
+260,"Thompson, Lower",Thompson
+261,"Thompson, Upper (Fraser Band)",Thompson
+262,"Thompson, Upper (Lytton Band)",Thompson
+263,"Thompson, Upper (Nicola Band)",Thompson
+265,Tlingit,Tlingit
+266,Tolowa,Tolowa
+267,Tsimshian,Tsimshian
+268,"Tsimshian, Coast",Tsimshian
+269,Tubatulabal,Tubatulabal
+270,Ukiah,Ukiah
+271,Umatilla,Umatilla
+272,Ute,Ute
+273,Wailaki,Wailaki
+276,Washo,Washo
+278,Wet'suwet'en,Wet'suwet'en
+280,Winnebago,Winnebago
+281,Wintoon,Wintoon
+282,Yana,Yana
+284,Yavapai,Yavapai
+285,Yokia,Yokia
+286,Yokut,Yokut
+287,Yuki,Yuki
+288,Yuma,Yuma
+289,Yurok,Yurok
+290,"Yurok, South Coast (Nererner)",Yurok
+291,Zuni,Zuni

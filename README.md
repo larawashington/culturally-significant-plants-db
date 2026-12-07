@@ -15,7 +15,7 @@ Published dataset on Hugging Face: https://huggingface.co/datasets/larawashingto
 | `schema.sql` | SQLite DDL: 8 tables, 11 indexes, and 3 connection views |
 | `scripts/export_hf.py` | Exports typed Parquet files and copies `ethnobotany.db` + `schema.sql` into `hf_upload/` |
 
-Generated data (`data/`, `*.db`, `hf_upload/`) and local reference folders (`archive/`, `pdfs/`, `plant-silhouettes/`) are excluded by `.gitignore`.
+The raw and clean CSVs in `data/raw/` and `data/clean/` are included in the repository; the HTTP scrape cache (`data/raw/cache/`), generated database (`*.db`), `hf_upload/`, and local reference folders (`archive/`, `pdfs/`, `plant-silhouettes/`) are excluded by `.gitignore`.
 
 ## How to rebuild locally
 

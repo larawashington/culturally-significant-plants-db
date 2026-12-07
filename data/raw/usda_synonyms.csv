@@ -1,0 +1,668 @@
+Symbol,SynonymSymbol,SynonymName,SynonymNameFull,SynonymRank
+ALINR,ALINA,Alnus incana var. americana,Alnus incana (L.) Moench var. americana Regel,Variety
+ALINR,ALRU3,Alnus rugosa,Alnus rugosa (Du Roi) Spreng.,Species
+ALINR,ALRUA,Alnus rugosa var. americana,Alnus rugosa (Du Roi) Spreng. var. americana (Regel) Fernald,Variety
+ALRU2,ALOR,Alnus oregona,Alnus oregona Nutt.,Species
+ALRU2,ALORP,Alnus oregona var. pinnatisecta,Alnus oregona Nutt. var. pinnatisecta Starker,Variety
+ANCA10,ANCAS,Anemopsis californica var. subglabra,Anemopsis californica (Nutt.) Hook. & Arn. var. subglabra L. Kelso,Variety
+APAM,APAMT,Apios americana var. turrigera,Apios americana Medik. var. turrigera Fernald,Variety
+APAM,GLAP,Glycine apios,Glycine apios L.,Species
+APCA,APCAA,Apocynum cannabinum var. angustifolium,Apocynum cannabinum L. var. angustifolium (Wooton) N.H. Holmgren,Variety
+APCA,APCAG,Apocynum cannabinum var. glaberrimum,Apocynum cannabinum L. var. glaberrimum A. DC.,Variety
+APCA,APCAG2,Apocynum cannabinum var. greeneanum,Apocynum cannabinum L. var. greeneanum (Bég. & Beloserky) Woodson,Variety
+APCA,APCAH,Apocynum cannabinum var. hypericifolium,Apocynum cannabinum L. var. hypericifolium (Aiton) A. Gray,Variety
+APCA,APCAN,Apocynum cannabinum var. nemorale,Apocynum cannabinum L. var. nemorale (G.S. Mill.) Fernald,Variety
+APCA,APCAP2,Apocynum cannabinum var. pubescens,Apocynum cannabinum L. var. pubescens (Mitchell ex R. Br.) Woodson,Variety
+APCA,APCAS,Apocynum cannabinum var. suksdorfii,Apocynum cannabinum L. var. suksdorfii (Greene) Bég. & Beloserky,Variety
+APCA,APHY2,Apocynum hypericifolium,Apocynum hypericifolium Aiton,Species
+APCA,APPU2,Apocynum pubescens,Apocynum pubescens Mitchell ex R. Br.,Species
+APCA,APSI,Apocynum sibiricum,Apocynum sibiricum Jacq.,Species
+APCA,APSIC,Apocynum sibiricum var. cordigerum,Apocynum sibiricum Jacq. var. cordigerum (Greene) Fernald,Variety
+APCA,APSIF,Apocynum sibiricum var. farwellii,Apocynum sibiricum Jacq. var. farwellii (Greene) Fernald,Variety
+APCA,APSIS,Apocynum sibiricum var. salignum,Apocynum sibiricum Jacq. var. salignum (Greene) Fernald,Variety
+APCA,APSU,Apocynum suksdorfii,Apocynum suksdorfii Greene,Species
+APCA,APSUA2,Apocynum suksdorfii var. angustifolium,Apocynum suksdorfii Greene var. angustifolium (Wooton) Woodson,Variety
+ARCAC,ARCA24,Artemisia caudata,Artemisia caudata Michx.,Species
+ARCAC,ARCAC11,Artemisia campestris var. caudata,Artemisia campestris L. var. caudata (Michx.) Palmer & Steyerm.,Variety
+ARCAC,ARCAC3,Artemisia caudata var. calvens,Artemisia caudata Michx. var. calvens Lunell,Variety
+ARCAC,ARFO3,Artemisia forwoodii,Artemisia forwoodii S. Watson,Species
+ARCAC,OLCA5,Oligosporus caudatus,Oligosporus caudatus (Michx.) Poljakov,Species
+ARCAC,OLCAC,Oligosporus campestris ssp. caudatus,Oligosporus campestris (L.) Cass. ssp. caudatus (Michx.) W.A. Weber,Subspecies
+ARDR4,ARDR5,Artemisia dracunculoides,Artemisia dracunculoides Pursh,Species
+ARDR4,ARDRD,Artemisia dracunculoides var. dracunculina,Artemisia dracunculoides Pursh var. dracunculina (S. Watson) S.F. Blake,Variety
+ARDR4,ARDRG,Artemisia dracunculus ssp. glauca,Artemisia dracunculus L. ssp. glauca (Pall. ex Willd.) H.M. Hall & Clem.,Subspecies
+ARDR4,ARDRG2,Artemisia dracunculus var. glauca,Artemisia dracunculus L. var. glauca (Pall. ex Willd.) Besser,Variety
+ARDR4,ARGL12,Artemisia glauca,Artemisia glauca Pall. ex Willd.,Species
+ARDR4,ARGLD2,Artemisia glauca var. dracunculina,Artemisia glauca Pall. ex Willd. var. dracunculina (S. Watson) Fernald,Variety
+ARDR4,OLDR,Oligosporus dracunculus,Oligosporus dracunculus (L.) Poljakov,Species
+ARDR4,OLDRD,Oligosporus dracunculus ssp. dracunculinus,Oligosporus dracunculus (L.) Poljakov ssp. dracunculinus (S. Watson) W.A. Weber,Subspecies
+ARDR4,OLDRG,Oligosporus dracunculus ssp. glaucus,Oligosporus dracunculus (L.) Poljakov ssp. glaucus (Pall. ex Willd.) Á. Löve & D. Löve,Subspecies
+ARGI,ARGIG,Arundinaria gigantea ssp. gigantea,Arundinaria gigantea (Walter) Muhl. ssp. gigantea,Subspecies
+ARGI,ARGIM,Arundinaria gigantea ssp. macrosperma,Arundinaria gigantea (Walter) Muhl. ssp. macrosperma (Michx.) McClure,Subspecies
+ARGI,ARMA4,Arundinaria macrosperma,Arundinaria macrosperma Michx.,Species
+ASCA,ASAC7,Asarum acuminatum,Asarum acuminatum (Ashe) E.P. Bicknell,Species
+ASCA,ASCAA,Asarum canadense var. acuminatum,Asarum canadense L. var. acuminatum Ashe,Variety
+ASCA,ASCAA2,Asarum canadense var. ambiguum,Asarum canadense L. var. ambiguum (E.P. Bicknell) Farw.,Variety
+ASCA,ASCAR,Asarum canadense var. reflexum,Asarum canadense L. var. reflexum (E.P. Bicknell) B.L. Rob.,Variety
+ASCA,ASRE10,Asarum reflexum,Asarum reflexum E.P. Bicknell,Species
+ASCA,ASRU9,Asarum rubrocinctum,Asarum rubrocinctum Peattie,Species
+ASCO,GOCO2,Gomphocarpus cordifolius,Gomphocarpus cordifolius Benth.,Species
+ASFA,ASME11,Asclepias mexicana,Asclepias mexicana auct. non Cav.,Species
+ASSP,ASGI6,Asclepias giffordii,Asclepias giffordii Eastw.,Species
+ASSY,ASIN13,Asclepias intermedia,Asclepias intermedia Vail,Species
+ASSY,ASKA3,Asclepias kansana,Asclepias kansana Vail,Species
+ASSY,ASSYK,Asclepias syriaca var. kansana,Asclepias syriaca L. var. kansana (Vail) Palmer & Steyerm.,Variety
+ASTR,ORAR5,Orchidocarpum arietinum,"Orchidocarpum arietinum Michx., nom. inval.",Species
+CAAM2,CAAML,Callicarpa americana var. lactea,Callicarpa americana L. var. lactea F.J. Müll.,Variety
+CACI2,CACIM,Calandrinia ciliata var. menziesii,Calandrinia ciliata (Ruiz & Pav.) DC. var. menziesii (Hook.) J.F. Macbr.,Variety
+CAGI10,CAGI7,Carnegia gigantea,"Carnegia gigantea (Engelm.) Britton & Rose, orth. var.",Species
+CAGI10,CEGI,Cereus giganteus,Cereus giganteus Engelm.,Species
+CAIL2,CAOL6,Carya oliviformis,Carya oliviformis (Michx. f.) Nutt.,Species
+CAIL2,CAPE26,Carya pecan,Carya pecan (Marshall) Engl. & Graebn.,Species
+CAIL2,HIPE,Hicoria pecan,Hicoria pecan (Marshall) Britton,Species
+CAOB3,CAMA46,Carex magnifica,Carex magnifica Dewey ex Piper,Species
+CAQUB2,CAQUB3,Camassia quamash var. breviflora,Camassia quamash (Pursh) Greene var. breviflora (Gould) C.L. Hitchc.,Variety
+CAQUQ,CAQUT,Camassia quamash ssp. teapeae,Camassia quamash (Pursh) Greene ssp. teapeae (H. St. John) H. St. John,Subspecies
+CAQUQ,PHQU3,Phalangium quamash,Phalangium quamash Pursh,Species
+CASU3,CALUC2,Calochortus luteus var. citrinus,Calochortus luteus Douglas ex Lindl. var. citrinus S. Watson,Variety
+CAVE3,CAVEC,Calochortus venustus var. carolii,Calochortus venustus Douglas ex Benth. var. carolii Cockerell,Variety
+CAVE3,CAVEP,Calochortus venustus var. purpurascens,Calochortus venustus Douglas ex Benth. var. purpurascens S. Watson,Variety
+CAVE3,CAVES,Calochortus venustus var. sanguineus,Calochortus venustus Douglas ex Benth. var. sanguineus Horton,Variety
+CAVE3,CAVES2,Calochortus venustus var. sulphureus,Calochortus venustus Douglas ex Benth. var. sulphureus Purdy,Variety
+CEAM,CEAMI,Ceanothus americanus var. intermedius,Ceanothus americanus L. var. intermedius (Pursh) Torr. & A. Gray,Variety
+CEAM,CEAMP,Ceanothus americanus var. pitcheri,Ceanothus americanus L. var. pitcheri Torr. & A. Gray,Variety
+CEAM,CEIN11,Ceanothus intermedius,Ceanothus intermedius Pursh,Species
+CEHE,CEHEP,Ceanothus herbaceus var. pubescens,Ceanothus herbaceus Raf. var. pubescens (Torr. & A. Gray ex S. Watson) Shinners,Variety
+CEHE,CEOV,Ceanothus ovatus,Ceanothus ovatus auct. non Desf.,Species
+CEHE,CEOVP,Ceanothus ovatus var. pubescens,Ceanothus ovatus Desf. var. pubescens Torr. & A. Gray ex S. Watson,Variety
+CEHE,CEPU7,Ceanothus pubescens,Ceanothus pubescens (Torr. & A. Gray ex S. Watson) Rydb. ex Small,Species
+CELA,CEMI9,Celtis mississippiensis,Celtis mississippiensis Bosc,Species
+CEOR9,CECAO,Cercis canadensis var. orbiculata,Cercis canadensis L. var. orbiculata (Greene) Barneby,Variety
+CEOR9,CEOCO,Cercis occidentalis var. orbiculata,Cercis occidentalis Torr. ex A. Gray var. orbiculata (Greene) Tidestr.,Variety
+COSEO,COALC,Cornus alba var. californica,Cornus alba L. var. californica (C.A. Mey.) B. Boivin,Variety
+COSEO,COALO,Cornus alba var. occidentalis,Cornus alba L. var. occidentalis (Torr. & A. Gray) B. Boivin,Variety
+COSEO,COCA26,Cornus ×californica,Cornus ×californica C.A. Mey.,Species
+COSEO,COOC6,Cornus occidentalis,Cornus occidentalis (Torr. & A. Gray) Coville,Species
+COSEO,COSTC4,Cornus stolonifera var. californica,Cornus stolonifera Michx. var. californica (C.A. Mey.) McMinn,Variety
+COSEO,COSTO2,Cornus stolonifera var. occidentalis,Cornus stolonifera Michx. var. occidentalis (Torr. & A. Gray) C.L. Hitchc.,Variety
+COSES,COAL80,Cornus alba,Cornus alba L. p.p.,Species
+COSES,COALB,Cornus alba var. baileyi,Cornus alba L. var. baileyi (J.M. Coult. & Evans) B. Boivin,Variety
+COSES,COALI,Cornus alba var. interior,Cornus alba L. var. interior (Rydb.) B. Boivin,Variety
+COSES,COALS,Cornus alba ssp. stolonifera,Cornus alba L. ssp. stolonifera (Michx.) Wangerin,Subspecies
+COSES,COALS2,Cornus alba var. sibirica,Cornus alba L. var. sibirica Lodd. ex Loudon,Variety
+COSES,COBA6,Cornus baileyi,Cornus baileyi J.M. Coult. & Evans,Species
+COSES,COIN5,Cornus instolonea,Cornus instolonea A. Nelson,Species
+COSES,COIN6,Cornus interior,Cornus interior (Rydb.) N. Petersen,Species
+COSES,COSEI,Cornus sericea var. interior,Cornus sericea L. var. interior (Rydb.) H. St. John,Variety
+COSES,COSES2,Cornus sericea ssp. stolonifera,Cornus sericea L. ssp. stolonifera (Michx.) Fosberg,Subspecies
+COSES,COST4,Cornus stolonifera,Cornus stolonifera Michx.,Species
+COSES,COSTB,Cornus stolonifera var. baileyi,Cornus stolonifera Michx. var. baileyi (J.M. Coult. & Evans) Drescher,Variety
+COSES,COSTC2,Cornus stolonifera var. coloradensis,Cornus stolonifera Michx. var. coloradensis (Koehne) C.K. Schneid.,Variety
+COSES,COSTI,Cornus stolonifera var. interior,Cornus stolonifera Michx. var. interior (Rydb.) H. St. John,Variety
+COSES,COSTS2,Cornus stolonifera var. stolonifera,Cornus stolonifera Michx. var. stolonifera,Variety
+COSES,SWIN,Swida instolonea,Swida instolonea (A. Nelson) Rydb.,Species
+COSES,SWSE,Swida sericea,Swida sericea (L.) Holub,Species
+COSES,SWST2,Swida stolonifera,Swida stolonifera (Michx.) Rydb.,Species
+CYACA2,OPAC,Opuntia acanthocarpa,Opuntia acanthocarpa Engelm. & J.M. Bigelow,Species
+CYACA2,OPACA,Opuntia acanthocarpa var. acanthocarpa,Opuntia acanthocarpa Engelm. & J.M. Bigelow var. acanthocarpa,Variety
+CYER,CYVE,Cyperus vegetus,Cyperus vegetus Willd.,Species
+DICAC5,BRCA11,Brodiaea capitata,Brodiaea capitata Benth.,Species
+DICAC5,BRPU8,Brodiaea pulchella,Brodiaea pulchella (Salisb.) Greene,Species
+DICAC5,DILA18,Dichelostemma lacuna-vernalis,Dichelostemma lacuna-vernalis Lenz,Species
+DICAC5,DIPU3,Dichelostemma pulchellum,Dichelostemma pulchellum (Salisb.) A. Heller,Species
+DICAC5,DIPUC,Dichelostemma pulchellum var. capitatum,Dichelostemma pulchellum (Salisb.) A. Heller var. capitatum (Benth.) Reveal,Variety
+DICAC5,HOPU4,Hookera pulchella,Hookera pulchella Salisb.,Species
+DICAP,BRPUP2,Brodiaea pulchella var. pauciflora,Brodiaea pulchella (Salisb.) Greene var. pauciflora (Torr.) Morton,Variety
+DICAP,DIPUP,Dichelostemma pulchellum var. pauciflorum,Dichelostemma pulchellum (Salisb.) A. Heller var. pauciflorum (Torr.) Hoover,Variety
+ECPU,BRPU15,Brauneria purpurea,Brauneria purpurea (L.) Britton,Species
+ECPU,ECPUA,Echinacea purpurea var. arkansana,Echinacea purpurea (L.) Moench var. arkansana Steyerm.,Variety
+ECPU,RUPU9,Rudbeckia purpurea,Rudbeckia purpurea L.,Species
+FRAM2,FRAMB,Fraxinus americana var. biltmoreana,Fraxinus americana L. var. biltmoreana (Beadle) J. Wright ex Fernald,Variety
+FRAM2,FRAMC,Fraxinus americana var. crassifolia,Fraxinus americana L. var. crassifolia Sarg.,Variety
+FRAM2,FRAMC2,Fraxinus americana var. curtissii,Fraxinus americana L. var. curtissii (Vasey) Small,Variety
+FRAM2,FRAMJ,Fraxinus americana var. juglandifolia,Fraxinus americana L. var. juglandifolia (Lam.) Rehder,Variety
+FRAM2,FRAMM,Fraxinus americana var. microcarpa,Fraxinus americana L. var. microcarpa A. Gray,Variety
+FRAM2,FRBI2,Fraxinus biltmoreana,Fraxinus biltmoreana Beadle,Species
+FRCA5,LICA28,Lilium camschatcense,Lilium camschatcense L.,Species
+FRCA6,FRCA9,Fremontia californica,Fremontia californica Torr.,Species
+FRCA6,FRCAC2,Fremontodendron californicum ssp. crassifolium,Fremontodendron californicum (Torr.) Coville ssp. crassifolium (Eastw.) J.H. Thomas,Subspecies
+FRCA6,FRCAC8,Fremontia californica ssp. crassifolia,Fremontia californica Torr. ssp. crassifolia (Eastw.) Abrams,Subspecies
+FRCA6,FRCAC9,Fremontodendron californicum ssp. californicum,Fremontodendron californicum (Torr.) Coville ssp. californicum,Subspecies
+FRCA6,FRCAD2,Fremontia californica var. diegensis,Fremontia californica Torr. var. diegensis M. Harv.,Variety
+FRCA6,FRCAI,Fremontia californica var. integra,Fremontia californica Torr. var. integra M. Harv.,Variety
+FRCA6,FRCAN,Fremontodendron californicum ssp. napense,Fremontodendron californicum (Torr.) Coville ssp. napense (Eastw.) Munz,Subspecies
+FRCA6,FRCAN2,Fremontia californica var. napensis,Fremontia californica Torr. var. napensis (Eastw.) McMinn,Variety
+FRCA6,FRCAO,Fremontia californica ssp. obispoensis,Fremontia californica Torr. ssp. obispoensis (Eastw.) Munz,Subspecies
+FRCA6,FRCAO2,Fremontodendron californicum ssp. obispoense,Fremontodendron californicum (Torr.) Coville ssp. obispoense (Eastw.) Munz,Subspecies
+FRCA6,FRCAT,Fremontia californica var. typica,Fremontia californica Torr. var. typica M. Harv.,Variety
+FRCA6,FRCAV,Fremontia californica var. viridis,Fremontia californica Torr. var. viridis M. Harv.,Variety
+FRCA6,FRCR2,Fremontia crassifolia,Fremontia crassifolia Eastw.,Species
+FRCA6,FRNA,Fremontia napensis,Fremontia napensis Eastw.,Species
+FRCA6,FROB,Fremontia obispoensis,Fremontia obispoensis Eastw.,Species
+FRCHC,FRCHS3,Fragaria chiloensis var. scouleri,Fragaria chiloensis (L.) Mill. var. scouleri Hook.,Variety
+FRCHS2,FRCHS,Fragaria chiloensis var. sandwicensis,Fragaria chiloensis (L.) Mill. var. sandwicensis (Decne.) O. Deg. & I. Deg.,Variety
+FRCHS2,FRSA2,Fragaria sandwicensis,Fragaria sandwicensis Decne.,Species
+GUSA2,GUDI3,Gutierrezia diversifolia,Gutierrezia diversifolia Greene,Species
+GUSA2,GULE,Gutierrezia lepidota,Gutierrezia lepidota Greene,Species
+GUSA2,GULI2,Gutierrezia linearifolia,Gutierrezia linearifolia Lag.,Species
+GUSA2,GULI3,Gutierrezia linearis,Gutierrezia linearis Rydb.,Species
+GUSA2,GULI4,Gutierrezia linoides,Gutierrezia linoides Greene,Species
+GUSA2,GULO3,Gutierrezia longipappa,Gutierrezia longipappa S.F. Blake,Species
+GUSA2,GUPO2,Gutierrezia pomariensis,Gutierrezia pomariensis (S.L. Welsh) S.L. Welsh,Species
+GUSA2,GUSAP,Gutierrezia sarothrae var. pomariensis,Gutierrezia sarothrae (Pursh) Britton & Rusby var. pomariensis S.L. Welsh,Variety
+GUSA2,GUTE3,Gutierrezia tenuis,Gutierrezia tenuis Greene,Species
+GUSA2,SOSA5,Solidago sarothrae,Solidago sarothrae Pursh,Species
+GUSA2,XASA4,Xanthocephalum sarothrae,Xanthocephalum sarothrae (Pursh) Shinners,Species
+GUSA2,XASAP,Xanthocephalum sarothrae var. pomariense,Xanthocephalum sarothrae (Pursh) Shinners var. pomariense (S.L. Welsh) S.L. Welsh,Variety
+GUSA2,XATE2,Xanthocephalum tenue,Xanthocephalum tenue (Greene) Shinners,Species
+HEAN3,HEANJ,Helianthus annuus ssp. jaegeri,Helianthus annuus L. ssp. jaegeri (Heiser) Heiser,Subspecies
+HEAN3,HEANL,Helianthus annuus ssp. lenticularis,Helianthus annuus L. ssp. lenticularis (Douglas ex Lindl.) Cockerell,Subspecies
+HEAN3,HEANL2,Helianthus annuus var. lenticularis,Helianthus annuus L. var. lenticularis (Douglas ex Lindl.) Steyerm.,Variety
+HEAN3,HEANM,Helianthus annuus var. macrocarpus,Helianthus annuus L. var. macrocarpus (DC.) Cockerell,Variety
+HEAN3,HEANT,Helianthus annuus ssp. texanus,Helianthus annuus L. ssp. texanus Heiser,Subspecies
+HEAN3,HEANT2,Helianthus annuus var. texanus,Helianthus annuus L. var. texanus (Heiser) Shinners,Variety
+HEAN3,HEAR14,Helianthus aridus,Helianthus aridus Rydb.,Species
+HEAN3,HELE5,Helianthus lenticularis,Helianthus lenticularis Douglas ex Lindl.,Species
+HEFA,DEFA2,Deinandra fasciculata,Deinandra fasciculata (DC.) Greene,Species
+HEFA,HERA2,Hemizonia ramosissima,Hemizonia ramosissima Benth.,Species
+HEWH,YUCA4,Yucca californica,Yucca californica Lemmon,Species
+HEWH,YUGR,Yucca graminifolia,Yucca graminifolia Alph. Wood,Species
+HEWH,YUNI,Yucca nitida,Yucca nitida C. Wright ex W. Watson,Species
+HEWH,YUWH,Yucca whipplei,Yucca whipplei Torr.,Species
+HEWH,YUWHC,Yucca whipplei ssp. caespitosa,Yucca whipplei Torr. ssp. caespitosa (M.E. Jones) Haines,Subspecies
+HEWH,YUWHC2,Yucca whipplei var. caespitosa,Yucca whipplei Torr. var. caespitosa M.E. Jones,Variety
+HEWH,YUWHE,Yucca whipplei ssp. eremica,Yucca whipplei Torr. ssp. eremica Epling & Haines,Subspecies
+HEWH,YUWHG,Yucca whipplei var. graminifolia,Yucca whipplei Torr. var. graminifolia (Alph. Wood) Trel.,Variety
+HEWH,YUWHI,Yucca whipplei ssp. intermedia,Yucca whipplei Torr. ssp. intermedia Haines,Subspecies
+HEWH,YUWHI2,Yucca whipplei var. intermedia,Yucca whipplei Torr. var. intermedia (Haines) J.M. Webber,Variety
+HEWH,YUWHP,Yucca whipplei ssp. parishii,Yucca whipplei Torr. ssp. parishii (M.E. Jones) Haines,Subspecies
+HEWH,YUWHP2,Yucca whipplei ssp. percursa,Yucca whipplei Torr. ssp. percursa Haines,Subspecies
+HEWH,YUWHP3,Yucca whipplei var. parishii,Yucca whipplei Torr. var. parishii M.E. Jones,Variety
+HEWH,YUWHP4,Yucca whipplei var. percursa,Yucca whipplei Torr. var. percursa (Haines) J.M. Webber,Variety
+HEWH,YUWHW,Yucca whipplei var. whipplei,Yucca whipplei Torr. var. whipplei,Variety
+HIHIA,ANHIA,Anthoxanthum hirtum ssp. arcticum,Anthoxanthum hirtum (Schrank) Y. Schouten & Veldkamp ssp. arcticum (J. Presl) G. Tucker,Subspecies
+HIHIA,HIODA,Hierochloe odorata ssp. arctica,Hierochloe odorata (L.) P. Beauv. ssp. arctica (J. Presl) Tzvelev,Subspecies
+HIOD,ANNI3,Anthoxanthum nitens,Anthoxanthum nitens (Weber) Y. Schouten & Veldkamp,Species
+HIOD,HIFR,Hierochloe fragrans,Hierochloe fragrans (Willd.) Roem. & Schult.,Species
+HIOD,HINA,Hierochloe nashii,Hierochloe nashii (E.P. Bicknell) Kaczmarek,Species
+HIOD,HIODF,Hierochloe odorata var. fragrans,Hierochloe odorata (L.) P. Beauv. var. fragrans (Willd.) K. Richt.,Variety
+HIOD,HOOD,Holcus odoratus,Holcus odoratus L.,Species
+HIOD,SANA2,Savastana nashii,Savastana nashii E.P. Bicknell,Species
+HIOD,SAOD3,Savastana odorata,Savastana odorata (L.) Scribn.,Species
+HIOD,TOOD2,Torresia odorata,Torresia odorata (L.) Hitchc.,Species
+HYHYH,ASHY,Ascyrum hypericoides,Ascyrum hypericoides L.,Species
+HYHYH,ASHYO,Ascyrum hypericoides var. oblongifolium,Ascyrum hypericoides L. var. oblongifolium (Spach) Fernald,Variety
+HYHYH,ASLI11,Ascyrum linifolium,Ascyrum linifolium Spach,Species
+IRDO,IRDOM2,Iris douglasiana var. major,Iris douglasiana Herb. var. major Torr.,Variety
+IRDO,IRDOO,Iris douglasiana var. oregonensis,Iris douglasiana Herb. var. oregonensis R.C. Foster,Variety
+IRMA,IRAM2,Iris amabilis,Iris amabilis Eastw.,Species
+IRMA,IRCA4,Iris californica,Iris californica Leichtlin,Species
+IRMI,IRLO,Iris longipetala,Iris longipetala Herb.,Species
+IRMI,IRMIA,Iris missouriensis var. arizonica,Iris missouriensis Nutt. var. arizonica (Dykes) R.C. Foster,Variety
+IRMI,IRMIP,Iris missouriensis var. pelogonus,Iris missouriensis Nutt. var. pelogonus (Goodding) R.C. Foster,Variety
+IRMI,IRPA5,Iris pariensis,Iris pariensis S.L. Welsh,Species
+IRMI,IRTO,Iris tolmieana,Iris tolmieana Herb.,Species
+IRPU,IRLA3,Iris landsdaleana,Iris landsdaleana Eastw.,Species
+IRPU,IRMAP,Iris macrosiphon var. purdyi,Iris macrosiphon Torr. var. purdyi (Eastw.) Jeps.,Variety
+JUARL,JUARA4,Juncus arcticus ssp. ater,Juncus arcticus Willd. ssp. ater (Rydb.) Hultén,Subspecies
+JUARL,JUARB4,Juncus arcticus ssp. balticus,Juncus arcticus Willd. ssp. balticus (Willd.) Hyl.,Subspecies
+JUARL,JUARB5,Juncus arcticus var. balticus,Juncus arcticus Willd. var. balticus (Willd.) Trautv.,Variety
+JUARL,JUARL2,Juncus arcticus var. littoralis,Juncus arcticus Willd. var. littoralis (Engelm.) B. Boivin,Variety
+JUARL,JUARM,Juncus arcticus var. montanus,Juncus arcticus Willd. var. montanus (Engelm.) S.L. Welsh,Variety
+JUARL,JUAT,Juncus ater,Juncus ater Rydb.,Species
+JUARL,JUBA,Juncus balticus,Juncus balticus Willd.,Species
+JUARL,JUBAB2,Juncus balticus var. balticus,Juncus balticus Willd. var. balticus,Variety
+JUARL,JUBAL,Juncus balticus var. littoralis,Juncus balticus Willd. var. littoralis Engelm.,Variety
+JUARL,JUBAM,Juncus balticus var. montanus,Juncus balticus Willd. var. montanus Engelm.,Variety
+JUARL,JUBAM4,Juncus balticus var. melanogenus,Juncus balticus Willd. var. melanogenus Fernald & Wiegand,Variety
+JUARL,JUBAS2,Juncus balticus var. stenocarpus,Juncus balticus Willd. var. stenocarpus Buchenau & Fernald,Variety
+JUARL,JUBAV,Juncus balticus var. vallicola,Juncus balticus Willd. var. vallicola Rydb.,Variety
+JULE,JULE3,Juncus lescurii,"Juncus lescurii Bol., orth. var.",Species
+JUNI,WANI,Wallia nigra,Wallia nigra (L.) Alef.,Species
+JUPI,JUER,Juniperus erythrocarpa,Juniperus erythrocarpa Cory,Species
+JUPI,JUMOP,Juniperus monosperma var. pinchotii,Juniperus monosperma (Engelm.) Sarg. var. pinchotii (Sudw.) Van Melle,Variety
+JUPI,JUPIE,Juniperus pinchotii var. erythrocarpa,Juniperus pinchotii Sudw. var. erythrocarpa (Cory) Silba,Variety
+JUPI,JUTE4,Juniperus texensis,Juniperus texensis Van Melle,Species
+JUSC2,JUSCC2,Juniperus scopulorum var. columnaris,Juniperus scopulorum Sarg. var. columnaris Fassett,Variety
+JUSC2,JUVIM,Juniperus virginiana var. montana,Juniperus virginiana L. var. montana Vasey,Variety
+JUSC2,JUVIS2,Juniperus virginiana ssp. scopulorum,Juniperus virginiana L. ssp. scopulorum (Sarg.) A.E. Murray,Subspecies
+JUSC2,JUVIS4,Juniperus virginiana var. scopulorum,Juniperus virginiana L. var. scopulorum (Sarg.) Lemmon,Variety
+JUSC2,SASC5,Sabina scopulorum,Sabina scopulorum (Sarg.) Rydb.,Species
+LECA8,LEBI5,Lespedeza bicknellii,Lespedeza bicknellii House,Species
+LECA8,LECAS,Lespedeza capitata var. stenophylla,Lespedeza capitata Michx. var. stenophylla Bissell & Fernald,Variety
+LECA8,LECAV2,Lespedeza capitata var. velutina,Lespedeza capitata Michx. var. velutina (E.P. Bicknell) Fernald,Variety
+LECA8,LECAV4,Lespedeza capitata var. vulgaris,Lespedeza capitata Michx. var. vulgaris Torr. & A. Gray,Variety
+LEGR,LEPAG,Ledum palustre ssp. groenlandicum,Ledum palustre L. ssp. groenlandicum (Oeder) Hultén,Subspecies
+LEGR,LEPAL,Ledum palustre var. latifolium,Ledum palustre L. var. latifolium (Jacq.) Michx.,Variety
+LEGR,RHGR3,Rhododendron groenlandicum,Rhododendron groenlandicum (Oeder) K.A. Kron & W.S. Judd,Species
+LOCA2,LOCAG2,Lobelia cardinalis ssp. graminea,Lobelia cardinalis L. ssp. graminea (Lam.) McVaugh,Subspecies
+LOCA2,LOCAG5,Lobelia cardinalis var. graminea,Lobelia cardinalis L. var. graminea (Lam.) McVaugh,Variety
+LOCA2,LOCAM,Lobelia cardinalis var. multiflora,Lobelia cardinalis L. var. multiflora (Paxton) McVaugh,Variety
+LOCA2,LOCAM3,Lobelia cardinalis var. meridionalis,Lobelia cardinalis L. var. meridionalis Bowden,Variety
+LOCA2,LOCAP4,Lobelia cardinalis var. pseudosplendens,Lobelia cardinalis L. var. pseudosplendens McVaugh,Variety
+LOCA2,LOCAP5,Lobelia cardinalis var. phyllostachya,Lobelia cardinalis L. var. phyllostachya (Engelm.) McVaugh,Variety
+LOCA2,LOCAP6,Lobelia cardinalis var. propinqua,Lobelia cardinalis L. var. propinqua (Paxton) Bowden,Variety
+LOCA2,LOFU,Lobelia fulgens,Lobelia fulgens Humb. & Bonpl. ex Willd.,Species
+LOCA2,LOSP3,Lobelia splendens,Lobelia splendens Humb. & Bonpl. ex Willd.,Species
+MAES,JAMA3,Janipha manihot,Janipha manihot (L.) Kunth,Species
+MAES,JAMA4,Jatropha manihot,Jatropha manihot L.,Species
+MAES,MAAI,Manihot aipi,Manihot aipi Pohl,Species
+MAES,MADU3,Manihot dulcis,Manihot dulcis (J.F. Gmel.) Pax,Species
+MAES,MAMA18,Manihot manihot,"Manihot manihot (L.) Cockerell, nom. inval.",Species
+MAES,MAME9,Manihot melanobasis,Manihot melanobasis Müll. Arg.,Species
+MAES,MAUT,Manihot utilissima,Manihot utilissima Pohl,Species
+MASA,MACA10,Madia capitata,Madia capitata Nutt.,Species
+MASA,MASAC2,Madia sativa ssp. capitata,Madia sativa Molina ssp. capitata (Nutt.) Piper,Subspecies
+MASA,MASAC3,Madia sativa var. congesta,Madia sativa Molina var. congesta Torr. & A. Gray,Variety
+MOCA6,MYCA13,Myrica californica,Myrica californica Cham.,Species
+MORU2,MOMU2,Morus murrayana,Morus murrayana Saar & Galla,Species
+MORU2,MORUM,Morus rubra var. murrayana,Morus rubra L. var. murrayana (Saar & Galla) Saar,Variety
+MURI2,EPRI3,Epicampes rigens,Epicampes rigens Benth.,Species
+MURI2,MUMA3,Muhlenbergia marshii,Muhlenbergia marshii I.M. Johnst.,Species
+MURI2,MUMU2,Muhlenbergia mundula,Muhlenbergia mundula I.M. Johnst.,Species
+NODE3,LIDE3,Lithocarpus densiflorus,Lithocarpus densiflorus (Hook. & Arn.) Rehder,Species
+OEBI,OEBIC,Oenothera biennis ssp. caeciarum,Oenothera biennis L. ssp. caeciarum Munz,Subspecies
+OEBI,OEBIC3,Oenothera biennis ssp. centralis,Oenothera biennis L. ssp. centralis Munz,Subspecies
+OEBI,OEBIP,Oenothera biennis var. pycnocarpa,Oenothera biennis L. var. pycnocarpa (Atk. & Bartlett) Wiegand,Variety
+OEBI,OEMU2,Oenothera muricata,Oenothera muricata L.,Species
+OEBI,OEPY2,Oenothera pycnocarpa,Oenothera pycnocarpa Atk. & Bartlett,Species
+PEGR7,PEBR14,Penstemon bradburii,Penstemon bradburii Pursh,Species
+PIED,PICEE,Pinus cembroides var. edulis,Pinus cembroides Zucc. var. edulis (Engelm.) Voss,Variety
+PIMO,PICA16,Pinus californiarum,Pinus californiarum D.K. Bailey,Species
+PIMO,PIEDF,Pinus edulis var. fallax,Pinus edulis Engelm. var. fallax Little,Variety
+PIMO,PIMOC,Pinus monophylla var. californiarum,Pinus monophylla Torr. & Frém. var. californiarum (D.K. Bailey) Silba,Variety
+PIMO,PIMOC2,Pinus monophylla ssp. californiarum,Pinus monophylla Torr. & Frém. ssp. californiarum (D.K. Bailey) Silba,Subspecies
+PIMO,PIMOF,Pinus monophylla var. fallax,Pinus monophylla Torr. & Frém. var. fallax (Little) Silba,Variety
+PIMO,PIMOF2,Pinus monophylla ssp. fallax,Pinus monophylla Torr. & Frém. ssp. fallax (Little) Silba,Subspecies
+PIMO,PIMOM2,Pinus monophylla var. monophylla,Pinus monophylla Torr. & Frém. var. monophylla,Variety
+PIPA2,PIAU3,Pinus australis,Pinus australis Michx. f.,Species
+PIRA2,PIRAB,Pinus radiata var. binata,Pinus radiata D. Don var. binata auct. non (S. Watson) Lemmon,Variety
+PLCI2,BLCI2,Blephariglotis ciliaris,Blephariglotis ciliaris (L.) Rydb.,Species
+PLCI2,HACI7,Habenaria ciliaris,Habenaria ciliaris (L.) R. Br.,Species
+PLOC,PLOCG,Platanus occidentalis var. glabrata,Platanus occidentalis L. var. glabrata (Fernald) Sarg.,Variety
+POAN3,POBAA,Populus balsamifera var. angustifolia,Populus balsamifera L. var. angustifolia (James) S. Watson,Variety
+POAN3,POCAA2,Populus canadensis var. angustifolia,Populus canadensis Moench var. angustifolia (James) Wesmael,Variety
+POAN3,POFO5,Populus fortissima,Populus fortissima A. Nelson & J.F. Macbr.,Species
+POAN3,POSA18,Populus salicifolia,Populus salicifolia Raf.,Species
+POAN3,POSE14,Populus ×sennii,Populus ×sennii B. Boivin,Species
+POAN3,POTW2,Populus tweedyi,Populus tweedyi Britton,Species
+POBAT,POBAC3,Populus balsamifera var. californica,Populus balsamifera L. var. californica S. Watson,Variety
+POBAT,POHA15,Populus hastata,Populus hastata Dode p.p.,Species
+POBAT,POTR15,Populus trichocarpa,Populus trichocarpa Torr. & A. Gray ex Hook.,Species
+POBAT,POTRC,Populus trichocarpa var. cupulata,Populus trichocarpa Torr. & A. Gray ex Hook. var. cupulata S. Watson,Variety
+POBAT,POTRH,Populus trichocarpa ssp. hastata,Populus trichocarpa Torr. & A. Gray ex Hook. ssp. hastata (Dode) Dode p.p.,Subspecies
+POBAT,POTRH2,Populus trichocarpa var. hastata,Populus trichocarpa Torr. & A. Gray ex Hook. var. hastata (Dode) A. Henry p.p.,Variety
+POBAT,POTRI,Populus trichocarpa var. ingrata,Populus trichocarpa Torr. & A. Gray ex Hook. var. ingrata (Jeps.) Jeps.,Variety
+POIN3,HEIN11,Hedeoma incana,Hedeoma incana Torr.,Species
+POTR5,POAU8,Populus aurea,Populus aurea Tidestr.,Species
+POTR5,POCE6,Populus cercidiphylla,Populus cercidiphylla Britton,Species
+POTR5,POPO12,Populus ×polygonifolia,Populus ×polygonifolia Bernard,Species
+POTR5,POTRA,Populus tremuloides var. aurea,Populus tremuloides Michx. var. aurea (Tidestr.) Daniels,Variety
+POTR5,POTRC2,Populus tremuloides var. cercidiphylla,Populus tremuloides Michx. var. cercidiphylla (Britton) Sudw.,Variety
+POTR5,POTRI2,Populus tremuloides var. intermedia,Populus tremuloides Michx. var. intermedia Vict.,Variety
+POTR5,POTRM,Populus tremuloides var. magnifica,Populus tremuloides Michx. var. magnifica Vict.,Variety
+POTR5,POTRR,Populus tremuloides var. rhomboidea,Populus tremuloides Michx. var. rhomboidea Vict.,Variety
+POTR5,POTRT,Populus tremula ssp. tremuloides,Populus tremula L. ssp. tremuloides (Michx.) Á. Löve & D. Löve,Subspecies
+POTR5,POTRV,Populus tremuloides var. vancouveriana,Populus tremuloides Michx. var. vancouveriana (Trel.) Sarg.,Variety
+POTR5,POVA11,Populus vancouveriana,Populus vancouveriana Trel.,Species
+PRGLT,PRJUT,Prosopis juliflora var. torreyana,Prosopis juliflora (Sw.) DC. var. torreyana L.D. Benson,Variety
+PRGLT,PROD2,Prosopis odorata,Prosopis odorata Torr. & Frém.,Species
+PRPU,STOD,Strombocarpa odorata,Strombocarpa odorata A. Gray,Species
+PRVE,NEVE,Neltuma velutina,Neltuma velutina (Wooton) Britton & Rose,Species
+PRVE,PRAR4,Prosopis articulata,Prosopis articulata S. Watson,Species
+PRVE,PRCHV,Prosopis chilensis var. velutina,Prosopis chilensis (Molina) Stuntz var. velutina (Wooton) Standl.,Variety
+PRVE,PRJU,Prosopis juliflora,Prosopis juliflora auct. non (Sw.) DC. p.p.,Species
+PRVE,PRJUA,Prosopis juliflora var. articulata,Prosopis juliflora (Sw.) DC. var. articulata (S. Watson) Wiggins,Variety
+PRVE,PRJUV2,Prosopis juliflora var. velutina,Prosopis juliflora (Sw.) DC. var. velutina (Wooton) Sarg.,Variety
+QUKE,QUCA11,Quercus californica,Quercus californica (Torr.) Cooper,Species
+RACO3,LECO13,Lepachys columnifera,Lepachys columnifera (Nutt.) J.F. Macbr.,Species
+RACO3,LECO48,Lepachys columnaris,Lepachys columnaris (Pursh) Torr. & A. Gray,Species
+RACO3,RACO7,Ratibida columnaris,Ratibida columnaris (Pursh) D. Don,Species
+RACO3,RACOP,Ratibida columnaris var. pulcherrima,Ratibida columnaris (Pursh) D. Don var. pulcherrima (DC.) D. Don,Variety
+RACO3,RUCO23,Rudbeckia columnaris,"Rudbeckia columnaris Pursh, non Sims",Species
+RACO3,RUCO24,Rudbeckia columnifera,Rudbeckia columnifera Nutt.,Species
+RAPI,LEPI14,Lepachys pinnata,Lepachys pinnata (Vent.) Torr. & A. Gray,Species
+RAPI,RUPI3,Rudbeckia pinnata,Rudbeckia pinnata Vent.,Species
+RHARA,RHAR5,Rhus arenaria,Rhus arenaria (Greene) G.N. Jones,Species
+RHARA,RHTRA2,Rhus trilobata var. arenaria,Rhus trilobata Nutt. var. arenaria (Greene) F.A. Barkley,Variety
+RHARA2,RHARI,Rhus aromatica var. illinoensis,Rhus aromatica Aiton var. illinoensis (Greene) Rehder,Variety
+RHARA2,SCCR3,Schmaltzia crenata,Schmaltzia crenata (Mill.) Greene,Species
+RHARS,RHARS2,Rhus aromatica ssp. serotina,Rhus aromatica Aiton ssp. serotina (Greene) R.E. Brooks,Subspecies
+RHARS,RHTRS2,Rhus trilobata var. serotina,Rhus trilobata Nutt. var. serotina (Greene) F.A. Barkley,Variety
+RHGL,RHCA15,Rhus calophylla,Rhus calophylla Greene,Species
+RHGL,RHGLC2,Rhus glabra var. cismontana,Rhus glabra L. var. cismontana (Greene) Cockerell,Variety
+RHGL,RHGLL2,Rhus glabra var. laciniata,Rhus glabra L. var. laciniata Carrière,Variety
+RHGL,RHGLO,Rhus glabra var. occidentalis,Rhus glabra L. var. occidentalis Torr.,Variety
+RHTRA,SCAN6,Schmaltzia anisophylla,Schmaltzia anisophylla Greene,Species
+RHTRA,SCTRA,Schmaltzia trilobata var. anisophylla,Schmaltzia trilobata (Nutt.) Small var. anisophylla (Greene) F.A. Barkley,Variety
+RHTRP,RHARM,Rhus aromatica var. mollis,Rhus aromatica Aiton var. mollis Ashe,Variety
+RHTRP,RHARP,Rhus aromatica var. pilosissima,Rhus aromatica Aiton var. pilosissima (Engelm.) Shinners,Variety
+RHTRP,RHARP2,Rhus aromatica ssp. pilosissima,Rhus aromatica Aiton ssp. pilosissima (Engelm.) W.A. Weber,Subspecies
+RHTRP,RHTRM,Rhus trilobata var. malacophylla,Rhus trilobata Nutt. var. malacophylla (Greene) Munz,Variety
+RHTRR,SCRA2,Schmaltzia racemulosa,Schmaltzia racemulosa Greene,Species
+RHTRS,RHARS3,Rhus aromatica var. simplicifolia,Rhus aromatica Aiton var. simplicifolia (Greene) Cronquist,Variety
+RHTRT,RHARF,Rhus aromatica var. flabelliformis,Rhus aromatica Aiton var. flabelliformis Shinners,Variety
+RHTRT,RHARF2,Rhus aromatica ssp. flabelliformis,Rhus aromatica Aiton ssp. flabelliformis (Shinners) R.E. Brooks,Subspecies
+RHTRT,RHART,Rhus aromatica ssp. trilobata,Rhus aromatica Aiton ssp. trilobata (Nutt.) W.A. Weber,Subspecies
+RHTRT,RHART2,Rhus aromatica var. trilobata,Rhus aromatica Aiton var. trilobata (Nutt.) A. Gray ex S. Watson,Variety
+RHTRT,SCTR4,Schmaltzia trilobata,Schmaltzia trilobata (Nutt.) Small,Species
+RIAUA,CHAU3,Chrysobotrya aurea,Chrysobotrya aurea (Pursh) Rydb.,Species
+RIAUG,RIGR5,Ribes gracillimum,Ribes gracillimum Coville & Britton,Species
+RIAUV,RIOD,Ribes odoratum,Ribes odoratum H. Wendl.,Species
+ROWOG,ROMO2,Rosa mohavensis,Rosa mohavensis Parish,Species
+ROWOG2,ROGR2,Rosa gratissima,Rosa gratissima Greene,Species
+ROWOU,ROAR5,Rosa arizonica,Rosa arizonica Rydb.,Species
+ROWOU,ROARG,Rosa arizonica var. granulifera,Rosa arizonica Rydb. var. granulifera (Rydb.) Kearney & Peebles,Variety
+ROWOU,ROCO10,Rosa covillei,Rosa covillei Greene,Species
+ROWOU,ROLA4,Rosa lapwaiensis,Rosa lapwaiensis H. St. John,Species
+ROWOU,ROPE2,Rosa pecosensis,Rosa pecosensis Cockerell,Species
+ROWOU,ROUL,Rosa ultramontana,Rosa ultramontana (S. Watson) A. Heller,Species
+ROWOU,ROWOA,Rosa woodsii var. arizonica,Rosa woodsii Lindl. var. arizonica (Rydb.) W.C. Martin & C.R. Hutchins,Variety
+ROWOU,ROWOG3,Rosa woodsii var. granulifera,Rosa woodsii Lindl. var. granulifera (Rydb.) W.C. Martin & C.R. Hutchins,Variety
+ROWOU,ROWOU2,Rosa woodsii ssp. ultramontana,Rosa woodsii Lindl. ssp. ultramontana (S. Watson) Roy L. Taylor & MacBryde,Subspecies
+ROWOW,ROAD,Rosa adenosepala,Rosa adenosepala Wooton & Standl.,Species
+ROWOW,ROFE2,Rosa fendleri,Rosa fendleri Crép.,Species
+ROWOW,ROHY2,Rosa hypoleuca,Rosa hypoleuca Wooton & Standl.,Species
+ROWOW,ROMA5,Rosa macounii,Rosa macounii Greene,Species
+ROWOW,RONE2,Rosa neomexicana,Rosa neomexicana Cockerell,Species
+ROWOW,ROST4,Rosa standleyi,Rosa standleyi Rydb.,Species
+ROWOW,ROTE4,Rosa terrens,Rosa terrens Lunell,Species
+ROWOW,ROWOA2,Rosa woodsii var. adenosepala,Rosa woodsii Lindl. var. adenosepala (Wooton & Standl.) W.C. Martin & C.R. Hutchins,Variety
+ROWOW,ROWOF,Rosa woodsii var. fendleri,Rosa woodsii Lindl. var. fendleri (Crép.) Rydb.,Variety
+ROWOW,ROWOH,Rosa woodsii var. hypoleuca,Rosa woodsii Lindl. var. hypoleuca (Wooton & Standl.) W.C. Martin & C.R. Hutchins,Variety
+ROWOW,ROWOM,Rosa woodsii var. macounii,Rosa woodsii Lindl. var. macounii (Greene) W.C. Martin & C.R. Hutchins,Variety
+SAAL5,LAAL5,Laurus albidus,Laurus albidus Nutt.,Species
+SAAL5,LASA6,Laurus sassafras,Laurus sassafras L.,Species
+SAAL5,SAALM2,Sassafras albidum var. molle,Sassafras albidum (Nutt.) Nees var. molle (Raf.) Fernald,Variety
+SAAL5,SAOF5,Sassafras officinale,Sassafras officinale Nees & Eberm.,Species
+SAAL5,SASA17,Sassafras sassafras,"Sassafras sassafras (L.) Karst., nom. inval.",Species
+SAAL5,SAVA7,Sassafras variifolium,Sassafras variifolium (Salisb.) Kuntze,Species
+SAAM2,SAAMW,Salix amygdaloides var. wrightii,Salix amygdaloides Andersson var. wrightii (Andersson) C.K. Schneid.,Variety
+SAAM2,SANIA,Salix nigra var. amygdaloides,Salix nigra Marshall var. amygdaloides (Andersson) Andersson,Variety
+SAAM2,SANIW,Salix nigra var. wrightii,Salix nigra Marshall var. wrightii (Andersson) Andersson,Variety
+SAAM2,SAWR3,Salix wrightii,Salix wrightii Andersson,Species
+SABE2,SABEC,Salix bebbiana var. capreifolia,Salix bebbiana Sarg. var. capreifolia (Fernald) Fernald,Variety
+SABE2,SABED,Salix bebbiana var. depilis,Salix bebbiana Sarg. var. depilis Raup,Variety
+SABE2,SABEL,Salix bebbiana var. luxurians,Salix bebbiana Sarg. var. luxurians (Fernald) Fernald,Variety
+SABE2,SABEP,Salix bebbiana var. perrostrata,Salix bebbiana Sarg. var. perrostrata (Rydb.) C.K. Schneid.,Variety
+SABE2,SABEP2,Salix bebbiana var. projecta,Salix bebbiana Sarg. var. projecta (Fernald) C.K. Schneid.,Variety
+SABE2,SADER,Salix depressa ssp. rostrata,Salix depressa L. ssp. rostrata (Richardson) Hiitonen,Subspecies
+SABE2,SALIO,Salix livida var. occidentalis,Salix livida Wahlenb. var. occidentalis (Andersson) A. Gray,Variety
+SABE2,SALIR,Salix livida var. rostrata,Salix livida Wahlenb. var. rostrata (Richardson) Dippel,Variety
+SABE2,SAPE20,Salix perrostrata,Salix perrostrata Rydb.,Species
+SABE2,SARO6,Salix rostrata,"Salix rostrata Richardson, non Thuill.",Species
+SABE2,SAROC,Salix rostrata var. capreifolia,Salix rostrata Richardson var. capreifolia Fernald,Variety
+SABE2,SAROL,Salix rostrata var. luxurians,Salix rostrata Richardson var. luxurians Fernald,Variety
+SABE2,SAROP,Salix rostrata var. perrostrata,Salix rostrata Richardson var. perrostrata (Rydb.) Fernald,Variety
+SABE2,SAROP2,Salix rostrata var. projecta,Salix rostrata Richardson var. projecta Fernald,Variety
+SABE2,SASTB,Salix starkeana ssp. bebbiana,Salix starkeana Willd. ssp. bebbiana (Sarg.) Youngberg,Subspecies
+SABE2,SAVAO,Salix vagans var. occidentalis,Salix vagans Hook. f. ex Andersson var. occidentalis Andersson,Variety
+SABE2,SAVAR,Salix vagans var. rostrata,Salix vagans Hook. f. ex Andersson var. rostrata (Richardson) Andersson,Variety
+SACU,SAAR26,Sagittaria arifolia,Sagittaria arifolia Nutt. ex J.G. Sm.,Species
+SAEX,SAAR18,Salix argophylla,Salix argophylla Nutt.,Species
+SAEX,SACO7,Salix columbiana,Salix columbiana (Dorn) Argus,Species
+SAEX,SAEXA,Salix exigua var. angustissima,Salix exigua Nutt. var. angustissima (Andersson) Reveal & Broome,Variety
+SAEX,SAEXC,Salix exigua var. columbiana,Salix exigua Nutt. var. columbiana Dorn,Variety
+SAEX,SAEXH,Salix exigua var. hindsiana,Salix exigua Nutt. var. hindsiana (Benth.) Dorn,Variety
+SAEX,SAEXL,Salix exigua var. luteosericea,Salix exigua Nutt. var. luteosericea (Rydb.) C.K. Schneid.,Variety
+SAEX,SAEXN,Salix exigua var. nevadensis,Salix exigua Nutt. var. nevadensis (S. Watson) C.K. Schneid.,Variety
+SAEX,SAEXP,Salix exigua var. parishiana,Salix exigua Nutt. var. parishiana (Rowlee) Jeps.,Variety
+SAEX,SAEXS,Salix exigua var. stenophylla,Salix exigua Nutt. var. stenophylla (Rydb.) C.K. Schneid.,Variety
+SAEX,SAEXV,Salix exigua var. virens,Salix exigua Nutt. var. virens Rowlee,Variety
+SAEX,SAFLA,Salix fluviatilis var. argophylla,Salix fluviatilis Nutt. var. argophylla (Nutt.) Sarg.,Variety
+SAEX,SAHI9,Salix hindsiana,Salix hindsiana Benth.,Species
+SAEX,SAHIL,Salix hindsiana var. leucodendroides,Salix hindsiana Benth. var. leucodendroides (Rowlee) C.R. Ball,Variety
+SAEX,SAHIP3,Salix hindsiana var. parishiana,Salix hindsiana Benth. var. parishiana (Rowlee) C.R. Ball,Variety
+SAEX,SAHIT,Salix hindsiana var. tenuifolia,Salix hindsiana Benth. var. tenuifolia (Andersson) Andersson,Variety
+SAEX,SAINA,Salix interior var. angustissima,Salix interior Rowlee var. angustissima (Andersson) Dayton,Variety
+SAEX,SAINL,Salix interior var. luteosericea,Salix interior Rowlee var. luteosericea (Rydb.) C.K. Schneid.,Variety
+SAEX,SALI2,Salix linearifolia,Salix linearifolia Rydb.,Species
+SAEX,SALOA3,Salix longifolia var. argophylla,Salix longifolia Muhl. var. argophylla (Nutt.) Andersson,Variety
+SAEX,SALOE,Salix longifolia var. exigua,Salix longifolia Muhl. var. exigua (Nutt.) Bebb,Variety
+SAEX,SALOO,Salix longifolia var. opaca,Salix longifolia Muhl. var. opaca Andersson,Variety
+SAEX,SALU3,Salix luteosericea,Salix luteosericea Rydb.,Species
+SAEX,SAMA18,Salix malacophylla,Salix malacophylla Nutt. ex C.R. Ball,Species
+SAEX,SAMAL,Salix macrostachya var. leucodendroides,Salix macrostachya Nutt. var. leucodendroides Rowlee,Variety
+SAEX,SANE6,Salix nevadensis,Salix nevadensis S. Watson,Species
+SAEX,SAPA16,Salix parishiana,Salix parishiana Rowlee,Species
+SAEX,SASEH,Salix sessilifolia var. hindsiana,Salix sessilifolia Nutt. var. hindsiana (Benth.) Andersson,Variety
+SAEX,SASEH2,Salix sessilifolia ssp. hindsiana,Salix sessilifolia Nutt. ssp. hindsiana (Benth.) Andersson,Subspecies
+SAEX,SASEL,Salix sessilifolia var. leucodendroides,Salix sessilifolia Nutt. var. leucodendroides (Rowlee) C.K. Schneid.,Variety
+SAEX,SAST12,Salix stenophylla,Salix stenophylla Rydb.,Species
+SAEX,SATH3,Salix thurberi,Salix thurberi Rowlee,Species
+SALA2,SACH15,Sagittaria chinensis,Sagittaria chinensis Pursh,Species
+SALA2,SAENL3,Sagittaria engelmanniana ssp. longirostra,Sagittaria engelmanniana J.G. Sm. ssp. longirostra (Micheli) Bogin,Subspecies
+SALA2,SAES2,Sagittaria esculenta,Sagittaria esculenta Howell,Species
+SALA2,SALAO,Sagittaria latifolia var. obtusa,Sagittaria latifolia Willd. var. obtusa (Muhl. ex Willd.) Wiegand,Variety
+SALA2,SALAP,Sagittaria latifolia var. pubescens,Sagittaria latifolia Willd. var. pubescens (Muhl. ex Nutt.) J.G. Sm.,Variety
+SALA2,SALO11,Sagittaria longirostra,Sagittaria longirostra (Micheli) J.G. Sm.,Species
+SALA2,SAOB4,Sagittaria obtusa,"Sagittaria obtusa Muhl. ex Willd., non Thunb.",Species
+SALA2,SAOR8,Sagittaria ornithorhyncha,Sagittaria ornithorhyncha Small,Species
+SALA2,SAPL5,Sagittaria planipes,Sagittaria planipes Fernald,Species
+SALA2,SAPU10,Sagittaria pubescens,Sagittaria pubescens Muhl. ex Nutt.,Species
+SALA2,SAVAO2,Sagittaria variabilis var. obtusa,Sagittaria variabilis Engelm. var. obtusa (Muhl. ex Willd.) Engelm.,Variety
+SALA2,SAVI12,Sagittaria viscosa,Sagittaria viscosa C. Mohr,Species
+SALUL,SAAR17,Salix arguta,Salix arguta Andersson,Species
+SALUL,SAARE,Salix arguta var. erythrocoma,Salix arguta Andersson var. erythrocoma (Andersson) Andersson,Variety
+SALUL,SAARL3,Salix arguta var. lasiandra,Salix arguta Andersson var. lasiandra (Benth.) Andersson,Variety
+SALUL,SALA17,Salix lancifolia,Salix lancifolia Andersson,Species
+SALUL,SALA5,Salix lasiandra,Salix lasiandra Benth.,Species
+SALUL,SALAA3,Salix lasiandra var. abramsii,Salix lasiandra Benth. var. abramsii C.R. Ball,Variety
+SALUL,SALAL4,Salix lasiandra var. lyallii,Salix lasiandra Benth. var. lyallii Sarg.,Variety
+SALUL,SALAL5,Salix lasiandra var. lancifolia,Salix lasiandra Benth. var. lancifolia (Andersson) Bebb,Variety
+SALUL,SALAM4,Salix lasiandra var. macrophylla,Salix lasiandra Benth. var. macrophylla (Andersson) Little,Variety
+SALUL,SALAR2,Salix lasiandra var. recomponens,Salix lasiandra Benth. var. recomponens Raup,Variety
+SALUL,SALUM,Salix lucida var. macrophylla,Salix lucida Muhl. var. macrophylla Andersson,Variety
+SALUL,SALY4,Salix lyallii,Salix lyallii (Sarg.) A. Heller,Species
+SALUL,SASP8,Salix speciosa,"Salix speciosa Nutt., non Host nec Hook. & Arn.",Species
+SAMI8,COMI9,Corypha minor,Corypha minor Jacq.,Species
+SAMI8,SAAD3,Sabal adansonii,Sabal adansonii Guersent,Species
+SAMI8,SADE9,Sabal deeringiana,Sabal deeringiana Small,Species
+SAMI8,SAGL13,Sabal glabra,"Sabal glabra Sarg., non Mill.",Species
+SAMI8,SALO14,Sabal louisiana,Sabal louisiana (Darby) Bomhard,Species
+SANIC4,SACA12,Sambucus canadensis,Sambucus canadensis L.,Species
+SANIC4,SACAL2,Sambucus canadensis var. laciniata,Sambucus canadensis L. var. laciniata A. Gray,Variety
+SANIC4,SACAM4,Sambucus caerulea var. mexicana,"Sambucus caerulea Raf. var. mexicana (C. Presl ex DC.) L.D. Benson, orth. var.",Variety
+SANIC4,SACAS2,Sambucus canadensis var. submollis,Sambucus canadensis L. var. submollis Rehder,Variety
+SANIC4,SACEM3,Sambucus cerulea var. mexicana,Sambucus cerulea Raf. var. mexicana (C. Presl ex DC.) L.D. Benson,Variety
+SANIC4,SAME5,Sambucus mexicana,Sambucus mexicana C. Presl ex DC.,Species
+SANIC4,SAOR5,Sambucus orbiculata,Sambucus orbiculata Greene,Species
+SANIC4,SASI3,Sambucus simpsonii,Sambucus simpsonii Rehder ex Sarg.,Species
+SANIC5,SACA52,Sambucus caerulea,"Sambucus caerulea Raf., orth. var.",Species
+SANIC5,SACAN4,Sambucus caerulea var. neomexicana,"Sambucus caerulea Raf. var. neomexicana (Wooton) Rehder, orth. var.",Variety
+SANIC5,SACAV,Sambucus caerulea var. velutina,"Sambucus caerulea Raf. var. velutina (Durand & Hilg.) Schwerin, orth. var.",Variety
+SANIC5,SACE3,Sambucus cerulea,Sambucus cerulea Raf.,Species
+SANIC5,SACEN,Sambucus cerulea var. neomexicana,Sambucus cerulea Raf. var. neomexicana (Wooton) Rehder,Variety
+SANIC5,SACEV,Sambucus cerulea var. velutina,Sambucus cerulea Raf. var. velutina (Durand & Hilg.) Schwerin,Variety
+SANIC5,SAGL14,Sambucus glauca,Sambucus glauca Nutt.,Species
+SANIC5,SAMEC,Sambucus mexicana ssp. cerulea,Sambucus mexicana C. Presl ex DC. ssp. cerulea (Raf.) A.E. Murray,Subspecies
+SANIC5,SAMEC2,Sambucus mexicana var. cerulea,Sambucus mexicana C. Presl ex DC. var. cerulea (Raf.) A.E. Murray,Variety
+SANIC5,SAMEC3,Sambucus mexicana ssp. caerulea,"Sambucus mexicana C. Presl ex DC. ssp. caerulea (Raf.) A.E. Murray, orth. var.",Subspecies
+SANIC5,SAMEC4,Sambucus mexicana var. caerulea,"Sambucus mexicana C. Presl ex DC. var. caerulea (Raf.) A.E. Murray, orth. var.",Variety
+SANIC5,SANE2,Sambucus neomexicana,Sambucus neomexicana Wooton,Species
+SANIC5,SANEV,Sambucus neomexicana var. vestita,Sambucus neomexicana Wooton var. vestita (Wooton & Standl.) Kearney & Peebles,Variety
+SANIC5,SANIC6,Sambucus nigra ssp. caerulea,"Sambucus nigra L. ssp. caerulea (Raf.) R. Bolli, orth. var.",Subspecies
+SANIC5,SAVE3,Sambucus velutina,Sambucus velutina Durand & Hilg.,Species
+SAPA,COPA18,Corypha palmetto,Corypha palmetto Walter,Species
+SAPA,INSC,Inodes schwarzii,Inodes schwarzii O.F. Cook,Species
+SAPA,SAJA6,Sabal jamesiana,Sabal jamesiana Small,Species
+SASI2,SACO4,Salix coulteri,Salix coulteri Andersson,Species
+SASI2,SACU8,Salix cuneata,Salix cuneata Nutt.,Species
+SASI2,SASIC,Salix sitchensis var. congesta,Salix sitchensis Sanson ex Bong. var. congesta (Andersson) Andersson,Variety
+SASI2,SASID,Salix sitchensis var. denudata,Salix sitchensis Sanson ex Bong. var. denudata (Andersson) Andersson,Variety
+SASI2,SASIP2,Salix sitchensis var. parviflora,Salix sitchensis Sanson ex Bong. var. parviflora (Jeps.) Jeps.,Variety
+SASI2,SASIR,Salix sitchensis var. ralphiana,Salix sitchensis Sanson ex Bong. var. ralphiana (Jeps.) Jeps.,Variety
+SCACO2,SCACO4,Scirpus acutus var. occidentalis,Scirpus acutus Muhl. ex Bigelow var. occidentalis (S. Watson) Beetle,Variety
+SCACO2,SCOC5,Scirpus occidentalis,Scirpus occidentalis (S. Watson) Chase,Species
+SCACO2,SCRU11,Scirpus rubiginosus,Scirpus rubiginosus Beetle p.p.,Species
+SCACO2,SCRU9,Schoenoplectus rubiginosus,Schoenoplectus rubiginosus (Beetle) Soják p.p.,Species
+SCAM6,SCAM2,Scirpus americanus,Scirpus americanus Pers.,Species
+SCAM6,SCCH5,Scirpus chilensis,Scirpus chilensis Nees & Meyen ex Kunth,Species
+SCAM6,SCCO17,Scirpus conglomeratus,Scirpus conglomeratus Kunth,Species
+SCAM6,SCOL,Scirpus olneyi,Scirpus olneyi A. Gray,Species
+SCAM6,SCPUL2,Scirpus pungens var. longisetus,Scirpus pungens Vahl var. longisetus Benth. & F. Muell.,Variety
+SCCA11,SCCA,Scirpus californicus,Scirpus californicus (C.A. Mey.) Steud.,Species
+SCCA11,SCCAT,Scirpus californicus var. tereticulmis,Scirpus californicus (C.A. Mey.) Steud. var. tereticulmis (Steud.) Beetle,Variety
+SCCY,SCCYC,Scirpus cyperinus var. condensatus,Scirpus cyperinus (L.) Kunth var. condensatus Fernald,Variety
+SCCY,SCCYE8,Scirpus cyperinus var. eriophorum,Scirpus cyperinus (L.) Kunth var. eriophorum (Michx.) Kunth,Variety
+SCCY,SCCYL,Scirpus cyperinus var. laxus,Scirpus cyperinus (L.) Kunth var. laxus (A. Gray) Beetle,Variety
+SCCY,SCCYP,Scirpus cyperinus var. pelius,Scirpus cyperinus (L.) Kunth var. pelius Fernald,Variety
+SCCY,SCCYR,Scirpus cyperinus var. rubricosus,Scirpus cyperinus (L.) Kunth var. rubricosus (Fernald) Gilly,Variety
+SCCY,SCER3,Scirpus eriophorum,Scirpus eriophorum Michx.,Species
+SCCY,SCRU4,Scirpus rubricosus,Scirpus rubricosus Fernald,Species
+SCTA2,SCLAC,Schoenoplectus lacustris ssp. creber,Schoenoplectus lacustris (L.) Palla ssp. creber (Fernald) Á. Löve & D. Löve,Subspecies
+SCTA2,SCLAC2,Scirpus lacustris ssp. creber,Scirpus lacustris L. ssp. creber (Fernald) T. Koyama,Subspecies
+SCTA2,SCLAG2,Scirpus lacustris ssp. glaucus,Scirpus lacustris L. ssp. glaucus (Rchb.) Hartm.,Subspecies
+SCTA2,SCLAT2,Scirpus lacustris ssp. tabernaemontani,Scirpus lacustris L. ssp. tabernaemontani (C.C. Gmel.) Syme,Subspecies
+SCTA2,SCLAT4,Schoenoplectus lacustris ssp. tabernaemontani,Schoenoplectus lacustris (L.) Palla ssp. tabernaemontani (C.C. Gmel.) Á. Löve & D. Löve,Subspecies
+SCTA2,SCLAV,Schoenoplectus lacustris ssp. validus,Schoenoplectus lacustris (L.) Palla ssp. validus (Vahl) T. Koyama,Subspecies
+SCTA2,SCLAV2,Scirpus lacustris ssp. validus,Scirpus lacustris L. ssp. validus (Vahl) T. Koyama,Subspecies
+SCTA2,SCTA80,Scirpus tabernaemontani,Scirpus tabernaemontani C.C. Gmel.,Species
+SCTA2,SCVA,Scirpus validus,Scirpus validus Vahl,Species
+SCTA2,SCVA3,Schoenoplectus validus,Schoenoplectus validus (Vahl) Á. Löve & D. Löve,Species
+SCTA2,SCVAC,Scirpus validus var. creber,Scirpus validus Vahl var. creber Fernald,Variety
+SCTA2,SCVAC2,Schoenoplectus validus ssp. creber,Schoenoplectus validus (Vahl) Á. Löve & D. Löve ssp. creber (Fernald) Á. Löve & D. Löve,Subspecies
+SCTA2,SCVAL,Schoenoplectus validus ssp. luxurians,Schoenoplectus validus (Vahl) Á. Löve & D. Löve ssp. luxurians (Miq.) Soják,Subspecies
+SERE2,BRSE3,Brahea serrulata,Brahea serrulata (Michx.) H. Wendl.,Species
+SERE2,CORE8,Corypha repens,Corypha repens W. Bartram,Species
+SERE2,SESE10,Serenoa serrulata,Serenoa serrulata (Michx.) G. Nicholson,Species
+SHCA,ELCA15,Elaeagnus canadensis,Elaeagnus canadensis (L.) A. Nelson,Species
+SHCA,LECA13,Lepargyrea canadensis,Lepargyrea canadensis (L.) Greene,Species
+SIPEC2,SICO11,Silphium connatum,Silphium connatum L.,Species
+SIPEC2,SIPEC,Silphium perfoliatum ssp. connatum,Silphium perfoliatum L. ssp. connatum (L.) Cruden,Subspecies
+SIPEC2,SISC5,Silphium scabrum,"Silphium scabrum Moench, non Walter",Species
+SPAI,AGAI,Agrostis airoides,Agrostis airoides Torr.,Species
+SPAN,SPLU4,Sparganium lucidum,Sparganium lucidum Fernald & Eames,Species
+SPAN2,SPEMA,Sparganium emersum var. angustifolium,Sparganium emersum Rehmann var. angustifolium (Michx.) Roy L. Taylor & MacBryde,Variety
+SPAN2,SPEMM,Sparganium emersum var. multipedunculatum,Sparganium emersum Rehmann var. multipedunculatum (Morong) Reveal,Variety
+SPAN2,SPMU3,Sparganium multipedunculatum,Sparganium multipedunculatum (Morong) Rydb.,Species
+SPERS2,SPEUG,Sparganium eurycarpum var. greenei,Sparganium eurycarpum Engelm. var. greenei (Morong) Graebn.,Variety
+SPERS2,SPGR7,Sparganium greenei,Sparganium greenei Morong,Species
+SPEU,SPCA14,Sparganium californicum,Sparganium californicum Greene,Species
+SPEU,SPEUE3,Sparganium eurycarpum ssp. eurycarpum,Sparganium eurycarpum Engelm. ssp. eurycarpum,Subspecies
+SPFL,SPANF,Sparganium androcladum var. fluctuans,Sparganium androcladum (Engelm.) Morong var. fluctuans Engelm. ex Morong,Variety
+SPGL,SPERG3,Sparganium erectum var. glomeratum,Sparganium erectum L. var. glomeratum Beurling ex Laest.,Variety
+SPNA,SPMI,Sparganium minimum,Sparganium minimum Wallr.,Species
+SPNA,SPMI13,Sparganium minimum,"Sparganium minimum (L.) Fr., nom. illeg.",Species
+SPNA,SPNAM,Sparganium natans var. minimum,Sparganium natans L. var. minimum,Variety
+STHE9,STHE4,Strophostyles helvula,"Strophostyles helvula (L.) Elliott, orth. var.",Species
+STHE9,STHEM,Strophostyles helvula var. missouriensis,"Strophostyles helvula (L.) Elliott var. missouriensis (S. Watson) Britton, orth. var.",Variety
+SYLAL4,ASBE8,Aster bellidiflorus,Aster bellidiflorus Willd.,Species
+SYLAL4,ASLA12,Aster lamarckianus,Aster lamarckianus Nees,Species
+SYLAL4,ASLA17,Aster laxus,Aster laxus Willd.,Species
+SYLAL4,ASLA80,Aster lanceolatus,Aster lanceolatus Willd.,Species
+SYLAL4,ASLAS3,Aster lanceolatus ssp. simplex,Aster lanceolatus Willd. ssp. simplex (Willd.) A.G. Jones,Subspecies
+SYLAL4,ASLAS4,Aster lanceolatus var. simplex,Aster lanceolatus Willd. var. simplex (Willd.) A.G. Jones,Variety
+SYLAL4,ASPA35,Aster paniculatus,"Aster paniculatus Lam. p.p., non Mill.",Species
+SYLAL4,ASPAS,Aster paniculatus var. simplex,Aster paniculatus Lam. var. simplex (Willd.) Burgess,Variety
+SYLAL4,ASSI2,Aster simplex,Aster simplex Willd.,Species
+SYLAL4,ASSIE,Aster simplex var. estuarinus,Aster simplex Willd. var. estuarinus B. Boivin,Variety
+SYLAL4,ASSIR,Aster simplex var. ramosissimus,Aster simplex Willd. var. ramosissimus (Torr. & A. Gray) Cronquist,Variety
+SYLAL4,ASTER3,Aster tenuifolius var. ramosissimus,Aster tenuifolius L. var. ramosissimus Torr. & A. Gray,Variety
+SYLAL4,SYSI2,Symphyotrichum simplex,Symphyotrichum simplex (Willd.) Á. Löve & D. Löve,Species
+SYNO2,ASNO,Aster novae-angliae,Aster novae-angliae L.,Species
+SYNO2,LANO,Lasallea novae-angliae,Lasallea novae-angliae (L.) Semple & L. Brouillet,Species
+SYNO2,VINO5,Virgulus novae-angliae,Virgulus novae-angliae (L.) Reveal & Keener,Species
+SYNON,ASEM3,Aster eminens,Aster eminens Willd.,Species
+SYNON,ASJU6,Aster junceus,Aster junceus Aiton,Species
+SYNON,ASLO10,Aster longifolius,Aster longifolius Lam.,Species
+SYNON,ASNO2,Aster novi-belgii,Aster novi-belgii L.,Species
+SYNON,ASSA12,Aster salicifolius,"Aster salicifolius sensu Willd., non Lam. nec Aiton",Species
+SYNON,SYLO3,Symphyotrichum longifolium,"Symphyotrichum longifolium (Lam.) G.L. Nesom, as to type",Species
+THOC2,THOCF,Thuja occidentalis var. fastigiata,Thuja occidentalis L. var. fastigiata H. Jaeger,Variety
+THOC2,THOCM3,Thuja occidentalis f. malonyana,Thuja occidentalis L. f. malonyana C.K. Schneid.,Form
+THOC2,THOCN,Thuja occidentalis var. nigra,Thuja occidentalis L. var. nigra L.H. Bailey,Variety
+THOC2,THOCP3,Thuja occidentalis var. pyramidalis,Thuja occidentalis L. var. pyramidalis Zederb.,Variety
+TIAMA,TIAMN,Tilia americana var. neglecta,Tilia americana L. var. neglecta (Spach) Fosberg,Variety
+TIAMA,TIGL,Tilia glabra,Tilia glabra Vent.,Species
+TIAMA,TINE,Tilia neglecta,Tilia neglecta Spach,Species
+TIAMA,TIPA5,Tilia palmeri,Tilia palmeri F.C. Gates,Species
+TIAMA,TITR2,Tilia truncata,Tilia truncata Spach,Species
+TIAMA,TIVE,Tilia venulosa,Tilia venulosa Sarg.,Species
+TIAMC,TIAU2,Tilia australis,Tilia australis Small,Species
+TIAMC,TICA,Tilia caroliniana,Tilia caroliniana Mill.,Species
+TIAMC,TICAR,Tilia caroliniana var. rhoophila,Tilia caroliniana Mill. var. rhoophila Sarg.,Variety
+TIAMC,TIFL3,Tilia floridana,Tilia floridana Small,Species
+TIAMC,TIFLH,Tilia floridana var. hypoleuca,Tilia floridana Small var. hypoleuca Sarg.,Variety
+TIAMC,TIFLO,Tilia floridana var. oblongifolia,Tilia floridana Small var. oblongifolia Sarg.,Variety
+TIAMC,TIGE2,Tilia georgiana,Tilia georgiana Sarg.,Species
+TIAMC,TILE,Tilia leptophylla,Tilia leptophylla (Vent.) Small,Species
+TIAMC,TILE2,Tilia leucocarpa,Tilia leucocarpa Ashe,Species
+TIAMC,TILEB,Tilia leucocarpa var. brevipedunculata,Tilia leucocarpa Ashe var. brevipedunculata (Sarg.) Ashe,Variety
+TIAMC,TILI3,Tilia littoralis,Tilia littoralis Sarg.,Species
+TIAMC,TIPO4,Tilia porracea,Tilia porracea Ashe,Species
+TIAMC,TIPU,Tilia pubescens,Tilia pubescens Aiton,Species
+TIAMH,TIEB,Tilia eburnea,Tilia eburnea Ashe,Species
+TIAMH,TIHE,Tilia heterophylla,Tilia heterophylla Vent.,Species
+TIAMH,TIHEM,Tilia heterophylla var. michauxii,Tilia heterophylla Vent. var. michauxii (Nutt.) Sarg.,Variety
+TIAMH,TILA5,Tilia lasioclada,Tilia lasioclada Sarg.,Species
+TIAMH,TIMI5,Tilia michauxii,Tilia michauxii Nutt.,Species
+TIAMH,TIMO2,Tilia monticola,Tilia monticola Sarg.,Species
+TIUS,DEUS,Dendropogon usneoides,Dendropogon usneoides (L.) Raf.,Species
+TIUS,REUS,Renealmia usneoides,Renealmia usneoides L.,Species
+TRHY3,BRDI4,Brodiaea dissimulata,Brodiaea dissimulata M. Peck,Species
+TRHY3,BRHY2,Brodiaea hyacinthina,Brodiaea hyacinthina (Lindl.) Baker,Species
+TRHY3,BRHYL,Brodiaea hyacinthina var. lactea,Brodiaea hyacinthina (Lindl.) Baker var. lactea Baker,Variety
+TRHY3,HEHY3,Hesperoscordum hyacinthinum,Hesperoscordum hyacinthinum Lindl.,Species
+TRLA16,BRLA9,Brodiaea laxa,Brodiaea laxa (Benth.) S. Watson,Species
+TRLA16,BRLAC,Brodiaea laxa var. candida,Brodiaea laxa (Benth.) S. Watson var. candida (Greene) Jeps.,Variety
+TRLA16,BRLAN,Brodiaea laxa var. nimia,Brodiaea laxa (Benth.) S. Watson var. nimia Jeps.,Variety
+TRLA16,BRLAT,Brodiaea laxa var. tracyi,Brodiaea laxa (Benth.) S. Watson var. tracyi Jeps.,Variety
+TRLA16,TRAN10,Triteleia angustiflora,Triteleia angustiflora A. Heller,Species
+TRVI,EPCO5,Ephemerum congestum,Ephemerum congestum Moench,Species
+TRVI,TRBR8,Tradescantia brevicaulis,Tradescantia brevicaulis Raf.,Species
+TRVI,TRCO12,Tradescantia congesta,Tradescantia congesta (Moench) D. Don,Species
+TRVI,TRRU6,Tradescantia rupestris,Tradescantia rupestris Raf.,Species
+TRVI,TRSP7,Tradescantia speciosa,Tradescantia speciosa Salisb.,Species
+TRVI,TRVIA,Tradescantia virginiana var. alba,Tradescantia virginiana L. var. alba Hook. ex Raf.,Variety
+TRVI,TRVIB,Tradescantia virginiana var. barbata,Tradescantia virginiana L. var. barbata Raf.,Variety
+TRWO,LUWO2,Lupinaster wormskioldii,Lupinaster wormskioldii (Lehm.) C. Presl,Species
+TRWO,TRFE2,Trifolium fendleri,Trifolium fendleri Greene,Species
+TRWO,TRFI2,Trifolium fimbriatum,Trifolium fimbriatum Lindl.,Species
+TRWO,TRHE3,Trifolium heterodon,Trifolium heterodon Torr. & A. Gray,Species
+TRWO,TRINF,Trifolium involucratum var. fendleri,Trifolium involucratum Ortega var. fendleri (Greene) McDermott,Variety
+TRWO,TRINF2,Trifolium involucratum var. fimbriatum,Trifolium involucratum Ortega var. fimbriatum (Lindl.) McDermott,Variety
+TRWO,TRINH,Trifolium involucratum var. heterodon,Trifolium involucratum Ortega var. heterodon (Torr. & A. Gray) S. Watson,Variety
+TRWO,TRINK,Trifolium involucratum var. kennedianum,Trifolium involucratum Ortega var. kennedianum McDermott,Variety
+TRWO,TRKE,Trifolium kennedianum,Trifolium kennedianum (McDermott) A. Nelson & J.F. Macbr.,Species
+TRWO,TRSP6,Trifolium spinulosum,Trifolium spinulosum Douglas ex Hook.,Species
+TRWO,TRWIF,Trifolium willdenovii var. fimbriatum,Trifolium willdenovii Spreng. var. fimbriatum (Lindl.) Ewan,Variety
+TRWO,TRWIK,Trifolium willdenovii var. kennedianum,Trifolium willdenovii Spreng. var. kennedianum (McDermott) Ewan,Variety
+TRWO,TRWOF,Trifolium wormskioldii var. fimbriatum,Trifolium wormskioldii Lehm. var. fimbriatum (Lindl.) Jeps.,Variety
+TRWO,TRWOK,Trifolium wormskioldii var. kennedianum,Trifolium wormskioldii Lehm. var. kennedianum (McDermott) Jeps.,Variety
+TYAN,TYANC,Typha angustifolia var. calumetensis,Typha angustifolia L. var. calumetensis Peattie,Variety
+TYAN,TYANE,Typha angustifolia var. elongata,Typha angustifolia L. var. elongata (Dudley) Wiegand,Variety
+TYDO,TYAN2,Typha angustata,Typha angustata Bory & Chaubard,Species
+ULRU,ULFU,Ulmus fulva,Ulmus fulva Michx.,Species
+VAME,VACO6,Vaccinium coccineum,Vaccinium coccineum Piper,Species
+VAME,VAGL,Vaccinium globulare,Vaccinium globulare Rydb.,Species
+VAME,VAMER,Vaccinium membranaceum var. rigidum,Vaccinium membranaceum Douglas ex Torr. var. rigidum (Hook.) Fernald,Variety
+VAOV2,VAOVS,Vaccinium ovatum var. saporosum,Vaccinium ovatum Pursh var. saporosum Jeps.,Variety
+VAOX,OXHA,Oxycoccus hagerupii,Oxycoccus hagerupii Á. Löve & D. Löve,Species
+VAOX,OXIN3,Oxycoccus intermedius,Oxycoccus intermedius (A. Gray) Rydb.,Species
+VAOX,OXMI3,Oxycoccus microcarpos,Oxycoccus microcarpos Turcz. ex Rupr.,Species
+VAOX,OXOV,Oxycoccus ovalifolius,Oxycoccus ovalifolius (Michx.) A.E. Porsild,Species
+VAOX,OXOX,Oxycoccus oxycoccos,Oxycoccus oxycoccos (L.) MacMill.,Species
+VAOX,OXOX2,Oxycoccus oxycoccos,Oxycoccus oxycoccos (L.) Adolphi,Species
+VAOX,OXPA4,Oxycoccus palustris,Oxycoccus palustris Pers.,Species
+VAOX,OXPAI,Oxycoccus palustris var. intermedius,Oxycoccus palustris Pers. var. intermedius (A. Gray) Howell,Variety
+VAOX,OXPAM,Oxycoccus palustris ssp. microphyllus,Oxycoccus palustris Pers. ssp. microphyllus (Lange) Á. Löve & D. Löve,Subspecies
+VAOX,OXPAO,Oxycoccus palustris var. ovalifolius,Oxycoccus palustris Pers. var. ovalifolius (Michx.) Seymour,Variety
+VAOX,OXQU,Oxycoccus quadripetalus,Oxycoccus quadripetalus Gilib.,Species
+VAOX,OXQUM,Oxycoccus quadripetalus var. microphyllus,Oxycoccus quadripetalus Gilib. var. microphyllus (Lange) A.E. Porsild,Variety
+VAOX,VAMI,Vaccinium microcarpos,Vaccinium microcarpos (Turcz. ex Rupr.) Schmalh.,Species
+VAOX,VAOXI,Vaccinium oxycoccos var. intermedium,Vaccinium oxycoccos L. var. intermedium A. Gray,Variety
+VAOX,VAOXM,Vaccinium oxycoccos var. microphyllum,Vaccinium oxycoccos L. var. microphyllum (Lange) J. Rousseau & Raymond,Variety
+VAOX,VAOXM2,Vaccinium oxycoccos ssp. microphyllum,Vaccinium oxycoccos L. ssp. microphyllum (Lange) J. Feilberg,Subspecies
+VAOX,VAOXO,Vaccinium oxycoccos var. ovalifolium,Vaccinium oxycoccos L. var. ovalifolium Michx.,Variety
+VIOPA2,VIOPT2,Viburnum opulus ssp. trilobum,Viburnum opulus L. ssp. trilobum (Marshall) R.T. Clausen,Subspecies
+VIOPA2,VITR8,Viburnum trilobum,Viburnum trilobum Marshall,Species
+WAFI,BRFI2,Brahea filamentosa,Brahea filamentosa (Fenzi) H. Wendl.,Species
+WAFI,BRFI3,Brahea filifera,"Brahea filifera W. Watson, nom. inval.",Species
+WAFI,NEFI2,Neowashingtonia filamentosa,Neowashingtonia filamentosa (Fenzi) Sudw.,Species
+WAFI,PRFI,Pritchardia filamentosa,Pritchardia filamentosa Fenzi,Species
+WAFI,PRFI2,Pritchardia filifera,Pritchardia filifera Linden ex André,Species
+WAFI,WAFI2,Washingtonia filamentosa,Washingtonia filamentosa (Fenzi) Kuntze,Species
+WAFI,WAFIR,Washingtonia filifera var. robusta,Washingtonia filifera (Linden ex André) H. Wendl. var. robusta Parish,Variety
+YUFI,YUCO3,Yucca concava,Yucca concava Haw.,Species
+YUFI,YUFIC,Yucca filamentosa var. concava,Yucca filamentosa L. var. concava (Haw.) Baker,Variety

@@ -1,0 +1,178 @@
+use_type_id,category,subcategory
+1,Drug,Abortifacient
+2,Drug,Adjuvant
+3,Drug,Alterative
+4,Drug,Analgesic
+5,Drug,Anesthetic
+6,Drug,Anthelmintic
+7,Drug,Anticonvulsive
+8,Drug,Antidiarrheal
+9,Drug,Antidote
+10,Drug,Antiemetic
+11,Drug,Antihemorrhagic
+12,Drug,Antirheumatic (External)
+13,Drug,Antirheumatic (Internal)
+14,Drug,Basket Medicine
+15,Drug,Blood Medicine
+16,Drug,Breast Treatment
+17,Drug,Burn Dressing
+18,Drug,Cancer Treatment
+19,Drug,Carminative
+20,Drug,Cathartic
+21,Drug,Ceremonial Medicine
+22,Drug,Cold Remedy
+23,Drug,Contraceptive
+24,Drug,Cough Medicine
+25,Drug,Dermatological Aid
+26,Drug,Diaphoretic
+27,Drug,Dietary Aid
+28,Drug,Disinfectant
+29,Drug,Diuretic
+30,Drug,Ear Medicine
+31,Drug,Emetic
+32,Drug,Expectorant
+33,Drug,Eye Medicine
+34,Drug,Febrifuge
+35,Drug,Gastrointestinal Aid
+36,Drug,Gynecological Aid
+37,Drug,Hallucinogen
+38,Drug,Heart Medicine
+39,Drug,Hemorrhoid Remedy
+40,Drug,Hemostat
+41,Drug,Herbal Steam
+42,Drug,Hunting Medicine
+43,Drug,Hypotensive
+44,Drug,Internal Medicine
+45,Drug,Kidney Aid
+46,Drug,Laxative
+47,Drug,Liver Aid
+48,Drug,Love Medicine
+49,Drug,Misc. Disease Remedy
+50,Drug,Narcotic
+51,Drug,Nose Medicine
+52,Drug,Oral Aid
+53,Drug,Orthopedic Aid
+54,Drug,Other
+55,Drug,Panacea
+56,Drug,Pediatric Aid
+57,Drug,Poison
+58,Drug,Poultice
+59,Drug,Preventive Medicine
+60,Drug,Psychological Aid
+61,Drug,Pulmonary Aid
+62,Drug,Reproductive Aid
+63,Drug,Respiratory Aid
+64,Drug,Sedative
+65,Drug,Snake Bite Remedy
+66,Drug,Sports Medicine
+67,Drug,Stimulant
+68,Drug,Strengthener
+69,Drug,Throat Aid
+70,Drug,Tonic
+71,Drug,Toothache Remedy
+72,Drug,Tuberculosis Remedy
+73,Drug,Unspecified
+74,Drug,Urinary Aid
+75,Drug,Venereal Aid
+76,Drug,Vertigo Medicine
+77,Drug,Veterinary Aid
+78,Drug,Witchcraft Medicine
+79,Dye,Black
+80,Dye,Blue
+81,Dye,Blue-Black
+82,Dye,Brown
+83,Dye,Gray
+84,Dye,Green
+85,Dye,Mordant
+86,Dye,Orange
+87,Dye,Orange-Red
+88,Dye,Orange-Yellow
+89,Dye,Purple
+90,Dye,Red
+91,Dye,Red-Brown
+92,Dye,Unspecified
+93,Dye,White
+94,Dye,Yellow
+95,Fiber,Basketry
+96,Fiber,Brushes & Brooms
+97,Fiber,Building Material
+98,Fiber,Canoe Material
+99,Fiber,Caulking Material
+100,Fiber,Clothing
+101,Fiber,Cordage
+102,Fiber,Furniture
+103,Fiber,"Mats, Rugs & Bedding"
+104,Fiber,Other
+105,Fiber,Scouring Material
+106,Fiber,Sewing Material
+107,Fiber,Snow Gear
+108,Fiber,Sporting Equipment
+109,Fiber,Unspecified
+110,Food,Appetizer
+111,Food,Baby Food
+112,Food,Beverage
+113,Food,Bread & Cake
+114,Food,Candy
+115,Food,Cooking Agent
+116,Food,Dessert
+117,Food,Dietary Aid
+118,Food,Dried Food
+119,Food,Fodder
+120,Food,Forage
+121,Food,Frozen Food
+122,Food,Fruit
+123,Food,Ice Cream
+124,Food,Pie & Pudding
+125,Food,Porridge
+126,Food,Preservative
+127,Food,Preserves
+128,Food,Sauce & Relish
+129,Food,Snack Food
+130,Food,Soup
+131,Food,Special Food
+132,Food,Spice
+133,Food,Staple
+134,Food,Starvation Food
+135,Food,Substitution Food
+136,Food,Sweetener
+137,Food,Unspecified
+138,Food,Vegetable
+139,Food,Winter Use Food
+140,Other,Cash Crop
+141,Other,Ceremonial Items
+142,Other,Cleaning Agent
+143,Other,Containers
+144,Other,Cooking Tools
+145,Other,Decorations
+146,Other,Designs
+147,Other,Fasteners
+148,Other,Fertilizer
+149,Other,Fuel
+150,Other,Good Luck Charm
+151,Other,Hide Preparation
+152,Other,Hunting & Fishing Item
+153,Other,Incense & Fragrance
+154,Other,Insecticide
+155,Other,Jewelry
+156,Other,Lighting
+157,Other,Malicious Charm
+158,Other,Musical Instrument
+159,Other,Paint
+160,Other,Paper
+161,Other,Plant Indicator
+162,Other,Preservative
+163,Other,Protection
+164,Other,Sacred Items
+165,Other,Season Indicator
+166,Other,Smoke Plant
+167,Other,Smoking Tools
+168,Other,Snuff
+169,Other,Soap
+170,Other,Stable Gear
+171,Other,Tools
+172,Other,Toys & Games
+173,Other,Unspecified
+174,Other,Walking Sticks
+175,Other,Water Indicator
+176,Other,Waterproofing Agent
+177,Other,Weapon

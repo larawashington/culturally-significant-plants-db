@@ -1,0 +1,995 @@
+plant_id,name,name_type
+ACMI2,Achillea millefolium,accepted
+AECA,Aesculus californica,accepted
+ALBIB,Allium bisceptrum var. bisceptrum,accepted
+ALHY,Allium hyalinum,accepted
+ALIN2,Alnus incana,accepted
+ALINR,Alnus incana ssp. rugosa,accepted
+ALRU2,Alnus rubra,accepted
+ALUN,Allium unifolium,accepted
+AMBR2,Amphicarpaea bracteata,accepted
+ANCA10,Anemopsis californica,accepted
+APAM,Apios americana,accepted
+APCA,Apocynum cannabinum,accepted
+ARCAC,Artemisia campestris ssp. caudata,accepted
+ARDR4,Artemisia dracunculus,accepted
+AREG,Argentina egedii,accepted
+ARFR4,Artemisia frigida,accepted
+ARGI,Arundinaria gigantea,accepted
+ARLU,Artemisia ludoviciana,accepted
+ARME,Arbutus menziesii,accepted
+ARVI4,Arctostaphylos viscida,accepted
+ASCA,Asarum canadense,accepted
+ASCO,Asclepias cordifolia,accepted
+ASFA,Asclepias fascicularis,accepted
+ASSP,Asclepias speciosa,accepted
+ASSY,Asclepias syriaca,accepted
+ASTR,Asimina triloba,accepted
+ASTU,Asclepias tuberosa,accepted
+BAAU,Baptisia australis,accepted
+BRCO3,Brodiaea coronaria,accepted
+CAAM2,Callicarpa americana,accepted
+CABA4,Carex barbarae,accepted
+CACI2,Calandrinia ciliata,accepted
+CAGI10,Carnegiea gigantea,accepted
+CAIL2,Carya illinoinensis,accepted
+CALU9,Calochortus luteus,accepted
+CAOB3,Carex obnupta,accepted
+CAQUB2,Camassia quamash ssp. breviflora,accepted
+CAQUQ,Camassia quamash ssp. quamash,accepted
+CASU3,Calochortus superbus,accepted
+CAVE3,Calochortus venustus,accepted
+CEAM,Ceanothus americanus,accepted
+CECA4,Cercis canadensis,accepted
+CECU,Ceanothus cuneatus,accepted
+CEHE,Ceanothus herbaceus,accepted
+CELA,Celtis laevigata,accepted
+CEOR9,Cercis orbiculata,accepted
+CHPO3,Chlorogalum pomeridianum,accepted
+COES,Colocasia esculenta,accepted
+COSE16,Cornus sericea,accepted
+COSEO,Cornus sericea ssp. occidentalis,accepted
+COSES,Cornus sericea ssp. sericea,accepted
+CYACA2,Cylindropuntia acanthocarpa var. acanthocarpa,accepted
+CYER,Cyperus eragrostis,accepted
+DICA14,Dichelostemma capitatum,accepted
+DICAC5,Dichelostemma capitatum ssp. capitatum,accepted
+DICAP,Dichelostemma capitatum ssp. pauciflorum,accepted
+ECAN2,Echinacea angustifolia,accepted
+ECPU,Echinacea purpurea,accepted
+EPNE,Ephedra nevadensis,accepted
+EPVI,Ephedra viridis,accepted
+ERAQ,Eryngium aquaticum,accepted
+ERCA6,Eriodictyon californicum,accepted
+ERPH,Erigeron philadelphicus,accepted
+FRAF2,Fritillaria affinis,accepted
+FRAM2,Fraxinus americana,accepted
+FRCA5,Fritillaria camschatcensis,accepted
+FRCA6,Fremontodendron californicum,accepted
+FRCH,Fragaria chiloensis,accepted
+FRCHC,Fragaria chiloensis ssp. chiloensis,accepted
+FRCHL,Fragaria chiloensis ssp. lucida,accepted
+FRCHP,Fragaria chiloensis ssp. pacifica,accepted
+FRCHS2,Fragaria chiloensis ssp. sandwicensis,accepted
+FRNI,Fraxinus nigra,accepted
+FRVE,Fragaria vesca,accepted
+FRVI,Fragaria virginiana,accepted
+GUSA2,Gutierrezia sarothrae,accepted
+GYDI,Gymnocladus dioicus,accepted
+HEAN3,Helianthus annuus,accepted
+HEAR5,Heteromeles arbutifolia,accepted
+HEFA,Hemizonia fasciculata,accepted
+HEWH,Hesperoyucca whipplei,accepted
+HIHIA,Hierochloe hirta ssp. arctica,accepted
+HIOD,Hierochloe odorata,accepted
+HYHYH,Hypericum hypericoides ssp. hypericoides,accepted
+ILVO,Ilex vomitoria,accepted
+IRDO,Iris douglasiana,accepted
+IRFE,Iris fernaldii,accepted
+IRMA,Iris macrosiphon,accepted
+IRMI,Iris missouriensis,accepted
+IRPU,Iris purdyi,accepted
+IRVI,Iris virginica,accepted
+JUARL,Juncus arcticus ssp. littoralis,accepted
+JUEF,Juncus effusus,accepted
+JULE,Juncus lesueurii,accepted
+JUNI,Juglans nigra,accepted
+JUPI,Juniperus pinchotii,accepted
+JUSC2,Juniperus scopulorum,accepted
+JUTE2,Juncus textilis,accepted
+JUVI,Juniperus virginiana,accepted
+LECA8,Lespedeza capitata,accepted
+LEGR,Ledum groenlandicum,accepted
+LERE7,Lewisia rediviva,accepted
+LIPA,Lilium pardalinum,accepted
+LIST2,Liquidambar styraciflua,accepted
+LOCA2,Lobelia cardinalis,accepted
+LOIN,Lobelia inflata,accepted
+LOSI,Lobelia siphilitica,accepted
+LUNO,Lupinus nootkatensis,accepted
+LUPE3,Lupinus perennis,accepted
+MAEL,Madia elegans,accepted
+MAES,Manihot esculenta,accepted
+MAIN3,Mangifera indica,accepted
+MASA,Madia sativa,accepted
+MEDI,Mentzelia dispersa,accepted
+MOCA6,Morella californica,accepted
+MOFI,Monarda fistulosa,accepted
+MOPU,Monarda punctata,accepted
+MORU2,Morus rubra,accepted
+MURI2,Muhlenbergia rigens,accepted
+NODE3,Notholithocarpus densiflorus,accepted
+NOMI,Nolina microcarpa,accepted
+OEBI,Oenothera biennis,accepted
+PAIN3,Parthenium integrifolium,accepted
+PAIN6,Passiflora incarnata,accepted
+PAQU,Panax quinquefolius,accepted
+PEGR7,Penstemon grandiflorus,accepted
+PIED,Pinus edulis,accepted
+PIMO,Pinus monophylla,accepted
+PIPA2,Pinus palustris,accepted
+PIRA2,Pinus radiata,accepted
+PIRE,Pinus resinosa,accepted
+PISA2,Pinus sabiniana,accepted
+PISI,Picea sitchensis,accepted
+PLCI2,Platanthera ciliaris,accepted
+PLOC,Platanus occidentalis,accepted
+POAN3,Populus angustifolia,accepted
+POBAT,Populus balsamifera ssp. trichocarpa,accepted
+POFR2,Populus fremontii,accepted
+POIN3,Poliomintha incana,accepted
+POTR5,Populus tremuloides,accepted
+PRAM,Prunus americana,accepted
+PREM,Prunus emarginata,accepted
+PRGL2,Prosopis glandulosa,accepted
+PRGLT,Prosopis glandulosa var. torreyana,accepted
+PRIL,Prunus ilicifolia,accepted
+PRPA2,Proboscidea parviflora,accepted
+PRPU,Prosopis pubescens,accepted
+PRVE,Prosopis velutina,accepted
+PRVI,Prunus virginiana,accepted
+PSME,Pseudotsuga menziesii,accepted
+QUAG,Quercus agrifolia,accepted
+QUBI,Quercus bicolor,accepted
+QUDO,Quercus douglasii,accepted
+QUKE,Quercus kelloggii,accepted
+QURU,Quercus rubra,accepted
+QUSH,Quercus shumardii,accepted
+QUWI2,Quercus wislizeni,accepted
+RACO3,Ratibida columnifera,accepted
+RAPI,Ratibida pinnata,accepted
+RHAR4,Rhus aromatica,accepted
+RHARA,Rhus aromatica var. arenaria,accepted
+RHARA2,Rhus aromatica var. aromatica,accepted
+RHARS,Rhus aromatica var. serotina,accepted
+RHGL,Rhus glabra,accepted
+RHTR,Rhus trilobata,accepted
+RHTRA,Rhus trilobata var. anisophylla,accepted
+RHTRP,Rhus trilobata var. pilosissima,accepted
+RHTRQ,Rhus trilobata var. quinata,accepted
+RHTRR,Rhus trilobata var. racemulosa,accepted
+RHTRS,Rhus trilobata var. simplicifolia,accepted
+RHTRT,Rhus trilobata var. trilobata,accepted
+RIAU,Ribes aureum,accepted
+RIAUA,Ribes aureum var. aureum,accepted
+RIAUG,Ribes aureum var. gracillimum,accepted
+RIAUV,Ribes aureum var. villosum,accepted
+ROVI2,Rosa virginiana,accepted
+ROVIL,Rosa virginiana var. lamprophylla,accepted
+ROVIV2,Rosa virginiana var. virginiana,accepted
+ROWOG,Rosa woodsii var. glabrata,accepted
+ROWOG2,Rosa woodsii var. gratissima,accepted
+ROWOU,Rosa woodsii var. ultramontana,accepted
+ROWOW,Rosa woodsii var. woodsii,accepted
+RUID,Rubus idaeus,accepted
+RUSP,Rubus spectabilis,accepted
+SAAL5,Sassafras albidum,accepted
+SAAM2,Salix amygdaloides,accepted
+SAAP2,Salvia apiana,accepted
+SABE2,Salix bebbiana,accepted
+SACO6,Salvia columbariae,accepted
+SACU,Sagittaria cuneata,accepted
+SAEX,Salix exigua,accepted
+SAHU2,Salix humilis,accepted
+SALA2,Sagittaria latifolia,accepted
+SALU,Salix lucida,accepted
+SALUL,Salix lucida ssp. lasiandra,accepted
+SAMI8,Sabal minor,accepted
+SANIC4,Sambucus nigra ssp. canadensis,accepted
+SANIC5,Sambucus nigra ssp. cerulea,accepted
+SAPA,Sabal palmetto,accepted
+SASI2,Salix sitchensis,accepted
+SCACO2,Schoenoplectus acutus var. occidentalis,accepted
+SCAM6,Schoenoplectus americanus,accepted
+SCCA11,Schoenoplectus californicus,accepted
+SCCY,Scirpus cyperinus,accepted
+SCTA2,Schoenoplectus tabernaemontani,accepted
+SERE2,Serenoa repens,accepted
+SHCA,Shepherdia canadensis,accepted
+SIPE2,Silphium perfoliatum,accepted
+SIPEC2,Silphium perfoliatum var. connatum,accepted
+SIPEP,Silphium perfoliatum var. perfoliatum,accepted
+SPAI,Sporobolus airoides,accepted
+SPAM,Sparganium americanum,accepted
+SPAN,Sparganium androcladum,accepted
+SPAN2,Sparganium angustifolium,accepted
+SPER,Sparganium erectum,accepted
+SPERS2,Sparganium erectum ssp. stoloniferum,accepted
+SPEU,Sparganium eurycarpum,accepted
+SPFL,Sparganium fluctuans,accepted
+SPGL,Sparganium glomeratum,accepted
+SPHY,Sparganium hyperboreum,accepted
+SPNA,Sparganium natans,accepted
+STHE9,Strophostyles helvola,accepted
+SYAL,Symphoricarpos albus,accepted
+SYLAL4,Symphyotrichum lanceolatum ssp. lanceolatum var. lanceolatum,accepted
+SYNO2,Symphyotrichum novae-angliae,accepted
+SYNON,Symphyotrichum novi-belgii var. novi-belgii,accepted
+SYVU,Syringa vulgaris,accepted
+THOC2,Thuja occidentalis,accepted
+THPL,Thuja plicata,accepted
+TIAM,Tilia americana,accepted
+TIAMA,Tilia americana var. americana,accepted
+TIAMC,Tilia americana var. caroliniana,accepted
+TIAMH,Tilia americana var. heterophylla,accepted
+TIUS,Tillandsia usneoides,accepted
+TRHY3,Triteleia hyacinthina,accepted
+TRIX,Triteleia ixioides,accepted
+TRLA16,Triteleia laxa,accepted
+TRLA4,Trichostema lanceolatum,accepted
+TRVI,Tradescantia virginiana,accepted
+TRWO,Trifolium wormskioldii,accepted
+TSCA,Tsuga canadensis,accepted
+TSHE,Tsuga heterophylla,accepted
+TYAN,Typha angustifolia,accepted
+TYDO,Typha domingensis,accepted
+TYLA,Typha latifolia,accepted
+ULPU,Ulmus pumila,accepted
+ULRU,Ulmus rubra,accepted
+UMCA,Umbellularia californica,accepted
+VADE,Vaccinium deliciosum,accepted
+VAME,Vaccinium membranaceum,accepted
+VAOV2,Vaccinium ovatum,accepted
+VAOX,Vaccinium oxycoccos,accepted
+VAPA,Vaccinium parvifolium,accepted
+VASC,Vaccinium scoparium,accepted
+VIOPA2,Viburnum opulus var. americanum,accepted
+WAFI,Washingtonia filifera,accepted
+YUFI,Yucca filamentosa,accepted
+ZAAM,Zanthoxylum americanum,accepted
+ZAPU,Zamia pumila,accepted
+ALBI2,Allium bisceptrum,accepted
+ARCA12,Artemisia campestris,accepted
+CAQU2,Camassia quamash,accepted
+CYAC8,Cylindropuntia acanthocarpa,accepted
+HIHI,Hierochloe hirta,accepted
+HYHY,Hypericum hypericoides,accepted
+JUAR2,Juncus arcticus,accepted
+POBA2,Populus balsamifera,accepted
+ROWO,Rosa woodsii,accepted
+SANI4,Sambucus nigra,accepted
+SCAC3,Schoenoplectus acutus,accepted
+SYLA6,Symphyotrichum lanceolatum,accepted
+SYNO3,Symphyotrichum novi-belgii,accepted
+VIOP,Viburnum opulus,accepted
+CAGI10,Carnegia gigantea,synonym
+CYACA2,Opuntia acanthocarpa,synonym
+HEWH,Yucca whipplei,synonym
+JUARL,Juncus balticus,synonym
+NODE3,Lithocarpus densiflorus,synonym
+STHE9,Strophostyles helvula,synonym
+ALINR,Alnus incana var. americana,synonym
+ALINR,Alnus rugosa,synonym
+ALINR,Alnus rugosa var. americana,synonym
+ALRU2,Alnus oregona,synonym
+ALRU2,Alnus oregona var. pinnatisecta,synonym
+ANCA10,Anemopsis californica var. subglabra,synonym
+APAM,Apios americana var. turrigera,synonym
+APAM,Glycine apios,synonym
+APCA,Apocynum cannabinum var. angustifolium,synonym
+APCA,Apocynum cannabinum var. glaberrimum,synonym
+APCA,Apocynum cannabinum var. greeneanum,synonym
+APCA,Apocynum cannabinum var. hypericifolium,synonym
+APCA,Apocynum cannabinum var. nemorale,synonym
+APCA,Apocynum cannabinum var. pubescens,synonym
+APCA,Apocynum cannabinum var. suksdorfii,synonym
+APCA,Apocynum hypericifolium,synonym
+APCA,Apocynum pubescens,synonym
+APCA,Apocynum sibiricum,synonym
+APCA,Apocynum sibiricum var. cordigerum,synonym
+APCA,Apocynum sibiricum var. farwellii,synonym
+APCA,Apocynum sibiricum var. salignum,synonym
+APCA,Apocynum suksdorfii,synonym
+APCA,Apocynum suksdorfii var. angustifolium,synonym
+ARCAC,Artemisia caudata,synonym
+ARCAC,Artemisia campestris var. caudata,synonym
+ARCAC,Artemisia caudata var. calvens,synonym
+ARCAC,Artemisia forwoodii,synonym
+ARCAC,Oligosporus caudatus,synonym
+ARCAC,Oligosporus campestris ssp. caudatus,synonym
+ARDR4,Artemisia dracunculoides,synonym
+ARDR4,Artemisia dracunculoides var. dracunculina,synonym
+ARDR4,Artemisia dracunculus ssp. glauca,synonym
+ARDR4,Artemisia dracunculus var. glauca,synonym
+ARDR4,Artemisia glauca,synonym
+ARDR4,Artemisia glauca var. dracunculina,synonym
+ARDR4,Oligosporus dracunculus,synonym
+ARDR4,Oligosporus dracunculus ssp. dracunculinus,synonym
+ARDR4,Oligosporus dracunculus ssp. glaucus,synonym
+ARGI,Arundinaria gigantea ssp. gigantea,synonym
+ARGI,Arundinaria gigantea ssp. macrosperma,synonym
+ARGI,Arundinaria macrosperma,synonym
+ASCA,Asarum acuminatum,synonym
+ASCA,Asarum canadense var. acuminatum,synonym
+ASCA,Asarum canadense var. ambiguum,synonym
+ASCA,Asarum canadense var. reflexum,synonym
+ASCA,Asarum reflexum,synonym
+ASCA,Asarum rubrocinctum,synonym
+ASCO,Gomphocarpus cordifolius,synonym
+ASFA,Asclepias mexicana,synonym
+ASSP,Asclepias giffordii,synonym
+ASSY,Asclepias intermedia,synonym
+ASSY,Asclepias kansana,synonym
+ASSY,Asclepias syriaca var. kansana,synonym
+ASTR,Orchidocarpum arietinum,synonym
+CAAM2,Callicarpa americana var. lactea,synonym
+CACI2,Calandrinia ciliata var. menziesii,synonym
+CAGI10,Cereus giganteus,synonym
+CAIL2,Carya oliviformis,synonym
+CAIL2,Carya pecan,synonym
+CAIL2,Hicoria pecan,synonym
+CAOB3,Carex magnifica,synonym
+CAQUB2,Camassia quamash var. breviflora,synonym
+CAQUQ,Camassia quamash ssp. teapeae,synonym
+CAQUQ,Phalangium quamash,synonym
+CASU3,Calochortus luteus var. citrinus,synonym
+CAVE3,Calochortus venustus var. carolii,synonym
+CAVE3,Calochortus venustus var. purpurascens,synonym
+CAVE3,Calochortus venustus var. sanguineus,synonym
+CAVE3,Calochortus venustus var. sulphureus,synonym
+CEAM,Ceanothus americanus var. intermedius,synonym
+CEAM,Ceanothus americanus var. pitcheri,synonym
+CEAM,Ceanothus intermedius,synonym
+CEHE,Ceanothus herbaceus var. pubescens,synonym
+CEHE,Ceanothus ovatus,synonym
+CEHE,Ceanothus ovatus var. pubescens,synonym
+CEHE,Ceanothus pubescens,synonym
+CELA,Celtis mississippiensis,synonym
+CEOR9,Cercis canadensis var. orbiculata,synonym
+CEOR9,Cercis occidentalis var. orbiculata,synonym
+COSEO,Cornus alba var. californica,synonym
+COSEO,Cornus alba var. occidentalis,synonym
+COSEO,Cornus ×californica,synonym
+COSEO,Cornus occidentalis,synonym
+COSEO,Cornus stolonifera var. californica,synonym
+COSEO,Cornus stolonifera var. occidentalis,synonym
+COSES,Cornus alba,synonym
+COSES,Cornus alba var. baileyi,synonym
+COSES,Cornus alba var. interior,synonym
+COSES,Cornus alba ssp. stolonifera,synonym
+COSES,Cornus alba var. sibirica,synonym
+COSES,Cornus baileyi,synonym
+COSES,Cornus instolonea,synonym
+COSES,Cornus interior,synonym
+COSES,Cornus sericea var. interior,synonym
+COSES,Cornus sericea ssp. stolonifera,synonym
+COSES,Cornus stolonifera,synonym
+COSES,Cornus stolonifera var. baileyi,synonym
+COSES,Cornus stolonifera var. coloradensis,synonym
+COSES,Cornus stolonifera var. interior,synonym
+COSES,Cornus stolonifera var. stolonifera,synonym
+COSES,Swida instolonea,synonym
+COSES,Swida sericea,synonym
+COSES,Swida stolonifera,synonym
+CYACA2,Opuntia acanthocarpa var. acanthocarpa,synonym
+CYER,Cyperus vegetus,synonym
+DICAC5,Brodiaea capitata,synonym
+DICAC5,Brodiaea pulchella,synonym
+DICAC5,Dichelostemma lacuna-vernalis,synonym
+DICAC5,Dichelostemma pulchellum,synonym
+DICAC5,Dichelostemma pulchellum var. capitatum,synonym
+DICAC5,Hookera pulchella,synonym
+DICAP,Brodiaea pulchella var. pauciflora,synonym
+DICAP,Dichelostemma pulchellum var. pauciflorum,synonym
+ECPU,Brauneria purpurea,synonym
+ECPU,Echinacea purpurea var. arkansana,synonym
+ECPU,Rudbeckia purpurea,synonym
+FRAM2,Fraxinus americana var. biltmoreana,synonym
+FRAM2,Fraxinus americana var. crassifolia,synonym
+FRAM2,Fraxinus americana var. curtissii,synonym
+FRAM2,Fraxinus americana var. juglandifolia,synonym
+FRAM2,Fraxinus americana var. microcarpa,synonym
+FRAM2,Fraxinus biltmoreana,synonym
+FRCA5,Lilium camschatcense,synonym
+FRCA6,Fremontia californica,synonym
+FRCA6,Fremontodendron californicum ssp. crassifolium,synonym
+FRCA6,Fremontia californica ssp. crassifolia,synonym
+FRCA6,Fremontodendron californicum ssp. californicum,synonym
+FRCA6,Fremontia californica var. diegensis,synonym
+FRCA6,Fremontia californica var. integra,synonym
+FRCA6,Fremontodendron californicum ssp. napense,synonym
+FRCA6,Fremontia californica var. napensis,synonym
+FRCA6,Fremontia californica ssp. obispoensis,synonym
+FRCA6,Fremontodendron californicum ssp. obispoense,synonym
+FRCA6,Fremontia californica var. typica,synonym
+FRCA6,Fremontia californica var. viridis,synonym
+FRCA6,Fremontia crassifolia,synonym
+FRCA6,Fremontia napensis,synonym
+FRCA6,Fremontia obispoensis,synonym
+FRCHC,Fragaria chiloensis var. scouleri,synonym
+FRCHS2,Fragaria chiloensis var. sandwicensis,synonym
+FRCHS2,Fragaria sandwicensis,synonym
+GUSA2,Gutierrezia diversifolia,synonym
+GUSA2,Gutierrezia lepidota,synonym
+GUSA2,Gutierrezia linearifolia,synonym
+GUSA2,Gutierrezia linearis,synonym
+GUSA2,Gutierrezia linoides,synonym
+GUSA2,Gutierrezia longipappa,synonym
+GUSA2,Gutierrezia pomariensis,synonym
+GUSA2,Gutierrezia sarothrae var. pomariensis,synonym
+GUSA2,Gutierrezia tenuis,synonym
+GUSA2,Solidago sarothrae,synonym
+GUSA2,Xanthocephalum sarothrae,synonym
+GUSA2,Xanthocephalum sarothrae var. pomariense,synonym
+GUSA2,Xanthocephalum tenue,synonym
+HEAN3,Helianthus annuus ssp. jaegeri,synonym
+HEAN3,Helianthus annuus ssp. lenticularis,synonym
+HEAN3,Helianthus annuus var. lenticularis,synonym
+HEAN3,Helianthus annuus var. macrocarpus,synonym
+HEAN3,Helianthus annuus ssp. texanus,synonym
+HEAN3,Helianthus annuus var. texanus,synonym
+HEAN3,Helianthus aridus,synonym
+HEAN3,Helianthus lenticularis,synonym
+HEFA,Deinandra fasciculata,synonym
+HEFA,Hemizonia ramosissima,synonym
+HEWH,Yucca californica,synonym
+HEWH,Yucca graminifolia,synonym
+HEWH,Yucca nitida,synonym
+HEWH,Yucca whipplei ssp. caespitosa,synonym
+HEWH,Yucca whipplei var. caespitosa,synonym
+HEWH,Yucca whipplei ssp. eremica,synonym
+HEWH,Yucca whipplei var. graminifolia,synonym
+HEWH,Yucca whipplei ssp. intermedia,synonym
+HEWH,Yucca whipplei var. intermedia,synonym
+HEWH,Yucca whipplei ssp. parishii,synonym
+HEWH,Yucca whipplei ssp. percursa,synonym
+HEWH,Yucca whipplei var. parishii,synonym
+HEWH,Yucca whipplei var. percursa,synonym
+HEWH,Yucca whipplei var. whipplei,synonym
+HIHIA,Anthoxanthum hirtum ssp. arcticum,synonym
+HIHIA,Hierochloe odorata ssp. arctica,synonym
+HIOD,Anthoxanthum nitens,synonym
+HIOD,Hierochloe fragrans,synonym
+HIOD,Hierochloe nashii,synonym
+HIOD,Hierochloe odorata var. fragrans,synonym
+HIOD,Holcus odoratus,synonym
+HIOD,Savastana nashii,synonym
+HIOD,Savastana odorata,synonym
+HIOD,Torresia odorata,synonym
+HYHYH,Ascyrum hypericoides,synonym
+HYHYH,Ascyrum hypericoides var. oblongifolium,synonym
+HYHYH,Ascyrum linifolium,synonym
+IRDO,Iris douglasiana var. major,synonym
+IRDO,Iris douglasiana var. oregonensis,synonym
+IRMA,Iris amabilis,synonym
+IRMA,Iris californica,synonym
+IRMI,Iris longipetala,synonym
+IRMI,Iris missouriensis var. arizonica,synonym
+IRMI,Iris missouriensis var. pelogonus,synonym
+IRMI,Iris pariensis,synonym
+IRMI,Iris tolmieana,synonym
+IRPU,Iris landsdaleana,synonym
+IRPU,Iris macrosiphon var. purdyi,synonym
+JUARL,Juncus arcticus ssp. ater,synonym
+JUARL,Juncus arcticus ssp. balticus,synonym
+JUARL,Juncus arcticus var. balticus,synonym
+JUARL,Juncus arcticus var. littoralis,synonym
+JUARL,Juncus arcticus var. montanus,synonym
+JUARL,Juncus ater,synonym
+JUARL,Juncus balticus var. balticus,synonym
+JUARL,Juncus balticus var. littoralis,synonym
+JUARL,Juncus balticus var. montanus,synonym
+JUARL,Juncus balticus var. melanogenus,synonym
+JUARL,Juncus balticus var. stenocarpus,synonym
+JUARL,Juncus balticus var. vallicola,synonym
+JULE,Juncus lescurii,synonym
+JUNI,Wallia nigra,synonym
+JUPI,Juniperus erythrocarpa,synonym
+JUPI,Juniperus monosperma var. pinchotii,synonym
+JUPI,Juniperus pinchotii var. erythrocarpa,synonym
+JUPI,Juniperus texensis,synonym
+JUSC2,Juniperus scopulorum var. columnaris,synonym
+JUSC2,Juniperus virginiana var. montana,synonym
+JUSC2,Juniperus virginiana ssp. scopulorum,synonym
+JUSC2,Juniperus virginiana var. scopulorum,synonym
+JUSC2,Sabina scopulorum,synonym
+LECA8,Lespedeza bicknellii,synonym
+LECA8,Lespedeza capitata var. stenophylla,synonym
+LECA8,Lespedeza capitata var. velutina,synonym
+LECA8,Lespedeza capitata var. vulgaris,synonym
+LEGR,Ledum palustre ssp. groenlandicum,synonym
+LEGR,Ledum palustre var. latifolium,synonym
+LEGR,Rhododendron groenlandicum,synonym
+LOCA2,Lobelia cardinalis ssp. graminea,synonym
+LOCA2,Lobelia cardinalis var. graminea,synonym
+LOCA2,Lobelia cardinalis var. multiflora,synonym
+LOCA2,Lobelia cardinalis var. meridionalis,synonym
+LOCA2,Lobelia cardinalis var. pseudosplendens,synonym
+LOCA2,Lobelia cardinalis var. phyllostachya,synonym
+LOCA2,Lobelia cardinalis var. propinqua,synonym
+LOCA2,Lobelia fulgens,synonym
+LOCA2,Lobelia splendens,synonym
+MAES,Janipha manihot,synonym
+MAES,Jatropha manihot,synonym
+MAES,Manihot aipi,synonym
+MAES,Manihot dulcis,synonym
+MAES,Manihot manihot,synonym
+MAES,Manihot melanobasis,synonym
+MAES,Manihot utilissima,synonym
+MASA,Madia capitata,synonym
+MASA,Madia sativa ssp. capitata,synonym
+MASA,Madia sativa var. congesta,synonym
+MOCA6,Myrica californica,synonym
+MORU2,Morus murrayana,synonym
+MORU2,Morus rubra var. murrayana,synonym
+MURI2,Epicampes rigens,synonym
+MURI2,Muhlenbergia marshii,synonym
+MURI2,Muhlenbergia mundula,synonym
+OEBI,Oenothera biennis ssp. caeciarum,synonym
+OEBI,Oenothera biennis ssp. centralis,synonym
+OEBI,Oenothera biennis var. pycnocarpa,synonym
+OEBI,Oenothera muricata,synonym
+OEBI,Oenothera pycnocarpa,synonym
+PEGR7,Penstemon bradburii,synonym
+PIED,Pinus cembroides var. edulis,synonym
+PIMO,Pinus californiarum,synonym
+PIMO,Pinus edulis var. fallax,synonym
+PIMO,Pinus monophylla var. californiarum,synonym
+PIMO,Pinus monophylla ssp. californiarum,synonym
+PIMO,Pinus monophylla var. fallax,synonym
+PIMO,Pinus monophylla ssp. fallax,synonym
+PIMO,Pinus monophylla var. monophylla,synonym
+PIPA2,Pinus australis,synonym
+PIRA2,Pinus radiata var. binata,synonym
+PLCI2,Blephariglotis ciliaris,synonym
+PLCI2,Habenaria ciliaris,synonym
+PLOC,Platanus occidentalis var. glabrata,synonym
+POAN3,Populus balsamifera var. angustifolia,synonym
+POAN3,Populus canadensis var. angustifolia,synonym
+POAN3,Populus fortissima,synonym
+POAN3,Populus salicifolia,synonym
+POAN3,Populus ×sennii,synonym
+POAN3,Populus tweedyi,synonym
+POBAT,Populus balsamifera var. californica,synonym
+POBAT,Populus hastata,synonym
+POBAT,Populus trichocarpa,synonym
+POBAT,Populus trichocarpa var. cupulata,synonym
+POBAT,Populus trichocarpa ssp. hastata,synonym
+POBAT,Populus trichocarpa var. hastata,synonym
+POBAT,Populus trichocarpa var. ingrata,synonym
+POIN3,Hedeoma incana,synonym
+POTR5,Populus aurea,synonym
+POTR5,Populus cercidiphylla,synonym
+POTR5,Populus ×polygonifolia,synonym
+POTR5,Populus tremuloides var. aurea,synonym
+POTR5,Populus tremuloides var. cercidiphylla,synonym
+POTR5,Populus tremuloides var. intermedia,synonym
+POTR5,Populus tremuloides var. magnifica,synonym
+POTR5,Populus tremuloides var. rhomboidea,synonym
+POTR5,Populus tremula ssp. tremuloides,synonym
+POTR5,Populus tremuloides var. vancouveriana,synonym
+POTR5,Populus vancouveriana,synonym
+PRGLT,Prosopis juliflora var. torreyana,synonym
+PRGLT,Prosopis odorata,synonym
+PRPU,Strombocarpa odorata,synonym
+PRVE,Neltuma velutina,synonym
+PRVE,Prosopis articulata,synonym
+PRVE,Prosopis chilensis var. velutina,synonym
+PRVE,Prosopis juliflora,synonym
+PRVE,Prosopis juliflora var. articulata,synonym
+PRVE,Prosopis juliflora var. velutina,synonym
+QUKE,Quercus californica,synonym
+RACO3,Lepachys columnifera,synonym
+RACO3,Lepachys columnaris,synonym
+RACO3,Ratibida columnaris,synonym
+RACO3,Ratibida columnaris var. pulcherrima,synonym
+RACO3,Rudbeckia columnaris,synonym
+RACO3,Rudbeckia columnifera,synonym
+RAPI,Lepachys pinnata,synonym
+RAPI,Rudbeckia pinnata,synonym
+RHARA,Rhus arenaria,synonym
+RHARA,Rhus trilobata var. arenaria,synonym
+RHARA2,Rhus aromatica var. illinoensis,synonym
+RHARA2,Schmaltzia crenata,synonym
+RHARS,Rhus aromatica ssp. serotina,synonym
+RHARS,Rhus trilobata var. serotina,synonym
+RHGL,Rhus calophylla,synonym
+RHGL,Rhus glabra var. cismontana,synonym
+RHGL,Rhus glabra var. laciniata,synonym
+RHGL,Rhus glabra var. occidentalis,synonym
+RHTRA,Schmaltzia anisophylla,synonym
+RHTRA,Schmaltzia trilobata var. anisophylla,synonym
+RHTRP,Rhus aromatica var. mollis,synonym
+RHTRP,Rhus aromatica var. pilosissima,synonym
+RHTRP,Rhus aromatica ssp. pilosissima,synonym
+RHTRP,Rhus trilobata var. malacophylla,synonym
+RHTRR,Schmaltzia racemulosa,synonym
+RHTRS,Rhus aromatica var. simplicifolia,synonym
+RHTRT,Rhus aromatica var. flabelliformis,synonym
+RHTRT,Rhus aromatica ssp. flabelliformis,synonym
+RHTRT,Rhus aromatica ssp. trilobata,synonym
+RHTRT,Rhus aromatica var. trilobata,synonym
+RHTRT,Schmaltzia trilobata,synonym
+RIAUA,Chrysobotrya aurea,synonym
+RIAUG,Ribes gracillimum,synonym
+RIAUV,Ribes odoratum,synonym
+ROWOG,Rosa mohavensis,synonym
+ROWOG2,Rosa gratissima,synonym
+ROWOU,Rosa arizonica,synonym
+ROWOU,Rosa arizonica var. granulifera,synonym
+ROWOU,Rosa covillei,synonym
+ROWOU,Rosa lapwaiensis,synonym
+ROWOU,Rosa pecosensis,synonym
+ROWOU,Rosa ultramontana,synonym
+ROWOU,Rosa woodsii var. arizonica,synonym
+ROWOU,Rosa woodsii var. granulifera,synonym
+ROWOU,Rosa woodsii ssp. ultramontana,synonym
+ROWOW,Rosa adenosepala,synonym
+ROWOW,Rosa fendleri,synonym
+ROWOW,Rosa hypoleuca,synonym
+ROWOW,Rosa macounii,synonym
+ROWOW,Rosa neomexicana,synonym
+ROWOW,Rosa standleyi,synonym
+ROWOW,Rosa terrens,synonym
+ROWOW,Rosa woodsii var. adenosepala,synonym
+ROWOW,Rosa woodsii var. fendleri,synonym
+ROWOW,Rosa woodsii var. hypoleuca,synonym
+ROWOW,Rosa woodsii var. macounii,synonym
+SAAL5,Laurus albidus,synonym
+SAAL5,Laurus sassafras,synonym
+SAAL5,Sassafras albidum var. molle,synonym
+SAAL5,Sassafras officinale,synonym
+SAAL5,Sassafras sassafras,synonym
+SAAL5,Sassafras variifolium,synonym
+SAAM2,Salix amygdaloides var. wrightii,synonym
+SAAM2,Salix nigra var. amygdaloides,synonym
+SAAM2,Salix nigra var. wrightii,synonym
+SAAM2,Salix wrightii,synonym
+SABE2,Salix bebbiana var. capreifolia,synonym
+SABE2,Salix bebbiana var. depilis,synonym
+SABE2,Salix bebbiana var. luxurians,synonym
+SABE2,Salix bebbiana var. perrostrata,synonym
+SABE2,Salix bebbiana var. projecta,synonym
+SABE2,Salix depressa ssp. rostrata,synonym
+SABE2,Salix livida var. occidentalis,synonym
+SABE2,Salix livida var. rostrata,synonym
+SABE2,Salix perrostrata,synonym
+SABE2,Salix rostrata,synonym
+SABE2,Salix rostrata var. capreifolia,synonym
+SABE2,Salix rostrata var. luxurians,synonym
+SABE2,Salix rostrata var. perrostrata,synonym
+SABE2,Salix rostrata var. projecta,synonym
+SABE2,Salix starkeana ssp. bebbiana,synonym
+SABE2,Salix vagans var. occidentalis,synonym
+SABE2,Salix vagans var. rostrata,synonym
+SACU,Sagittaria arifolia,synonym
+SAEX,Salix argophylla,synonym
+SAEX,Salix columbiana,synonym
+SAEX,Salix exigua var. angustissima,synonym
+SAEX,Salix exigua var. columbiana,synonym
+SAEX,Salix exigua var. hindsiana,synonym
+SAEX,Salix exigua var. luteosericea,synonym
+SAEX,Salix exigua var. nevadensis,synonym
+SAEX,Salix exigua var. parishiana,synonym
+SAEX,Salix exigua var. stenophylla,synonym
+SAEX,Salix exigua var. virens,synonym
+SAEX,Salix fluviatilis var. argophylla,synonym
+SAEX,Salix hindsiana,synonym
+SAEX,Salix hindsiana var. leucodendroides,synonym
+SAEX,Salix hindsiana var. parishiana,synonym
+SAEX,Salix hindsiana var. tenuifolia,synonym
+SAEX,Salix interior var. angustissima,synonym
+SAEX,Salix interior var. luteosericea,synonym
+SAEX,Salix linearifolia,synonym
+SAEX,Salix longifolia var. argophylla,synonym
+SAEX,Salix longifolia var. exigua,synonym
+SAEX,Salix longifolia var. opaca,synonym
+SAEX,Salix luteosericea,synonym
+SAEX,Salix malacophylla,synonym
+SAEX,Salix macrostachya var. leucodendroides,synonym
+SAEX,Salix nevadensis,synonym
+SAEX,Salix parishiana,synonym
+SAEX,Salix sessilifolia var. hindsiana,synonym
+SAEX,Salix sessilifolia ssp. hindsiana,synonym
+SAEX,Salix sessilifolia var. leucodendroides,synonym
+SAEX,Salix stenophylla,synonym
+SAEX,Salix thurberi,synonym
+SALA2,Sagittaria chinensis,synonym
+SALA2,Sagittaria engelmanniana ssp. longirostra,synonym
+SALA2,Sagittaria esculenta,synonym
+SALA2,Sagittaria latifolia var. obtusa,synonym
+SALA2,Sagittaria latifolia var. pubescens,synonym
+SALA2,Sagittaria longirostra,synonym
+SALA2,Sagittaria obtusa,synonym
+SALA2,Sagittaria ornithorhyncha,synonym
+SALA2,Sagittaria planipes,synonym
+SALA2,Sagittaria pubescens,synonym
+SALA2,Sagittaria variabilis var. obtusa,synonym
+SALA2,Sagittaria viscosa,synonym
+SALUL,Salix arguta,synonym
+SALUL,Salix arguta var. erythrocoma,synonym
+SALUL,Salix arguta var. lasiandra,synonym
+SALUL,Salix lancifolia,synonym
+SALUL,Salix lasiandra,synonym
+SALUL,Salix lasiandra var. abramsii,synonym
+SALUL,Salix lasiandra var. lyallii,synonym
+SALUL,Salix lasiandra var. lancifolia,synonym
+SALUL,Salix lasiandra var. macrophylla,synonym
+SALUL,Salix lasiandra var. recomponens,synonym
+SALUL,Salix lucida var. macrophylla,synonym
+SALUL,Salix lyallii,synonym
+SALUL,Salix speciosa,synonym
+SAMI8,Corypha minor,synonym
+SAMI8,Sabal adansonii,synonym
+SAMI8,Sabal deeringiana,synonym
+SAMI8,Sabal glabra,synonym
+SAMI8,Sabal louisiana,synonym
+SANIC4,Sambucus canadensis,synonym
+SANIC4,Sambucus canadensis var. laciniata,synonym
+SANIC4,Sambucus caerulea var. mexicana,synonym
+SANIC4,Sambucus canadensis var. submollis,synonym
+SANIC4,Sambucus cerulea var. mexicana,synonym
+SANIC4,Sambucus mexicana,synonym
+SANIC4,Sambucus orbiculata,synonym
+SANIC4,Sambucus simpsonii,synonym
+SANIC5,Sambucus caerulea,synonym
+SANIC5,Sambucus caerulea var. neomexicana,synonym
+SANIC5,Sambucus caerulea var. velutina,synonym
+SANIC5,Sambucus cerulea,synonym
+SANIC5,Sambucus cerulea var. neomexicana,synonym
+SANIC5,Sambucus cerulea var. velutina,synonym
+SANIC5,Sambucus glauca,synonym
+SANIC5,Sambucus mexicana ssp. cerulea,synonym
+SANIC5,Sambucus mexicana var. cerulea,synonym
+SANIC5,Sambucus mexicana ssp. caerulea,synonym
+SANIC5,Sambucus mexicana var. caerulea,synonym
+SANIC5,Sambucus neomexicana,synonym
+SANIC5,Sambucus neomexicana var. vestita,synonym
+SANIC5,Sambucus nigra ssp. caerulea,synonym
+SANIC5,Sambucus velutina,synonym
+SAPA,Corypha palmetto,synonym
+SAPA,Inodes schwarzii,synonym
+SAPA,Sabal jamesiana,synonym
+SASI2,Salix coulteri,synonym
+SASI2,Salix cuneata,synonym
+SASI2,Salix sitchensis var. congesta,synonym
+SASI2,Salix sitchensis var. denudata,synonym
+SASI2,Salix sitchensis var. parviflora,synonym
+SASI2,Salix sitchensis var. ralphiana,synonym
+SCACO2,Scirpus acutus var. occidentalis,synonym
+SCACO2,Scirpus occidentalis,synonym
+SCACO2,Scirpus rubiginosus,synonym
+SCACO2,Schoenoplectus rubiginosus,synonym
+SCAM6,Scirpus americanus,synonym
+SCAM6,Scirpus chilensis,synonym
+SCAM6,Scirpus conglomeratus,synonym
+SCAM6,Scirpus olneyi,synonym
+SCAM6,Scirpus pungens var. longisetus,synonym
+SCCA11,Scirpus californicus,synonym
+SCCA11,Scirpus californicus var. tereticulmis,synonym
+SCCY,Scirpus cyperinus var. condensatus,synonym
+SCCY,Scirpus cyperinus var. eriophorum,synonym
+SCCY,Scirpus cyperinus var. laxus,synonym
+SCCY,Scirpus cyperinus var. pelius,synonym
+SCCY,Scirpus cyperinus var. rubricosus,synonym
+SCCY,Scirpus eriophorum,synonym
+SCCY,Scirpus rubricosus,synonym
+SCTA2,Schoenoplectus lacustris ssp. creber,synonym
+SCTA2,Scirpus lacustris ssp. creber,synonym
+SCTA2,Scirpus lacustris ssp. glaucus,synonym
+SCTA2,Scirpus lacustris ssp. tabernaemontani,synonym
+SCTA2,Schoenoplectus lacustris ssp. tabernaemontani,synonym
+SCTA2,Schoenoplectus lacustris ssp. validus,synonym
+SCTA2,Scirpus lacustris ssp. validus,synonym
+SCTA2,Scirpus tabernaemontani,synonym
+SCTA2,Scirpus validus,synonym
+SCTA2,Schoenoplectus validus,synonym
+SCTA2,Scirpus validus var. creber,synonym
+SCTA2,Schoenoplectus validus ssp. creber,synonym
+SCTA2,Schoenoplectus validus ssp. luxurians,synonym
+SERE2,Brahea serrulata,synonym
+SERE2,Corypha repens,synonym
+SERE2,Serenoa serrulata,synonym
+SHCA,Elaeagnus canadensis,synonym
+SHCA,Lepargyrea canadensis,synonym
+SIPEC2,Silphium connatum,synonym
+SIPEC2,Silphium perfoliatum ssp. connatum,synonym
+SIPEC2,Silphium scabrum,synonym
+SPAI,Agrostis airoides,synonym
+SPAN,Sparganium lucidum,synonym
+SPAN2,Sparganium emersum var. angustifolium,synonym
+SPAN2,Sparganium emersum var. multipedunculatum,synonym
+SPAN2,Sparganium multipedunculatum,synonym
+SPERS2,Sparganium eurycarpum var. greenei,synonym
+SPERS2,Sparganium greenei,synonym
+SPEU,Sparganium californicum,synonym
+SPEU,Sparganium eurycarpum ssp. eurycarpum,synonym
+SPFL,Sparganium androcladum var. fluctuans,synonym
+SPGL,Sparganium erectum var. glomeratum,synonym
+SPNA,Sparganium minimum,synonym
+SPNA,Sparganium natans var. minimum,synonym
+STHE9,Strophostyles helvula var. missouriensis,synonym
+SYLAL4,Aster bellidiflorus,synonym
+SYLAL4,Aster lamarckianus,synonym
+SYLAL4,Aster laxus,synonym
+SYLAL4,Aster lanceolatus,synonym
+SYLAL4,Aster lanceolatus ssp. simplex,synonym
+SYLAL4,Aster lanceolatus var. simplex,synonym
+SYLAL4,Aster paniculatus,synonym
+SYLAL4,Aster paniculatus var. simplex,synonym
+SYLAL4,Aster simplex,synonym
+SYLAL4,Aster simplex var. estuarinus,synonym
+SYLAL4,Aster simplex var. ramosissimus,synonym
+SYLAL4,Aster tenuifolius var. ramosissimus,synonym
+SYLAL4,Symphyotrichum simplex,synonym
+SYNO2,Aster novae-angliae,synonym
+SYNO2,Lasallea novae-angliae,synonym
+SYNO2,Virgulus novae-angliae,synonym
+SYNON,Aster eminens,synonym
+SYNON,Aster junceus,synonym
+SYNON,Aster longifolius,synonym
+SYNON,Aster novi-belgii,synonym
+SYNON,Aster salicifolius,synonym
+SYNON,Symphyotrichum longifolium,synonym
+THOC2,Thuja occidentalis var. fastigiata,synonym
+THOC2,Thuja occidentalis var. nigra,synonym
+THOC2,Thuja occidentalis var. pyramidalis,synonym
+TIAMA,Tilia americana var. neglecta,synonym
+TIAMA,Tilia glabra,synonym
+TIAMA,Tilia neglecta,synonym
+TIAMA,Tilia palmeri,synonym
+TIAMA,Tilia truncata,synonym
+TIAMA,Tilia venulosa,synonym
+TIAMC,Tilia australis,synonym
+TIAMC,Tilia caroliniana,synonym
+TIAMC,Tilia caroliniana var. rhoophila,synonym
+TIAMC,Tilia floridana,synonym
+TIAMC,Tilia floridana var. hypoleuca,synonym
+TIAMC,Tilia floridana var. oblongifolia,synonym
+TIAMC,Tilia georgiana,synonym
+TIAMC,Tilia leptophylla,synonym
+TIAMC,Tilia leucocarpa,synonym
+TIAMC,Tilia leucocarpa var. brevipedunculata,synonym
+TIAMC,Tilia littoralis,synonym
+TIAMC,Tilia porracea,synonym
+TIAMC,Tilia pubescens,synonym
+TIAMH,Tilia eburnea,synonym
+TIAMH,Tilia heterophylla,synonym
+TIAMH,Tilia heterophylla var. michauxii,synonym
+TIAMH,Tilia lasioclada,synonym
+TIAMH,Tilia michauxii,synonym
+TIAMH,Tilia monticola,synonym
+TIUS,Dendropogon usneoides,synonym
+TIUS,Renealmia usneoides,synonym
+TRHY3,Brodiaea dissimulata,synonym
+TRHY3,Brodiaea hyacinthina,synonym
+TRHY3,Brodiaea hyacinthina var. lactea,synonym
+TRHY3,Hesperoscordum hyacinthinum,synonym
+TRLA16,Brodiaea laxa,synonym
+TRLA16,Brodiaea laxa var. candida,synonym
+TRLA16,Brodiaea laxa var. nimia,synonym
+TRLA16,Brodiaea laxa var. tracyi,synonym
+TRLA16,Triteleia angustiflora,synonym
+TRVI,Ephemerum congestum,synonym
+TRVI,Tradescantia brevicaulis,synonym
+TRVI,Tradescantia congesta,synonym
+TRVI,Tradescantia rupestris,synonym
+TRVI,Tradescantia speciosa,synonym
+TRVI,Tradescantia virginiana var. alba,synonym
+TRVI,Tradescantia virginiana var. barbata,synonym
+TRWO,Lupinaster wormskioldii,synonym
+TRWO,Trifolium fendleri,synonym
+TRWO,Trifolium fimbriatum,synonym
+TRWO,Trifolium heterodon,synonym
+TRWO,Trifolium involucratum var. fendleri,synonym
+TRWO,Trifolium involucratum var. fimbriatum,synonym
+TRWO,Trifolium involucratum var. heterodon,synonym
+TRWO,Trifolium involucratum var. kennedianum,synonym
+TRWO,Trifolium kennedianum,synonym
+TRWO,Trifolium spinulosum,synonym
+TRWO,Trifolium willdenovii var. fimbriatum,synonym
+TRWO,Trifolium willdenovii var. kennedianum,synonym
+TRWO,Trifolium wormskioldii var. fimbriatum,synonym
+TRWO,Trifolium wormskioldii var. kennedianum,synonym
+TYAN,Typha angustifolia var. calumetensis,synonym
+TYAN,Typha angustifolia var. elongata,synonym
+TYDO,Typha angustata,synonym
+ULRU,Ulmus fulva,synonym
+VAME,Vaccinium coccineum,synonym
+VAME,Vaccinium globulare,synonym
+VAME,Vaccinium membranaceum var. rigidum,synonym
+VAOV2,Vaccinium ovatum var. saporosum,synonym
+VAOX,Oxycoccus hagerupii,synonym
+VAOX,Oxycoccus intermedius,synonym
+VAOX,Oxycoccus microcarpos,synonym
+VAOX,Oxycoccus ovalifolius,synonym
+VAOX,Oxycoccus oxycoccos,synonym
+VAOX,Oxycoccus palustris,synonym
+VAOX,Oxycoccus palustris var. intermedius,synonym
+VAOX,Oxycoccus palustris ssp. microphyllus,synonym
+VAOX,Oxycoccus palustris var. ovalifolius,synonym
+VAOX,Oxycoccus quadripetalus,synonym
+VAOX,Oxycoccus quadripetalus var. microphyllus,synonym
+VAOX,Vaccinium microcarpos,synonym
+VAOX,Vaccinium oxycoccos var. intermedium,synonym
+VAOX,Vaccinium oxycoccos var. microphyllum,synonym
+VAOX,Vaccinium oxycoccos ssp. microphyllum,synonym
+VAOX,Vaccinium oxycoccos var. ovalifolium,synonym
+VIOPA2,Viburnum opulus ssp. trilobum,synonym
+VIOPA2,Viburnum trilobum,synonym
+WAFI,Brahea filamentosa,synonym
+WAFI,Brahea filifera,synonym
+WAFI,Neowashingtonia filamentosa,synonym
+WAFI,Pritchardia filamentosa,synonym
+WAFI,Pritchardia filifera,synonym
+WAFI,Washingtonia filamentosa,synonym
+WAFI,Washingtonia filifera var. robusta,synonym
+YUFI,Yucca concava,synonym
+YUFI,Yucca filamentosa var. concava,synonym
+ACMI2,Achillea millefolium var. arenicola,naeb
+ACMI2,Achillea millefolium var. borealis,naeb
+ACMI2,Achillea millefolium var. californica,naeb
+ACMI2,Achillea millefolium var. occidentalis,naeb
+ALBI2,Allium bisceptrum var. palmeri,naeb
+ALIN2,Alnus incana ssp. tenuifolia,naeb
+ARVI4,Arctostaphylos viscida ssp. mariposa,naeb
+AREG,Argentina egedii ssp. egedii,naeb
+ARCA12,Artemisia campestris ssp. borealis var. borealis,naeb
+ARCA12,Artemisia campestris ssp. borealis var. scouleriana,naeb
+ARLU,Artemisia ludoviciana ssp. incompta,naeb
+ARLU,Artemisia ludoviciana ssp. ludoviciana,naeb
+ARLU,Artemisia ludoviciana ssp. mexicana,naeb
+ARGI,Arundinaria gigantea ssp. tecta,naeb
+CELA,Celtis laevigata var. brevipes,naeb
+CELA,Celtis laevigata var. reticulata,naeb
+CECA4,Cercis canadensis var. texensis,naeb
+CHPO3,Chlorogalum pomeridianum var. divaricatum,naeb
+ECAN2,Echinacea angustifolia var. angustifolia,naeb
+FRVE,Fragaria vesca ssp. americana,naeb
+FRVE,Fragaria vesca ssp. bracteata,naeb
+FRVE,Fragaria vesca ssp. californica,naeb
+FRVI,Fragaria virginiana ssp. platypetala,naeb
+FRAF2,Fritillaria affinis var. affinis,naeb
+HEAR5,Heteromeles arbutifolia var. arbutifolia,naeb
+JUEF,Juncus effusus var. pacificus,naeb
+JUPI,Juniperus monosperma,naeb
+JUVI,Juniperus virginiana var. silicicola,naeb
+JUVI,Juniperus virginiana var. virginiana,naeb
+LEGR,Ledum palustre,naeb
+LUNO,Lupinus nootkatensis var. fruticosus,naeb
+LUNO,Lupinus nootkatensis var. nootkatensis,naeb
+MAEL,Madia elegans ssp. densifolia,naeb
+MOFI,Monarda fistulosa ssp. fistulosa var. menthifolia,naeb
+MOFI,Monarda fistulosa ssp. fistulosa var. mollis,naeb
+POBA2,Populus balsamifera ssp. balsamifera,naeb
+PRVE,Prosopis chilensis,naeb
+PRGL2,Prosopis glandulosa var. glandulosa,naeb
+PRVI,Prunus virginiana var. demissa,naeb
+PRVI,Prunus virginiana var. melanocarpa,naeb
+PRVI,Prunus virginiana var. virginiana,naeb
+PSME,Pseudotsuga menziesii var. glauca,naeb
+PSME,Pseudotsuga menziesii var. menziesii,naeb
+QUAG,Quercus agrifolia var. agrifolia,naeb
+QURU,Quercus rubra var. ambigua,naeb
+QURU,Quercus rubra var. rubra,naeb
+QUWI2,Quercus wislizeni var. frutescens,naeb
+RUID,Rubus idaeus ssp. strigosus,naeb
+SAHU2,Salix humilis var. tristis,naeb
+SAEX,Salix interior,naeb
+SAAM2,Salix nigra,naeb
+SAEX,Salix sessilifolia,naeb
+SCAC3,Schoenoplectus acutus var. acutus,naeb
+SYAL,Symphoricarpos albus var. albus,naeb
+SYAL,Symphoricarpos albus var. laevigatus,naeb
+SYLA6,Symphyotrichum lanceolatum ssp. hesperium var. hesperium,naeb
+TRIX,Triteleia ixioides ssp. scabra,naeb

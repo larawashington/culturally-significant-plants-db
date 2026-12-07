@@ -1,0 +1,274 @@
+plant_id,usda_master_id,scientific_name,genus,species_epithet,infra_epithet,common_name,rank,family,family_common,parent_id,growth_habit,duration,plant_guide_url,is_csp
+ACMI2,31206.0,Achillea millefolium,Achillea,millefolium,,common yarrow,species,Asteraceae,Aster family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_acmi2.pdf,1
+AECA,93129.0,Aesculus californica,Aesculus,californica,,California buckeye,species,Hippocastanaceae,Horse-chestnut family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_aeca.pdf,1
+ALBIB,27848.0,Allium bisceptrum var. bisceptrum,Allium,bisceptrum,bisceptrum,twincrest onion,variety,Liliaceae,Lily family,ALBI2,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_albib.pdf,1
+ALHY,27976.0,Allium hyalinum,Allium,hyalinum,,glassy onion,species,Liliaceae,Lily family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_alhy.pdf,1
+ALIN2,69903.0,Alnus incana,Alnus,incana,,gray alder,species,Betulaceae,Birch family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_alin2.pdf,1
+ALINR,69905.0,Alnus incana ssp. rugosa,Alnus,incana,rugosa,speckled alder,subspecies,Betulaceae,Birch family,ALIN2,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_alinr.pdf,1
+ALRU2,69925.0,Alnus rubra,Alnus,rubra,,red alder,species,Betulaceae,Birch family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_alru2.pdf,1
+ALUN,28093.0,Allium unifolium,Allium,unifolium,,oneleaf onion,species,Liliaceae,Lily family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_alun.pdf,1
+AMBR2,76911.0,Amphicarpaea bracteata,Amphicarpaea,bracteata,,American hogpeanut,species,Fabaceae,Pea family,,Forb/herb; Vine,Annual; Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_ambr2.pdf,1
+ANCA10,72285.0,Anemopsis californica,Anemopsis,californica,,yerba mansa,species,Saururaceae,Lizard's-tail family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_anca10.pdf,1
+APAM,76939.0,Apios americana,Apios,americana,,groundnut,species,Fabaceae,Pea family,,Forb/herb; Vine,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_apam.pdf,1
+APCA,43262.0,Apocynum cannabinum,Apocynum,cannabinum,,Indianhemp,species,Apocynaceae,Dogbane family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_apca.pdf,1
+ARCAC,32225.0,Artemisia campestris ssp. caudata,Artemisia,campestris,caudata,field sagewort,subspecies,Asteraceae,Aster family,ARCA12,Forb/herb,Biennial; Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_arcac.pdf,1
+ARDR4,32258.0,Artemisia dracunculus,Artemisia,dracunculus,,tarragon,species,Asteraceae,Aster family,,Forb/herb; Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_ardr4.pdf,1
+AREG,88752.0,Argentina egedii,Argentina,egedii,,Pacific silverweed,species,Rosaceae,Rose family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_areg.pdf,1
+ARFR4,32271.0,Artemisia frigida,Artemisia,frigida,,prairie sagewort,species,Asteraceae,Aster family,,Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_arfr4.pdf,1
+ARGI,20561.0,Arundinaria gigantea,Arundinaria,gigantea,,giant cane,species,Poaceae,Grass family,,Graminoid; Shrub; Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_argi.pdf,1
+ARLU,32298.0,Artemisia ludoviciana,Artemisia,ludoviciana,,white sagebrush,species,Asteraceae,Aster family,,Forb/herb; Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_arlu.pdf,1
+ARME,64849.0,Arbutus menziesii,Arbutus,menziesii,,Pacific madrone,species,Ericaceae,Heath family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_arme.pdf,1
+ARVI4,65080.0,Arctostaphylos viscida,Arctostaphylos,viscida,,sticky whiteleaf manzanita,species,Ericaceae,Heath family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_arvi4_old.pdf,1
+ASCA,71268.0,Asarum canadense,Asarum,canadense,,Canadian wildginger,species,Aristolochiaceae,Birthwort family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_asca.pdf,1
+ASCO,43500.0,Asclepias cordifolia,Asclepias,cordifolia,,heartleaf milkweed,species,Asclepiadaceae,Milkweed family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_asco.pdf,1
+ASFA,43525.0,Asclepias fascicularis,Asclepias,fascicularis,,Mexican whorled milkweed,species,Asclepiadaceae,Milkweed family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_asfa.pdf,1
+ASSP,43589.0,Asclepias speciosa,Asclepias,speciosa,,showy milkweed,species,Asclepiadaceae,Milkweed family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_assp.pdf,1
+ASSY,43599.0,Asclepias syriaca,Asclepias,syriaca,,common milkweed,species,Asclepiadaceae,Milkweed family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_assy.pdf,1
+ASTR,71503.0,Asimina triloba,Asimina,triloba,,pawpaw,species,Annonaceae,Custard-apple family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_astr.pdf,1
+ASTU,43605.0,Asclepias tuberosa,Asclepias,tuberosa,,butterfly milkweed,species,Asclepiadaceae,Milkweed family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_astu.pdf,1
+BAAU,78033.0,Baptisia australis,Baptisia,australis,,blue wild indigo,species,Fabaceae,Pea family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_baau.pdf,1
+BRCO3,28173.0,Brodiaea coronaria,Brodiaea,coronaria,,crown brodiaea,species,Liliaceae,Lily family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_brco3.pdf,1
+CAAM2,46985.0,Callicarpa americana,Callicarpa,americana,,American beautyberry,species,Verbenaceae,Verbena family,,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_caam2.pdf,1
+CABA4,18219.0,Carex barbarae,Carex,barbarae,,Santa Barbara sedge,species,Cyperaceae,Sedge family,,Graminoid,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_caba4.pdf,1
+CACI2,59684.0,Calandrinia ciliata,Calandrinia,ciliata,,fringed redmaids,species,Portulacaceae,Purslane family,,Forb/herb,Annual,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_caci2.pdf,1
+CAGI10,56035.0,Carnegiea gigantea,Carnegiea,gigantea,,saguaro,species,Cactaceae,Cactus family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_cagi7.pdf,1
+CAIL2,70608.0,Carya illinoinensis,Carya,illinoinensis,,pecan,species,Juglandaceae,Walnut family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_cail2.pdf,1
+CALU9,28268.0,Calochortus luteus,Calochortus,luteus,,yellow mariposa lily,species,Liliaceae,Lily family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_calu9.pdf,1
+CAOB3,17597.0,Carex obnupta,Carex,obnupta,,slough sedge,species,Cyperaceae,Sedge family,,Graminoid,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_caob3.pdf,1
+CAQUB2,28343.0,Camassia quamash ssp. breviflora,Camassia,quamash,breviflora,small camas,subspecies,Liliaceae,Lily family,CAQU2,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_caqub2.pdf,1
+CAQUQ,28351.0,Camassia quamash ssp. quamash,Camassia,quamash,quamash,small camas,subspecies,Liliaceae,Lily family,CAQU2,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_caquq.pdf,1
+CASU3,28303.0,Calochortus superbus,Calochortus,superbus,,yellow mariposa,species,Liliaceae,Lily family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_casu3.pdf,1
+CAVE3,28316.0,Calochortus venustus,Calochortus,venustus,,butterfly mariposa lily,species,Liliaceae,Lily family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_cave3.pdf,1
+CEAM,87033.0,Ceanothus americanus,Ceanothus,americanus,,New Jersey tea,species,Rhamnaceae,Buckthorn family,,Shrub; Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_ceam.pdf,1
+CECA4,78328.0,Cercis canadensis,Cercis,canadensis,,eastern redbud,species,Fabaceae,Pea family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_ceca4.pdf,1
+CECU,87047.0,Ceanothus cuneatus,Ceanothus,cuneatus,,buckbrush,species,Rhamnaceae,Buckthorn family,,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_cecu.pdf,1
+CEHE,87095.0,Ceanothus herbaceus,Ceanothus,herbaceus,,Jersey tea,species,Rhamnaceae,Buckthorn family,,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_cehe.pdf,1
+CELA,70928.0,Celtis laevigata,Celtis,laevigata,,sugarberry,species,Ulmaceae,Elm family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_cela.pdf,1
+CEOR9,78335.0,Cercis orbiculata,Cercis,orbiculata,,California redbud,species,Fabaceae,Pea family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_ceor9.pdf,1
+CHPO3,28378.0,Chlorogalum pomeridianum,Chlorogalum,pomeridianum,,wavyleaf soap plant,species,Liliaceae,Lily family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_chpo3.pdf,1
+COES,16337.0,Colocasia esculenta,Colocasia,esculenta,,coco yam,species,Araceae,Arum family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_coes.pdf,1
+COSE16,75206.0,Cornus sericea,Cornus,sericea,,redosier dogwood,species,Cornaceae,Dogwood family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_cose16.pdf,1
+COSEO,75207.0,Cornus sericea ssp. occidentalis,Cornus,sericea,occidentalis,western dogwood,subspecies,Cornaceae,Dogwood family,COSE16,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_coseo.pdf,1
+COSES,75214.0,Cornus sericea ssp. sericea,Cornus,sericea,sericea,redosier dogwood,subspecies,Cornaceae,Dogwood family,COSE16,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_coses.pdf,1
+CYACA2,56104.0,Cylindropuntia acanthocarpa var. acanthocarpa,Cylindropuntia,acanthocarpa,acanthocarpa,buckhorn cholla,variety,Cactaceae,Cactus family,CYAC8,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_opac.pdf,1
+CYER,18586.0,Cyperus eragrostis,Cyperus,eragrostis,,tall flatsedge,species,Cyperaceae,Sedge family,,Graminoid,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_cyer.pdf,1
+DICA14,28461.0,Dichelostemma capitatum,Dichelostemma,capitatum,,bluedicks,species,Liliaceae,Lily family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_dica14.pdf,1
+DICAC5,28462.0,Dichelostemma capitatum ssp. capitatum,Dichelostemma,capitatum,capitatum,bluedicks,subspecies,Liliaceae,Lily family,DICA14,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_dicac5.pdf,1
+DICAP,28469.0,Dichelostemma capitatum ssp. pauciflorum,Dichelostemma,capitatum,pauciflorum,bluedicks,subspecies,Liliaceae,Lily family,DICA14,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_dicap.pdf,1
+ECAN2,34459.0,Echinacea angustifolia,Echinacea,angustifolia,,blacksamson echinacea,species,Asteraceae,Aster family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_ecan2.pdf,1
+ECPU,34475.0,Echinacea purpurea,Echinacea,purpurea,,eastern purple coneflower,species,Asteraceae,Aster family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_ecpu.pdf,1
+EPNE,15715.0,Ephedra nevadensis,Ephedra,nevadensis,,Nevada jointfir,species,Ephedraceae,Mormon-tea family,,Shrub; Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_epne.pdf,1
+EPVI,15722.0,Ephedra viridis,Ephedra,viridis,,mormon tea,species,Ephedraceae,Mormon-tea family,,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_epvi.pdf,1
+ERAQ,73969.0,Eryngium aquaticum,Eryngium,aquaticum,,rattlesnakemaster,species,Apiaceae,Carrot family,,Forb/herb,Biennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_eraq.pdf,1
+ERCA6,53312.0,Eriodictyon californicum,Eriodictyon,californicum,,California yerba santa,species,Hydrophyllaceae,Waterleaf family,,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_erca6.pdf,1
+ERPH,35138.0,Erigeron philadelphicus,Erigeron,philadelphicus,,Philadelphia fleabane,species,Asteraceae,Aster family,,Forb/herb,Biennial; Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_erph.pdf,1
+FRAF2,28552.0,Fritillaria affinis,Fritillaria,affinis,,checker lily,species,Liliaceae,Lily family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_fraf2.pdf,1
+FRAM2,49739.0,Fraxinus americana,Fraxinus,americana,,white ash,species,Oleaceae,Olive family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_fram2.pdf,1
+FRCA5,28572.0,Fritillaria camschatcensis,Fritillaria,camschatcensis,,Kamchatka fritillary,species,Liliaceae,Lily family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_frca5.pdf,1
+FRCA6,66596.0,Fremontodendron californicum,Fremontodendron,californicum,,California flannelbush,species,Sterculiaceae,Cacao family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_frca6.pdf,1
+FRCH,89728.0,Fragaria chiloensis,Fragaria,chiloensis,,beach strawberry,species,Rosaceae,Rose family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_frch.pdf,1
+FRCHC,89729.0,Fragaria chiloensis ssp. chiloensis,Fragaria,chiloensis,chiloensis,beach strawberry,subspecies,Rosaceae,Rose family,FRCH,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_frchc.pdf,1
+FRCHL,89731.0,Fragaria chiloensis ssp. lucida,Fragaria,chiloensis,lucida,beach strawberry,subspecies,Rosaceae,Rose family,FRCH,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_frchl.pdf,1
+FRCHP,89732.0,Fragaria chiloensis ssp. pacifica,Fragaria,chiloensis,pacifica,Pacific beach strawberry,subspecies,Rosaceae,Rose family,FRCH,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_frchp.pdf,1
+FRCHS2,89733.0,Fragaria chiloensis ssp. sandwicensis,Fragaria,chiloensis,sandwicensis,Sandwich beach strawberry,subspecies,Rosaceae,Rose family,FRCH,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_frchs2.pdf,1
+FRNI,49771.0,Fraxinus nigra,Fraxinus,nigra,,black ash,species,Oleaceae,Olive family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_frni.pdf,1
+FRVE,89736.0,Fragaria vesca,Fragaria,vesca,,woodland strawberry,species,Rosaceae,Rose family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_frve.pdf,1
+FRVI,89751.0,Fragaria virginiana,Fragaria,virginiana,,Virginia strawberry,species,Rosaceae,Rose family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_frvi.pdf,1
+GUSA2,36008.0,Gutierrezia sarothrae,Gutierrezia,sarothrae,,broom snakeweed,species,Asteraceae,Aster family,,Forb/herb; Shrub; Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_gusa2.pdf,1
+GYDI,79411.0,Gymnocladus dioicus,Gymnocladus,dioicus,,Kentucky coffeetree,species,Fabaceae,Pea family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_gydi.pdf,1
+HEAN3,36188.0,Helianthus annuus,Helianthus,annuus,,common sunflower,species,Asteraceae,Aster family,,Forb/herb,Annual,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_hean3.pdf,1
+HEAR5,89859.0,Heteromeles arbutifolia,Heteromeles,arbutifolia,,toyon,species,Rosaceae,Rose family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_hear5.pdf,1
+HEFA,36406.0,Hemizonia fasciculata,Hemizonia,fasciculata,,clustered tarweed,species,Asteraceae,Aster family,,Forb/herb,Annual,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_hefa.pdf,1
+HEWH,27112.0,Hesperoyucca whipplei,Hesperoyucca,whipplei,,chaparral yucca,species,Agavaceae,Century-plant family,,Forb/herb; Shrub; Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_yuwh.pdf,1
+HIHIA,23350.0,Hierochloe hirta ssp. arctica,Hierochloe,hirta,arctica,northern sweetgrass,subspecies,Poaceae,Grass family,HIHI,Graminoid,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_hihia.pdf,1
+HIOD,23359.0,Hierochloe odorata,Hierochloe,odorata,,sweetgrass,species,Poaceae,Grass family,,Graminoid,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_hiod.pdf,1
+HYHYH,68486.0,Hypericum hypericoides ssp. hypericoides,Hypericum,hypericoides,hypericoides,St. Andrew's cross,subspecies,Clusiaceae,Mangosteen family,HYHY,Shrub; Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_hyhyh.pdf,1
+ILVO,74982.0,Ilex vomitoria,Ilex,vomitoria,,yaupon,species,Aquifoliaceae,Holly family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_ilvo.pdf,1
+IRDO,27435.0,Iris douglasiana,Iris,douglasiana,,Douglas iris,species,Iridaceae,Iris family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irdo.pdf,1
+IRFE,27440.0,Iris fernaldii,Iris,fernaldii,,Fernald's iris,species,Iridaceae,Iris family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irfe.pdf,1
+IRMA,27552.0,Iris macrosiphon,Iris,macrosiphon,,bowltube iris,species,Iridaceae,Iris family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irma.pdf,1
+IRMI,27555.0,Iris missouriensis,Iris,missouriensis,,Rocky Mountain iris,species,Iridaceae,Iris family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irmi.pdf,1
+IRPU,27569.0,Iris purdyi,Iris,purdyi,,Purdy's iris,species,Iridaceae,Iris family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irpu.pdf,1
+IRVI,27620.0,Iris virginica,Iris,virginica,,Virginia iris,species,Iridaceae,Iris family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irvi.pdf,1
+JUARL,26572.0,Juncus arcticus ssp. littoralis,Juncus,arcticus,littoralis,mountain rush,subspecies,Juncaceae,Rush family,JUAR2,Graminoid,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_juba.pdf,1
+JUEF,26651.0,Juncus effusus,Juncus,effusus,,common rush,species,Juncaceae,Rush family,,Graminoid,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_juef.pdf,1
+JULE,26711.0,Juncus lesueurii,Juncus,lesueurii,,salt rush,species,Juncaceae,Rush family,,Graminoid,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_jule.pdf,1
+JUNI,70684.0,Juglans nigra,Juglans,nigra,,black walnut,species,Juglandaceae,Walnut family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_juni.pdf,1
+JUPI,15243.0,Juniperus pinchotii,Juniperus,pinchotii,,Pinchot's juniper,species,Cupressaceae,Cypress family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_jupi.pdf,1
+JUSC2,15254.0,Juniperus scopulorum,Juniperus,scopulorum,,Rocky Mountain juniper,species,Cupressaceae,Cypress family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_jusc2.pdf,1
+JUTE2,26803.0,Juncus textilis,Juncus,textilis,,basket rush,species,Juncaceae,Rush family,,Graminoid,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_jute2.pdf,1
+JUVI,15261.0,Juniperus virginiana,Juniperus,virginiana,,eastern redcedar,species,Cupressaceae,Cypress family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_juvi.pdf,1
+LECA8,79847.0,Lespedeza capitata,Lespedeza,capitata,,roundhead lespedeza,species,Fabaceae,Pea family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_leca8.pdf,1
+LEGR,65229.0,Ledum groenlandicum,Ledum,groenlandicum,,bog Labrador tea,species,Ericaceae,Heath family,,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_legr.pdf,1
+LERE7,59889.0,Lewisia rediviva,Lewisia,rediviva,,bitter root,species,Portulacaceae,Purslane family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_lere7.pdf,1
+LIPA,28810.0,Lilium pardalinum,Lilium,pardalinum,,leopard lily,species,Liliaceae,Lily family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_lipa.pdf,1
+LIST2,70557.0,Liquidambar styraciflua,Liquidambar,styraciflua,,sweetgum,species,Hamamelidaceae,Witch-hazel family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_list2.pdf,1
+LOCA2,42478.0,Lobelia cardinalis,Lobelia,cardinalis,,cardinalflower,species,Campanulaceae,Bellflower family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_loca2.pdf,1
+LOIN,42525.0,Lobelia inflata,Lobelia,inflata,,Indian-tobacco,species,Campanulaceae,Bellflower family,,Forb/herb,Annual,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_loin.pdf,1
+LOSI,42561.0,Lobelia siphilitica,Lobelia,siphilitica,,great blue lobelia,species,Campanulaceae,Bellflower family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_losi.pdf,1
+LUNO,80808.0,Lupinus nootkatensis,Lupinus,nootkatensis,,Nootka lupine,species,Fabaceae,Pea family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_luno.pdf,1
+LUPE3,80872.0,Lupinus perennis,Lupinus,perennis,,sundial lupine,species,Fabaceae,Pea family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_lupe3.pdf,1
+MAEL,37888.0,Madia elegans,Madia,elegans,,common madia,species,Asteraceae,Aster family,,Forb/herb,Annual,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_mael.pdf,1
+MAES,76380.0,Manihot esculenta,Manihot,esculenta,,cassava,species,Euphorbiaceae,Spurge family,,Forb/herb; Shrub; Subshrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_maes.pdf,1
+MAIN3,92916.0,Mangifera indica,Mangifera,indica,,mango,species,Anacardiaceae,Sumac family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_main3.pdf,1
+MASA,37902.0,Madia sativa,Madia,sativa,,coast tarweed,species,Asteraceae,Aster family,,Forb/herb,Annual,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_masa.pdf,1
+MEDI,69215.0,Mentzelia dispersa,Mentzelia,dispersa,,bushy blazingstar,species,Loasaceae,Loasa family,,Forb/herb,Annual,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_medi.pdf,1
+MOCA6,70710.0,Morella californica,Morella,californica,,California wax myrtle,species,Myricaceae,Bayberry family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_moca6.pdf,1
+MOFI,45955.0,Monarda fistulosa,Monarda,fistulosa,,wild bergamot,species,Lamiaceae,Mint family,,Forb/herb; Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_mofi.pdf,1
+MOPU,45974.0,Monarda punctata,Monarda,punctata,,spotted beebalm,species,Lamiaceae,Mint family,,Forb/herb; Subshrub,Annual; Biennial; Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_mopu.pdf,1
+MORU2,70892.0,Morus rubra,Morus,rubra,,red mulberry,species,Moraceae,Mulberry family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_moru2.pdf,1
+MURI2,24073.0,Muhlenbergia rigens,Muhlenbergia,rigens,,deergrass,species,Poaceae,Grass family,,Graminoid,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_muri2.pdf,1
+NODE3,70151.0,Notholithocarpus densiflorus,Notholithocarpus,densiflorus,,tanoak,species,Fagaceae,Beech family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_lide3.pdf,1
+NOMI,28976.0,Nolina microcarpa,Nolina,microcarpa,,sacahuista,species,Liliaceae,Lily family,,Shrub; Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_nomi.pdf,1
+OEBI,86182.0,Oenothera biennis,Oenothera,biennis,,common evening primrose,species,Onagraceae,Evening Primrose family,,Forb/herb,Biennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_oebi.pdf,1
+PAIN3,38610.0,Parthenium integrifolium,Parthenium,integrifolium,,wild quinine,species,Asteraceae,Aster family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_pain3.pdf,1
+PAIN6,69379.0,Passiflora incarnata,Passiflora,incarnata,,purple passionflower,species,Passifloraceae,Passion-flower family,,Forb/herb; Vine,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_pain6.pdf,1
+PAQU,74763.0,Panax quinquefolius,Panax,quinquefolius,,American ginseng,species,Araliaceae,Ginseng family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_paqu.pdf,1
+PEGR7,52019.0,Penstemon grandiflorus,Penstemon,grandiflorus,,large beardtongue,species,Scrophulariaceae,Figwort family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_pegr7.pdf,1
+PIED,15449.0,Pinus edulis,Pinus,edulis,,twoneedle pinyon,species,Pinaceae,Pine family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_pied.pdf,1
+PIMO,15489.0,Pinus monophylla,Pinus,monophylla,,singleleaf pinyon,species,Pinaceae,Pine family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_pimo.pdf,1
+PIPA2,15522.0,Pinus palustris,Pinus,palustris,,longleaf pine,species,Pinaceae,Pine family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_pipa2.pdf,1
+PIRA2,15549.0,Pinus radiata,Pinus,radiata,,Monterey pine,species,Pinaceae,Pine family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_pira2.pdf,1
+PIRE,15551.0,Pinus resinosa,Pinus,resinosa,,red pine,species,Pinaceae,Pine family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_pire.pdf,1
+PISA2,15560.0,Pinus sabiniana,Pinus,sabiniana,,California foothill pine,species,Pinaceae,Pine family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_pisa2.pdf,1
+PISI,15398.0,Picea sitchensis,Picea,sitchensis,,Sitka spruce,species,Pinaceae,Pine family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_pisi.pdf,1
+PLCI2,30420.0,Platanthera ciliaris,Platanthera,ciliaris,,yellow fringed orchid,species,Orchidaceae,Orchid family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_plci2.pdf,1
+PLOC,70568.0,Platanus occidentalis,Platanus,occidentalis,,American sycamore,species,Platanaceae,Plane-tree family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_ploc.pdf,1
+POAN3,67382.0,Populus angustifolia,Populus,angustifolia,,narrowleaf cottonwood,species,Salicaceae,Willow family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_poan3.pdf,1
+POBAT,67402.0,Populus balsamifera ssp. trichocarpa,Populus,balsamifera,trichocarpa,black cottonwood,subspecies,Salicaceae,Willow family,POBA2,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_pobat.pdf,1
+POFR2,67451.0,Populus fremontii,Populus,fremontii,,Fremont cottonwood,species,Salicaceae,Willow family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_pofr2.pdf,1
+POIN3,46294.0,Poliomintha incana,Poliomintha,incana,,frosted mint,species,Lamiaceae,Mint family,,Shrub; Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_poin3.pdf,1
+POTR5,67496.0,Populus tremuloides,Populus,tremuloides,,quaking aspen,species,Salicaceae,Willow family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_potr5.pdf,1
+PRAM,90536.0,Prunus americana,Prunus,americana,,American plum,species,Rosaceae,Rose family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_pram.pdf,1
+PREM,90567.0,Prunus emarginata,Prunus,emarginata,,bitter cherry,species,Rosaceae,Rose family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_prem.pdf,1
+PRGL2,81932.0,Prosopis glandulosa,Prosopis,glandulosa,,honey mesquite,species,Fabaceae,Pea family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_prgl2.pdf,1
+PRGLT,81937.0,Prosopis glandulosa var. torreyana,Prosopis,glandulosa,torreyana,western honey mesquite,variety,Fabaceae,Pea family,PRGL2,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_prglt.pdf,1
+PRIL,90584.0,Prunus ilicifolia,Prunus,ilicifolia,,hollyleaf cherry,species,Rosaceae,Rose family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_pril.pdf,1
+PRPA2,50048.0,Proboscidea parviflora,Proboscidea,parviflora,,doubleclaw,species,Pedaliaceae,Sesame family,,Forb/herb,Annual,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_prpa2.pdf,1
+PRPU,81949.0,Prosopis pubescens,Prosopis,pubescens,,screwbean mesquite,species,Fabaceae,Pea family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_prpu.pdf,1
+PRVE,81961.0,Prosopis velutina,Prosopis,velutina,,velvet mesquite,species,Fabaceae,Pea family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_prve.pdf,1
+PRVI,90686.0,Prunus virginiana,Prunus,virginiana,,chokecherry,species,Rosaceae,Rose family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_prvi.pdf,1
+PSME,15595.0,Pseudotsuga menziesii,Pseudotsuga,menziesii,,Douglas-fir,species,Pinaceae,Pine family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_psme.pdf,1
+QUAG,70165.0,Quercus agrifolia,Quercus,agrifolia,,California live oak,species,Fagaceae,Beech family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_quag.pdf,1
+QUBI,70193.0,Quercus bicolor,Quercus,bicolor,,swamp white oak,species,Fagaceae,Beech family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_qubi.pdf,1
+QUDO,70236.0,Quercus douglasii,Quercus,douglasii,,blue oak,species,Fagaceae,Beech family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_qudo.pdf,1
+QUKE,70332.0,Quercus kelloggii,Quercus,kelloggii,,California black oak,species,Fagaceae,Beech family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_quke.pdf,1
+QURU,70448.0,Quercus rubra,Quercus,rubra,,northern red oak,species,Fagaceae,Beech family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_quru.pdf,1
+QUSH,70468.0,Quercus shumardii,Quercus,shumardii,,Shumard's oak,species,Fagaceae,Beech family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_qush.pdf,1
+QUWI2,70532.0,Quercus wislizeni,Quercus,wislizeni,,interior live oak,species,Fagaceae,Beech family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_quwi2.pdf,1
+RACO3,39375.0,Ratibida columnifera,Ratibida,columnifera,,upright prairie coneflower,species,Asteraceae,Aster family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_raco3.pdf,1
+RAPI,39388.0,Ratibida pinnata,Ratibida,pinnata,,pinnate prairie coneflower,species,Asteraceae,Aster family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_rapi.pdf,1
+RHAR4,92934.0,Rhus aromatica,Rhus,aromatica,,fragrant sumac,species,Anacardiaceae,Sumac family,,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_rhar4.pdf,1
+RHARA,92935.0,Rhus aromatica var. arenaria,Rhus,aromatica,arenaria,fragrant sumac,variety,Anacardiaceae,Sumac family,RHAR4,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_rhara.pdf,1
+RHARA2,92938.0,Rhus aromatica var. aromatica,Rhus,aromatica,aromatica,fragrant sumac,variety,Anacardiaceae,Sumac family,RHAR4,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_rhara2.pdf,1
+RHARS,92941.0,Rhus aromatica var. serotina,Rhus,aromatica,serotina,fragrant sumac,variety,Anacardiaceae,Sumac family,RHAR4,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_rhars.pdf,1
+RHGL,92963.0,Rhus glabra,Rhus,glabra,,smooth sumac,species,Anacardiaceae,Sumac family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_rhgl.pdf,1
+RHTR,92983.0,Rhus trilobata,Rhus,trilobata,,skunkbush sumac,species,Anacardiaceae,Sumac family,,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_rhtr.pdf,1
+RHTRA,92984.0,Rhus trilobata var. anisophylla,Rhus,trilobata,anisophylla,skunkbush sumac,variety,Anacardiaceae,Sumac family,RHTR,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_rhtra.pdf,1
+RHTRP,92987.0,Rhus trilobata var. pilosissima,Rhus,trilobata,pilosissima,pubescent skunkbush sumac,variety,Anacardiaceae,Sumac family,RHTR,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_rhtrp.pdf,1
+RHTRQ,92992.0,Rhus trilobata var. quinata,Rhus,trilobata,quinata,skunkbush sumac,variety,Anacardiaceae,Sumac family,RHTR,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_rhtrq.pdf,1
+RHTRR,92993.0,Rhus trilobata var. racemulosa,Rhus,trilobata,racemulosa,skunkbush sumac,variety,Anacardiaceae,Sumac family,RHTR,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_rhtrr.pdf,1
+RHTRS,92995.0,Rhus trilobata var. simplicifolia,Rhus,trilobata,simplicifolia,skunkbush sumac,variety,Anacardiaceae,Sumac family,RHTR,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_rhtrs.pdf,1
+RHTRT,92997.0,Rhus trilobata var. trilobata,Rhus,trilobata,trilobata,skunkbush sumac,variety,Anacardiaceae,Sumac family,RHTR,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_rhtrt.pdf,1
+RIAU,88126.0,Ribes aureum,Ribes,aureum,,golden currant,species,Grossulariaceae,Currant family,,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_riau.pdf,1
+RIAUA,88127.0,Ribes aureum var. aureum,Ribes,aureum,aureum,golden currant,variety,Grossulariaceae,Currant family,RIAU,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_riaua.pdf,1
+RIAUG,88129.0,Ribes aureum var. gracillimum,Ribes,aureum,gracillimum,golden currant,variety,Grossulariaceae,Currant family,RIAU,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_riaug.pdf,1
+RIAUV,88131.0,Ribes aureum var. villosum,Ribes,aureum,villosum,golden currant,variety,Grossulariaceae,Currant family,RIAU,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_riauv.pdf,1
+ROVI2,90954.0,Rosa virginiana,Rosa,virginiana,,Virginia rose,species,Rosaceae,Rose family,,Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_rovi2.pdf,1
+ROVIL,90955.0,Rosa virginiana var. lamprophylla,Rosa,virginiana,lamprophylla,Virginia rose,variety,Rosaceae,Rose family,ROVI2,Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_rovil.pdf,1
+ROVIV2,90956.0,Rosa virginiana var. virginiana,Rosa,virginiana,virginiana,Virginia rose,variety,Rosaceae,Rose family,ROVI2,Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_roviv2.pdf,1
+ROWOG,90967.0,Rosa woodsii var. glabrata,Rosa,woodsii,glabrata,Woods' rose,variety,Rosaceae,Rose family,ROWO,Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_rowog.pdf,1
+ROWOG2,90969.0,Rosa woodsii var. gratissima,Rosa,woodsii,gratissima,Tehachapi rose,variety,Rosaceae,Rose family,ROWO,Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_rowog2.pdf,1
+ROWOU,90971.0,Rosa woodsii var. ultramontana,Rosa,woodsii,ultramontana,Woods' rose,variety,Rosaceae,Rose family,ROWO,Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_rowou.pdf,1
+ROWOW,90981.0,Rosa woodsii var. woodsii,Rosa,woodsii,woodsii,Woods' rose,variety,Rosaceae,Rose family,ROWO,Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_rowow.pdf,1
+RUID,91260.0,Rubus idaeus,Rubus,idaeus,,American red raspberry,species,Rosaceae,Rose family,,Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_ruid.pdf,1
+RUSP,91587.0,Rubus spectabilis,Rubus,spectabilis,,salmonberry,species,Rosaceae,Rose family,,Subshrub; Vine,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_rusp.pdf,1
+SAAL5,71455.0,Sassafras albidum,Sassafras,albidum,,sassafras,species,Lauraceae,Laurel family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_saal5.pdf,1
+SAAM2,67526.0,Salix amygdaloides,Salix,amygdaloides,,peachleaf willow,species,Salicaceae,Willow family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_saam2.pdf,1
+SAAP2,46394.0,Salvia apiana,Salvia,apiana,,white sage,species,Lamiaceae,Mint family,,Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_saap2.pdf,1
+SABE2,67590.0,Salix bebbiana,Salix,bebbiana,,Bebb willow,species,Salicaceae,Willow family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_sabe2.pdf,1
+SACO6,46415.0,Salvia columbariae,Salvia,columbariae,,chia,species,Lamiaceae,Mint family,,Forb/herb,Annual,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_saco6.pdf,1
+SACU,15798.0,Sagittaria cuneata,Sagittaria,cuneata,,arumleaf arrowhead,species,Alismataceae,Water-plantain family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_sacu.pdf,1
+SAEX,67735.0,Salix exigua,Salix,exigua,,narrowleaf willow,species,Salicaceae,Willow family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_saex.pdf,1
+SAHU2,67871.0,Salix humilis,Salix,humilis,,prairie willow,species,Salicaceae,Willow family,,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_sahu2.pdf,1
+SALA2,15829.0,Sagittaria latifolia,Sagittaria,latifolia,,broadleaf arrowhead,species,Alismataceae,Water-plantain family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_sala2.pdf,1
+SALU,67956.0,Salix lucida,Salix,lucida,,shining willow,species,Salicaceae,Willow family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_salu.pdf,1
+SALUL,67966.0,Salix lucida ssp. lasiandra,Salix,lucida,lasiandra,Pacific willow,subspecies,Salicaceae,Willow family,SALU,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_salul.pdf,1
+SAMI8,16772.0,Sabal minor,Sabal,minor,,dwarf palmetto,species,Arecaceae,Palm family,,Shrub; Tree,Perennial,,1
+SANIC4,42834.0,Sambucus nigra ssp. canadensis,Sambucus,nigra,canadensis,American black elderberry,subspecies,Caprifoliaceae,Honeysuckle family,SANI4,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_sanic4.pdf,1
+SANIC5,42843.0,Sambucus nigra ssp. cerulea,Sambucus,nigra,cerulea,blue elderberry,subspecies,Caprifoliaceae,Honeysuckle family,SANI4,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_sanic5.pdf,1
+SAPA,16778.0,Sabal palmetto,Sabal,palmetto,,cabbage palmetto,species,Arecaceae,Palm family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_sapa.pdf,1
+SASI2,68306.0,Salix sitchensis,Salix,sitchensis,,Sitka willow,species,Salicaceae,Willow family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_sasi2.pdf,1
+SCACO2,19611.0,Schoenoplectus acutus var. occidentalis,Schoenoplectus,acutus,occidentalis,tule,variety,Cyperaceae,Sedge family,SCAC3,Graminoid,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_scaco2.pdf,1
+SCAM6,19616.0,Schoenoplectus americanus,Schoenoplectus,americanus,,chairmaker's bulrush,species,Cyperaceae,Sedge family,,Graminoid,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_scam6.pdf,1
+SCCA11,19622.0,Schoenoplectus californicus,Schoenoplectus,californicus,,California bulrush,species,Cyperaceae,Sedge family,,Graminoid,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_scca11.pdf,1
+SCCY,19736.0,Scirpus cyperinus,Scirpus,cyperinus,,woolgrass,species,Cyperaceae,Sedge family,,Graminoid,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_sccy.pdf,1
+SCTA2,19669.0,Schoenoplectus tabernaemontani,Schoenoplectus,tabernaemontani,,softstem bulrush,species,Cyperaceae,Sedge family,,Graminoid,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_scta2.pdf,1
+SERE2,16785.0,Serenoa repens,Serenoa,repens,,saw palmetto,species,Arecaceae,Palm family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_sere2.pdf,1
+SHCA,87008.0,Shepherdia canadensis,Shepherdia,canadensis,,russet buffaloberry,species,Elaeagnaceae,Oleaster family,,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_shca.pdf,1
+SIPE2,39867.0,Silphium perfoliatum,Silphium,perfoliatum,,cup plant,species,Asteraceae,Aster family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_sipe2.pdf,1
+SIPEC2,39868.0,Silphium perfoliatum var. connatum,Silphium,perfoliatum,connatum,cup plant,variety,Asteraceae,Aster family,SIPE2,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_sipec2.pdf,1
+SIPEP,39872.0,Silphium perfoliatum var. perfoliatum,Silphium,perfoliatum,perfoliatum,cup plant,variety,Asteraceae,Aster family,SIPE2,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_sipep.pdf,1
+SPAI,25805.0,Sporobolus airoides,Sporobolus,airoides,,alkali sacaton,species,Poaceae,Grass family,,Graminoid,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_spai.pdf,1
+SPAM,26962.0,Sparganium americanum,Sparganium,americanum,,American bur-reed,species,Sparganiaceae,Bur-reed family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_spam.pdf,1
+SPAN,26963.0,Sparganium androcladum,Sparganium,androcladum,,branched bur-reed,species,Sparganiaceae,Bur-reed family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_span.pdf,1
+SPAN2,26965.0,Sparganium angustifolium,Sparganium,angustifolium,,narrowleaf bur-reed,species,Sparganiaceae,Bur-reed family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_span2.pdf,1
+SPER,26975.0,Sparganium erectum,Sparganium,erectum,,simplestem bur-reed,species,Sparganiaceae,Bur-reed family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_sper.pdf,1
+SPERS2,26976.0,Sparganium erectum ssp. stoloniferum,Sparganium,erectum,stoloniferum,simplestem bur-reed,subspecies,Sparganiaceae,Bur-reed family,SPER,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_spers2.pdf,1
+SPEU,26979.0,Sparganium eurycarpum,Sparganium,eurycarpum,,broadfruit bur-reed,species,Sparganiaceae,Bur-reed family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_speu.pdf,1
+SPFL,26982.0,Sparganium fluctuans,Sparganium,fluctuans,,floating bur-reed,species,Sparganiaceae,Bur-reed family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_spfl.pdf,1
+SPGL,26984.0,Sparganium glomeratum,Sparganium,glomeratum,,clustered bur-reed,species,Sparganiaceae,Bur-reed family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_spgl.pdf,1
+SPHY,26986.0,Sparganium hyperboreum,Sparganium,hyperboreum,,northern bur-reed,species,Sparganiaceae,Bur-reed family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_sphy.pdf,1
+SPNA,26987.0,Sparganium natans,Sparganium,natans,,small bur-reed,species,Sparganiaceae,Bur-reed family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_spna.pdf,1
+STHE9,82571.0,Strophostyles helvola,Strophostyles,helvola,,amberique-bean,species,Fabaceae,Pea family,,Forb/herb; Vine,Annual,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_sthe4.pdf,1
+SYAL,42887.0,Symphoricarpos albus,Symphoricarpos,albus,,common snowberry,species,Caprifoliaceae,Honeysuckle family,,Shrub; Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_syal.pdf,1
+SYLAL4,40736.0,Symphyotrichum lanceolatum ssp. lanceolatum var. lanceolatum,Symphyotrichum,lanceolatum,lanceolatum,white panicle aster,variety,Asteraceae,Aster family,SYLA6,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_sylal4.pdf,1
+SYNO2,40770.0,Symphyotrichum novae-angliae,Symphyotrichum,novae-angliae,,New England aster,species,Asteraceae,Aster family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_syno2.pdf,1
+SYNON,40782.0,Symphyotrichum novi-belgii var. novi-belgii,Symphyotrichum,novi-belgii,novi-belgii,New York aster,variety,Asteraceae,Aster family,SYNO3,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_synon.pdf,1
+SYVU,49903.0,Syringa vulgaris,Syringa,vulgaris,,common lilac,species,Oleaceae,Olive family,,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_syvu.pdf,1
+THOC2,15299.0,Thuja occidentalis,Thuja,occidentalis,,arborvitae,species,Cupressaceae,Cypress family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_thoc2.pdf,1
+THPL,15304.0,Thuja plicata,Thuja,plicata,,western redcedar,species,Cupressaceae,Cypress family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_thpl.pdf,1
+TIAM,66729.0,Tilia americana,Tilia,americana,,American basswood,species,Tiliaceae,Linden family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_tiam.pdf,1
+TIAMA,66730.0,Tilia americana var. americana,Tilia,americana,americana,American basswood,variety,Tiliaceae,Linden family,TIAM,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_tiama.pdf,1
+TIAMC,66737.0,Tilia americana var. caroliniana,Tilia,americana,caroliniana,Carolina basswood,variety,Tiliaceae,Linden family,TIAM,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_tiamc.pdf,1
+TIAMH,66751.0,Tilia americana var. heterophylla,Tilia,americana,heterophylla,American basswood,variety,Tiliaceae,Linden family,TIAM,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_tiamh.pdf,1
+TIUS,30962.0,Tillandsia usneoides,Tillandsia,usneoides,,Spanish moss,species,Bromeliaceae,Bromeliad family,,Forb/herb; Vine,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_tius.pdf,1
+TRHY3,29301.0,Triteleia hyacinthina,Triteleia,hyacinthina,,white brodiaea,species,Liliaceae,Lily family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_trhy3.pdf,1
+TRIX,29306.0,Triteleia ixioides,Triteleia,ixioides,,prettyface,species,Liliaceae,Lily family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_trix.pdf,1
+TRLA16,29325.0,Triteleia laxa,Triteleia,laxa,,Ithuriel's spear,species,Liliaceae,Lily family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_trla16.pdf,1
+TRLA4,46921.0,Trichostema lanceolatum,Trichostema,lanceolatum,,vinegarweed,species,Lamiaceae,Mint family,,Forb/herb,Annual,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_trla4.pdf,1
+TRVI,17027.0,Tradescantia virginiana,Tradescantia,virginiana,,Virginia spiderwort,species,Commelinaceae,Spiderwort family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_trvi.pdf,1
+TRWO,83201.0,Trifolium wormskioldii,Trifolium,wormskioldii,,cows clover,species,Fabaceae,Pea family,,Forb/herb,Annual; Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_trwo.pdf,1
+TSCA,15604.0,Tsuga canadensis,Tsuga,canadensis,,eastern hemlock,species,Pinaceae,Pine family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_tsca.pdf,1
+TSHE,15606.0,Tsuga heterophylla,Tsuga,heterophylla,,western hemlock,species,Pinaceae,Pine family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_tshe.pdf,1
+TYAN,26993.0,Typha angustifolia,Typha,angustifolia,,narrowleaf cattail,species,Typhaceae,Cat-tail family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_tyan.pdf,1
+TYDO,26998.0,Typha domingensis,Typha,domingensis,,southern cattail,species,Typhaceae,Cat-tail family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_tydo.pdf,1
+TYLA,27001.0,Typha latifolia,Typha,latifolia,,broadleaf cattail,species,Typhaceae,Cat-tail family,,Forb/herb,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_tyla.pdf,1
+ULPU,71003.0,Ulmus pumila,Ulmus,pumila,,Siberian elm,species,Ulmaceae,Elm family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_ulpu.pdf,1
+ULRU,71006.0,Ulmus rubra,Ulmus,rubra,,slippery elm,species,Ulmaceae,Elm family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_ulru.pdf,1
+UMCA,71463.0,Umbellularia californica,Umbellularia,californica,,California laurel,species,Lauraceae,Laurel family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_umca.pdf,1
+VADE,65459.0,Vaccinium deliciosum,Vaccinium,deliciosum,,Cascade bilberry,species,Ericaceae,Heath family,,Shrub; Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_vade.pdf,1
+VAME,65485.0,Vaccinium membranaceum,Vaccinium,membranaceum,,thinleaf huckleberry,species,Ericaceae,Heath family,,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_vame.pdf,1
+VAOV2,65502.0,Vaccinium ovatum,Vaccinium,ovatum,,California huckleberry,species,Ericaceae,Heath family,,Shrub; Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_vaov2.pdf,1
+VAOX,65504.0,Vaccinium oxycoccos,Vaccinium,oxycoccos,,small cranberry,species,Ericaceae,Heath family,,Shrub; Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_vaox.pdf,1
+VAPA,65522.0,Vaccinium parvifolium,Vaccinium,parvifolium,,red huckleberry,species,Ericaceae,Heath family,,Shrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_vapa.pdf,1
+VASC,65539.0,Vaccinium scoparium,Vaccinium,scoparium,,grouse whortleberry,species,Ericaceae,Heath family,,Shrub; Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_vasc.pdf,1
+VIOPA2,43003.0,Viburnum opulus var. americanum,Viburnum,opulus,americanum,American cranberrybush,variety,Caprifoliaceae,Honeysuckle family,VIOP,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_viopa2.pdf,1
+WAFI,16803.0,Washingtonia filifera,Washingtonia,filifera,,California fan palm,species,Arecaceae,Palm family,,Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_wafi.pdf,1
+YUFI,27210.0,Yucca filamentosa,Yucca,filamentosa,,Adam's needle,species,Agavaceae,Century-plant family,,Forb/herb; Shrub; Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_yufi.pdf,1
+ZAAM,93609.0,Zanthoxylum americanum,Zanthoxylum,americanum,,common pricklyash,species,Rutaceae,Rue family,,Shrub; Tree,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_zaam.pdf,1
+ZAPU,15670.0,Zamia pumila,Zamia,pumila,,coontie,species,Zamiaceae,Sago-palm family,,Subshrub,Perennial,https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_zapu.pdf,1
+ALBI2,,Allium bisceptrum,Allium,bisceptrum,,,species,Liliaceae,Lily family,,,,,0
+ARCA12,,Artemisia campestris,Artemisia,campestris,,,species,Asteraceae,Aster family,,,,,0
+CAQU2,,Camassia quamash,Camassia,quamash,,,species,Liliaceae,Lily family,,,,,0
+CYAC8,,Cylindropuntia acanthocarpa,Cylindropuntia,acanthocarpa,,,species,Cactaceae,Cactus family,,,,,0
+HIHI,,Hierochloe hirta,Hierochloe,hirta,,,species,Poaceae,Grass family,,,,,0
+HYHY,,Hypericum hypericoides,Hypericum,hypericoides,,,species,Clusiaceae,Mangosteen family,,,,,0
+JUAR2,,Juncus arcticus,Juncus,arcticus,,,species,Juncaceae,Rush family,,,,,0
+POBA2,,Populus balsamifera,Populus,balsamifera,,,species,Salicaceae,Willow family,,,,,0
+ROWO,,Rosa woodsii,Rosa,woodsii,,,species,Rosaceae,Rose family,,,,,0
+SANI4,,Sambucus nigra,Sambucus,nigra,,,species,Caprifoliaceae,Honeysuckle family,,,,,0
+SCAC3,,Schoenoplectus acutus,Schoenoplectus,acutus,,,species,Cyperaceae,Sedge family,,,,,0
+SYLA6,,Symphyotrichum lanceolatum,Symphyotrichum,lanceolatum,,,species,Asteraceae,Aster family,,,,,0
+SYNO3,,Symphyotrichum novi-belgii,Symphyotrichum,novi-belgii,,,species,Asteraceae,Aster family,,,,,0
+VIOP,,Viburnum opulus,Viburnum,opulus,,,species,Caprifoliaceae,Honeysuckle family,,,,,0

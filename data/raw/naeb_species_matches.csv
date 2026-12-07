@@ -1,0 +1,381 @@
+Symbol,name,match_on,binomial,naeb_species_id,naeb_name
+ACMI2,Achillea millefolium,accepted,Achillea millefolium,38,Achillea millefolium L.
+ACMI2,Achillea millefolium,accepted,Achillea millefolium,39,Achillea millefolium var. arenicola (Heller) Nobs
+ACMI2,Achillea millefolium,accepted,Achillea millefolium,40,Achillea millefolium var. borealis (Bong.) Farw.
+ACMI2,Achillea millefolium,accepted,Achillea millefolium,41,Achillea millefolium var. californica (Pollard) Jepson
+ACMI2,Achillea millefolium,accepted,Achillea millefolium,42,Achillea millefolium var. occidentalis DC.
+AECA,Aesculus californica,accepted,Aesculus californica,73,Aesculus californica (Spach) Nutt.
+ALBIB,Allium bisceptrum var. bisceptrum,accepted,Allium bisceptrum,134,Allium bisceptrum S. Wats.
+ALBIB,Allium bisceptrum var. bisceptrum,accepted,Allium bisceptrum,135,Allium bisceptrum var. palmeri (S. Wats.) Cronq.
+ALHY,Allium hyalinum,accepted,Allium hyalinum,149,Allium hyalinum Curran
+ALIN2,Alnus incana,accepted,Alnus incana,168,Alnus incana (L.) Moench
+ALIN2,Alnus incana,accepted,Alnus incana,169,Alnus incana ssp. rugosa (Du Roi) Clausen
+ALIN2,Alnus incana,accepted,Alnus incana,170,Alnus incana ssp. tenuifolia (Nutt.) Breitung
+ALINR,Alnus incana ssp. rugosa,accepted,Alnus incana,168,Alnus incana (L.) Moench
+ALINR,Alnus incana ssp. rugosa,accepted,Alnus incana,169,Alnus incana ssp. rugosa (Du Roi) Clausen
+ALINR,Alnus incana ssp. rugosa,accepted,Alnus incana,170,Alnus incana ssp. tenuifolia (Nutt.) Breitung
+ALRU2,Alnus rubra,accepted,Alnus rubra,172,Alnus rubra Bong.
+ALUN,Allium unifolium,accepted,Allium unifolium,164,Allium unifolium Kellogg
+AMBR2,Amphicarpaea bracteata,accepted,Amphicarpaea bracteata,227,Amphicarpaea bracteata (L.) Fern.
+ANCA10,Anemopsis californica,accepted,Anemopsis californica,255,Anemopsis californica (Nutt.) Hook. & Arn.
+APAM,Apios americana,accepted,Apios americana,289,Apios americana Medik.
+APCA,Apocynum cannabinum,accepted,Apocynum cannabinum,297,Apocynum cannabinum L.
+ARCAC,Artemisia campestris ssp. caudata,accepted,Artemisia campestris,388,Artemisia campestris L.
+ARCAC,Artemisia campestris ssp. caudata,accepted,Artemisia campestris,389,Artemisia campestris ssp. borealis var. borealis (Pallas) M.E. Peck
+ARCAC,Artemisia campestris ssp. caudata,accepted,Artemisia campestris,390,Artemisia campestris ssp. borealis var. scouleriana (Hook.) Cronq.
+ARCAC,Artemisia campestris ssp. caudata,accepted,Artemisia campestris,391,Artemisia campestris ssp. caudata (Michx.) Hall & Clements
+ARDR4,Artemisia dracunculus,accepted,Artemisia dracunculus,395,Artemisia dracunculus L.
+AREG,Argentina egedii,accepted,Argentina egedii,363,Argentina egedii ssp. egedii
+ARFR4,Artemisia frigida,accepted,Artemisia frigida,397,Artemisia frigida Willd.
+ARGI,Arundinaria gigantea,accepted,Arundinaria gigantea,417,Arundinaria gigantea (Walt.) Muhl.
+ARGI,Arundinaria gigantea,accepted,Arundinaria gigantea,418,Arundinaria gigantea ssp. tecta (Walt.) McClure
+ARLU,Artemisia ludoviciana,accepted,Artemisia ludoviciana,399,Artemisia ludoviciana Nutt.
+ARLU,Artemisia ludoviciana,accepted,Artemisia ludoviciana,400,Artemisia ludoviciana ssp. incompta (Nutt.) Keck
+ARLU,Artemisia ludoviciana,accepted,Artemisia ludoviciana,401,Artemisia ludoviciana ssp. ludoviciana
+ARLU,Artemisia ludoviciana,accepted,Artemisia ludoviciana,402,Artemisia ludoviciana ssp. mexicana (Willd. ex Spreng.) Keck
+ARME,Arbutus menziesii,accepted,Arbutus menziesii,322,Arbutus menziesii Pursh
+ARVI4,Arctostaphylos viscida,accepted,Arctostaphylos viscida,348,Arctostaphylos viscida Parry
+ARVI4,Arctostaphylos viscida,accepted,Arctostaphylos viscida,349,Arctostaphylos viscida ssp. mariposa (Dudley) P.V. Wells
+ASCA,Asarum canadense,accepted,Asarum canadense,421,Asarum canadense L.
+ASCO,Asclepias cordifolia,accepted,Asclepias cordifolia,426,Asclepias cordifolia (Benth.) Jepson
+ASFA,Asclepias fascicularis,accepted,Asclepias fascicularis,432,Asclepias fascicularis Dcne.
+ASSP,Asclepias speciosa,accepted,Asclepias speciosa,442,Asclepias speciosa Torr.
+ASSY,Asclepias syriaca,accepted,Asclepias syriaca,446,Asclepias syriaca L.
+ASTR,Asimina triloba,accepted,Asimina triloba,450,Asimina triloba (L.) Dunal
+ASTU,Asclepias tuberosa,accepted,Asclepias tuberosa,447,Asclepias tuberosa L.
+BAAU,Baptisia australis,accepted,Baptisia australis,553,Baptisia australis (L.) R. Br. ex Ait. f.
+BRCO3,Brodiaea coronaria,accepted,Brodiaea coronaria,629,Brodiaea coronaria (Salisb.) Engl.
+CAAM2,Callicarpa americana,accepted,Callicarpa americana,665,Callicarpa americana L.
+CABA4,Carex barbarae,accepted,Carex barbarae,737,Carex barbarae Dewey
+CACI2,Calandrinia ciliata,accepted,Calandrinia ciliata,661,Calandrinia ciliata (Ruiz & Pav¢n) DC.
+CAIL2,Carya illinoinensis,accepted,Carya illinoinensis,765,Carya illinoinensis (Wangenh.) K. Koch
+CALU9,Calochortus luteus,accepted,Calochortus luteus,675,Calochortus luteus Dougl. ex Lindl.
+CAOB3,Carex obnupta,accepted,Carex obnupta,746,Carex obnupta Bailey
+CAQUB2,Camassia quamash ssp. breviflora,accepted,Camassia quamash,700,Camassia quamash (Pursh) Greene
+CAQUQ,Camassia quamash ssp. quamash,accepted,Camassia quamash,700,Camassia quamash (Pursh) Greene
+CAVE3,Calochortus venustus,accepted,Calochortus venustus,682,Calochortus venustus Dougl. ex Benth.
+CEAM,Ceanothus americanus,accepted,Ceanothus americanus,807,Ceanothus americanus L.
+CECA4,Cercis canadensis,accepted,Cercis canadensis,837,Cercis canadensis L.
+CECA4,Cercis canadensis,accepted,Cercis canadensis,838,Cercis canadensis var. texensis (S. Wats.) M. Hopkins
+CECU,Ceanothus cuneatus,accepted,Ceanothus cuneatus,808,Ceanothus cuneatus (Hook.) Nutt.
+CEHE,Ceanothus herbaceus,accepted,Ceanothus herbaceus,812,Ceanothus herbaceus Raf.
+CELA,Celtis laevigata,accepted,Celtis laevigata,821,Celtis laevigata var. brevipes (S. Wats.) Sarg.
+CELA,Celtis laevigata,accepted,Celtis laevigata,822,Celtis laevigata var. reticulata (Torr.) L. Benson
+CELA,Celtis laevigata,accepted,Celtis laevigata,823,Celtis laevigata Willd.
+CHPO3,Chlorogalum pomeridianum,accepted,Chlorogalum pomeridianum,922,Chlorogalum pomeridianum (DC.) Kunth
+CHPO3,Chlorogalum pomeridianum,accepted,Chlorogalum pomeridianum,923,Chlorogalum pomeridianum var. divaricatum (Lindl.) Hoover
+COES,Colocasia esculenta,accepted,Colocasia esculenta,1049,Colocasia esculenta (L.) Schott
+COSE16,Cornus sericea,accepted,Cornus sericea,1100,Cornus sericea L.
+COSE16,Cornus sericea,accepted,Cornus sericea,1101,Cornus sericea ssp. occidentalis (Torr. & Gray) Fosberg
+COSE16,Cornus sericea,accepted,Cornus sericea,1102,Cornus sericea ssp. sericea
+COSEO,Cornus sericea ssp. occidentalis,accepted,Cornus sericea,1100,Cornus sericea L.
+COSEO,Cornus sericea ssp. occidentalis,accepted,Cornus sericea,1101,Cornus sericea ssp. occidentalis (Torr. & Gray) Fosberg
+COSEO,Cornus sericea ssp. occidentalis,accepted,Cornus sericea,1102,Cornus sericea ssp. sericea
+COSES,Cornus sericea ssp. sericea,accepted,Cornus sericea,1100,Cornus sericea L.
+COSES,Cornus sericea ssp. sericea,accepted,Cornus sericea,1101,Cornus sericea ssp. occidentalis (Torr. & Gray) Fosberg
+COSES,Cornus sericea ssp. sericea,accepted,Cornus sericea,1102,Cornus sericea ssp. sericea
+DICA14,Dichelostemma capitatum,accepted,Dichelostemma capitatum,1292,Dichelostemma capitatum ssp. capitatum
+DICAC5,Dichelostemma capitatum ssp. capitatum,accepted,Dichelostemma capitatum,1292,Dichelostemma capitatum ssp. capitatum
+DICAP,Dichelostemma capitatum ssp. pauciflorum,accepted,Dichelostemma capitatum,1292,Dichelostemma capitatum ssp. capitatum
+ECAN2,Echinacea angustifolia,accepted,Echinacea angustifolia,1348,Echinacea angustifolia DC.
+ECAN2,Echinacea angustifolia,accepted,Echinacea angustifolia,1349,Echinacea angustifolia var. angustifolia
+ECPU,Echinacea purpurea,accepted,Echinacea purpurea,1351,Echinacea purpurea (L.) Moench
+EPNE,Ephedra nevadensis,accepted,Ephedra nevadensis,1403,Ephedra nevadensis S. Wats.
+EPVI,Ephedra viridis,accepted,Ephedra viridis,1407,Ephedra viridis Coville
+ERAQ,Eryngium aquaticum,accepted,Eryngium aquaticum,1550,Eryngium aquaticum L.
+ERCA6,Eriodictyon californicum,accepted,Eriodictyon californicum,1488,Eriodictyon californicum (Hook. & Arn.) Torr.
+ERPH,Erigeron philadelphicus,accepted,Erigeron philadelphicus,1480,Erigeron philadelphicus L.
+FRAF2,Fritillaria affinis,accepted,Fritillaria affinis,1666,Fritillaria affinis var. affinis
+FRAM2,Fraxinus americana,accepted,Fraxinus americana,1655,Fraxinus americana L.
+FRCA5,Fritillaria camschatcensis,accepted,Fritillaria camschatcensis,1668,Fritillaria camschatcensis (L.) Ker-Gawl.
+FRCA6,Fremontodendron californicum,accepted,Fremontodendron californicum,1663,Fremontodendron californicum (Torr.) Coville
+FRCH,Fragaria chiloensis,accepted,Fragaria chiloensis,1632,Fragaria chiloensis (L.) P. Mill.
+FRCH,Fragaria chiloensis,accepted,Fragaria chiloensis,1633,Fragaria chiloensis ssp. lucida (Vilm.) Staudt
+FRCH,Fragaria chiloensis,accepted,Fragaria chiloensis,1634,Fragaria chiloensis ssp. pacifica Staudt
+FRCHC,Fragaria chiloensis ssp. chiloensis,accepted,Fragaria chiloensis,1632,Fragaria chiloensis (L.) P. Mill.
+FRCHC,Fragaria chiloensis ssp. chiloensis,accepted,Fragaria chiloensis,1633,Fragaria chiloensis ssp. lucida (Vilm.) Staudt
+FRCHC,Fragaria chiloensis ssp. chiloensis,accepted,Fragaria chiloensis,1634,Fragaria chiloensis ssp. pacifica Staudt
+FRCHL,Fragaria chiloensis ssp. lucida,accepted,Fragaria chiloensis,1632,Fragaria chiloensis (L.) P. Mill.
+FRCHL,Fragaria chiloensis ssp. lucida,accepted,Fragaria chiloensis,1633,Fragaria chiloensis ssp. lucida (Vilm.) Staudt
+FRCHL,Fragaria chiloensis ssp. lucida,accepted,Fragaria chiloensis,1634,Fragaria chiloensis ssp. pacifica Staudt
+FRCHP,Fragaria chiloensis ssp. pacifica,accepted,Fragaria chiloensis,1632,Fragaria chiloensis (L.) P. Mill.
+FRCHP,Fragaria chiloensis ssp. pacifica,accepted,Fragaria chiloensis,1633,Fragaria chiloensis ssp. lucida (Vilm.) Staudt
+FRCHP,Fragaria chiloensis ssp. pacifica,accepted,Fragaria chiloensis,1634,Fragaria chiloensis ssp. pacifica Staudt
+FRCHS2,Fragaria chiloensis ssp. sandwicensis,accepted,Fragaria chiloensis,1632,Fragaria chiloensis (L.) P. Mill.
+FRCHS2,Fragaria chiloensis ssp. sandwicensis,accepted,Fragaria chiloensis,1633,Fragaria chiloensis ssp. lucida (Vilm.) Staudt
+FRCHS2,Fragaria chiloensis ssp. sandwicensis,accepted,Fragaria chiloensis,1634,Fragaria chiloensis ssp. pacifica Staudt
+FRNI,Fraxinus nigra,accepted,Fraxinus nigra,1659,Fraxinus nigra Marsh.
+FRVE,Fragaria vesca,accepted,Fragaria vesca,1636,Fragaria vesca L.
+FRVE,Fragaria vesca,accepted,Fragaria vesca,1637,Fragaria vesca ssp. americana (Porter) Staudt
+FRVE,Fragaria vesca,accepted,Fragaria vesca,1638,Fragaria vesca ssp. bracteata (Heller) Staudt
+FRVE,Fragaria vesca,accepted,Fragaria vesca,1639,Fragaria vesca ssp. californica (Cham. & Schlecht.) Staudt
+FRVI,Fragaria virginiana,accepted,Fragaria virginiana,1640,Fragaria virginiana Duchesne
+FRVI,Fragaria virginiana,accepted,Fragaria virginiana,1641,Fragaria virginiana ssp. platypetala (Rydb.) Staudt
+GUSA2,Gutierrezia sarothrae,accepted,Gutierrezia sarothrae,1786,Gutierrezia sarothrae (Pursh) Britt. & Rusby
+GYDI,Gymnocladus dioicus,accepted,Gymnocladus dioicus,1791,Gymnocladus dioicus (L.) K. Koch
+HEAN3,Helianthus annuus,accepted,Helianthus annuus,1821,Helianthus annuus L.
+HEAR5,Heteromeles arbutifolia,accepted,Heteromeles arbutifolia,1860,Heteromeles arbutifolia (Lindl.) M. Roemer
+HEAR5,Heteromeles arbutifolia,accepted,Heteromeles arbutifolia,1861,Heteromeles arbutifolia var. arbutifolia
+HEFA,Hemizonia fasciculata,accepted,Hemizonia fasciculata,1846,Hemizonia fasciculata (DC.) Torr. & Gray
+HIOD,Hierochloe odorata,accepted,Hierochloe odorata,1896,Hierochloe odorata (L.) Beauv.
+HYHYH,Hypericum hypericoides ssp. hypericoides,accepted,Hypericum hypericoides,1963,Hypericum hypericoides (L.) Crantz
+HYHYH,Hypericum hypericoides ssp. hypericoides,accepted,Hypericum hypericoides,1964,Hypericum hypericoides ssp. hypericoides
+ILVO,Ilex vomitoria,accepted,Ilex vomitoria,1980,Ilex vomitoria Ait.
+IRDO,Iris douglasiana,accepted,Iris douglasiana,2008,Iris douglasiana Herbert
+IRMA,Iris macrosiphon,accepted,Iris macrosiphon,2010,Iris macrosiphon Torr.
+IRMI,Iris missouriensis,accepted,Iris missouriensis,2011,Iris missouriensis Nutt.
+IRVI,Iris virginica,accepted,Iris virginica,2018,Iris virginica L.
+JUEF,Juncus effusus,accepted,Juncus effusus,2042,Juncus effusus L.
+JUEF,Juncus effusus,accepted,Juncus effusus,2043,Juncus effusus var. pacificus Fern. & Wieg.
+JULE,Juncus lesueurii,accepted,Juncus lesueurii,2045,Juncus lesueurii Boland.
+JUNI,Juglans nigra,accepted,Juglans nigra,2034,Juglans nigra L.
+JUPI,Juniperus pinchotii,accepted,Juniperus pinchotii,2061,Juniperus pinchotii Sudsworth
+JUSC2,Juniperus scopulorum,accepted,Juniperus scopulorum,2062,Juniperus scopulorum Sarg.
+JUTE2,Juncus textilis,accepted,Juncus textilis,2051,Juncus textilis Buch.
+JUVI,Juniperus virginiana,accepted,Juniperus virginiana,2064,Juniperus virginiana L.
+JUVI,Juniperus virginiana,accepted,Juniperus virginiana,2065,Juniperus virginiana var. silicicola (Small) J. Silba
+JUVI,Juniperus virginiana,accepted,Juniperus virginiana,2066,Juniperus virginiana var. virginiana
+LECA8,Lespedeza capitata,accepted,Lespedeza capitata,2145,Lespedeza capitata Michx.
+LEGR,Ledum groenlandicum,accepted,Ledum groenlandicum,2125,Ledum groenlandicum Oeder
+LERE7,Lewisia rediviva,accepted,Lewisia rediviva,2159,Lewisia rediviva Pursh
+LIPA,Lilium pardalinum,accepted,Lilium pardalinum,2186,Lilium pardalinum Kellogg
+LIST2,Liquidambar styraciflua,accepted,Liquidambar styraciflua,2210,Liquidambar styraciflua L.
+LOCA2,Lobelia cardinalis,accepted,Lobelia cardinalis,2221,Lobelia cardinalis L.
+LOIN,Lobelia inflata,accepted,Lobelia inflata,2222,Lobelia inflata L.
+LOSI,Lobelia siphilitica,accepted,Lobelia siphilitica,2224,Lobelia siphilitica L.
+LUNO,Lupinus nootkatensis,accepted,Lupinus nootkatensis,2297,Lupinus nootkatensis Donn ex Sims
+LUNO,Lupinus nootkatensis,accepted,Lupinus nootkatensis,2298,Lupinus nootkatensis var. fruticosus Sims
+LUNO,Lupinus nootkatensis,accepted,Lupinus nootkatensis,2299,Lupinus nootkatensis var. nootkatensis
+LUPE3,Lupinus perennis,accepted,Lupinus perennis,2300,Lupinus perennis L.
+MAEL,Madia elegans,accepted,Madia elegans,2360,Madia elegans D. Don ex Lindl.
+MAEL,Madia elegans,accepted,Madia elegans,2361,Madia elegans ssp. densifolia (Greene) Keck
+MAES,Manihot esculenta,accepted,Manihot esculenta,2410,Manihot esculenta Crantz
+MAIN3,Mangifera indica,accepted,Mangifera indica,2409,Mangifera indica L.
+MASA,Madia sativa,accepted,Madia sativa,2364,Madia sativa Molina
+MEDI,Mentzelia dispersa,accepted,Mentzelia dispersa,2449,Mentzelia dispersa S. Wats.
+MOFI,Monarda fistulosa,accepted,Monarda fistulosa,2504,Monarda fistulosa L.
+MOFI,Monarda fistulosa,accepted,Monarda fistulosa,2505,Monarda fistulosa ssp. fistulosa var. menthifolia (Graham) Fern.
+MOFI,Monarda fistulosa,accepted,Monarda fistulosa,2506,Monarda fistulosa ssp. fistulosa var. mollis (L.) Benth.
+MOPU,Monarda punctata,accepted,Monarda punctata,2508,Monarda punctata L.
+MORU2,Morus rubra,accepted,Morus rubra,2532,Morus rubra L.
+MURI2,Muhlenbergia rigens,accepted,Muhlenbergia rigens,2543,Muhlenbergia rigens (Benth.) A.S. Hitchc.
+NOMI,Nolina microcarpa,accepted,Nolina microcarpa,2590,Nolina microcarpa S. Wats.
+OEBI,Oenothera biennis,accepted,Oenothera biennis,2614,Oenothera biennis L.
+PAIN3,Parthenium integrifolium,accepted,Parthenium integrifolium,2756,Parthenium integrifolium L.
+PAIN6,Passiflora incarnata,accepted,Passiflora incarnata,2763,Passiflora incarnata L.
+PAQU,Panax quinquefolius,accepted,Panax quinquefolius,2733,Panax quinquefolius L.
+PEGR7,Penstemon grandiflorus,accepted,Penstemon grandiflorus,2811,Penstemon grandiflorus Nutt.
+PIED,Pinus edulis,accepted,Pinus edulis,2959,Pinus edulis Engelm.
+PIMO,Pinus monophylla,accepted,Pinus monophylla,2965,Pinus monophylla Torr. & Fr‚m.
+PIRE,Pinus resinosa,accepted,Pinus resinosa,2973,Pinus resinosa Soland.
+PISA2,Pinus sabiniana,accepted,Pinus sabiniana,2975,Pinus sabiniana Dougl. ex Dougl.
+PISI,Picea sitchensis,accepted,Picea sitchensis,2938,Picea sitchensis (Bong.) Carr.
+PLCI2,Platanthera ciliaris,accepted,Platanthera ciliaris,3009,Platanthera ciliaris (L.) Lindl.
+PLOC,Platanus occidentalis,accepted,Platanus occidentalis,3017,Platanus occidentalis L.
+POAN3,Populus angustifolia,accepted,Populus angustifolia,3094,Populus angustifolia James
+POBAT,Populus balsamifera ssp. trichocarpa,accepted,Populus balsamifera,3095,Populus balsamifera L.
+POBAT,Populus balsamifera ssp. trichocarpa,accepted,Populus balsamifera,3096,Populus balsamifera ssp. balsamifera
+POBAT,Populus balsamifera ssp. trichocarpa,accepted,Populus balsamifera,3097,Populus balsamifera ssp. trichocarpa (Torr. & Gray ex Hook.) Brayshaw
+POFR2,Populus fremontii,accepted,Populus fremontii,3102,Populus fremontii S. Wats.
+POIN3,Poliomintha incana,accepted,Poliomintha incana,3039,Poliomintha incana (Torr.) Gray
+POTR5,Populus tremuloides,accepted,Populus tremuloides,3106,Populus tremuloides Michx.
+PRAM,Prunus americana,accepted,Prunus americana,3160,Prunus americana Marsh.
+PREM,Prunus emarginata,accepted,Prunus emarginata,3166,Prunus emarginata (Dougl. ex Hook.) D. Dietr.
+PRGL2,Prosopis glandulosa,accepted,Prosopis glandulosa,3153,Prosopis glandulosa Torr.
+PRGL2,Prosopis glandulosa,accepted,Prosopis glandulosa,3154,Prosopis glandulosa var. glandulosa
+PRGL2,Prosopis glandulosa,accepted,Prosopis glandulosa,3155,Prosopis glandulosa var. torreyana (L. Benson) M.C. Johnston
+PRGLT,Prosopis glandulosa var. torreyana,accepted,Prosopis glandulosa,3153,Prosopis glandulosa Torr.
+PRGLT,Prosopis glandulosa var. torreyana,accepted,Prosopis glandulosa,3154,Prosopis glandulosa var. glandulosa
+PRGLT,Prosopis glandulosa var. torreyana,accepted,Prosopis glandulosa,3155,Prosopis glandulosa var. torreyana (L. Benson) M.C. Johnston
+PRIL,Prunus ilicifolia,accepted,Prunus ilicifolia,3170,Prunus ilicifolia (Nutt. ex Hook. & Arn.) D. Dietr.
+PRPA2,Proboscidea parviflora,accepted,Proboscidea parviflora,3146,Proboscidea parviflora (Woot.) Woot. & Standl.
+PRPU,Prosopis pubescens,accepted,Prosopis pubescens,3156,Prosopis pubescens Benth.
+PRVE,Prosopis velutina,accepted,Prosopis velutina,3158,Prosopis velutina Woot.
+PRVI,Prunus virginiana,accepted,Prunus virginiana,3181,Prunus virginiana L.
+PRVI,Prunus virginiana,accepted,Prunus virginiana,3182,Prunus virginiana var. demissa (Nutt.) Torr.
+PRVI,Prunus virginiana,accepted,Prunus virginiana,3183,Prunus virginiana var. melanocarpa (A. Nels.) Sarg.
+PRVI,Prunus virginiana,accepted,Prunus virginiana,3184,Prunus virginiana var. virginiana
+PSME,Pseudotsuga menziesii,accepted,Pseudotsuga menziesii,3199,Pseudotsuga menziesii (Mirbel) Franco
+PSME,Pseudotsuga menziesii,accepted,Pseudotsuga menziesii,3200,Pseudotsuga menziesii var. glauca (Beissn.) Franco
+PSME,Pseudotsuga menziesii,accepted,Pseudotsuga menziesii,3201,Pseudotsuga menziesii var. menziesii
+QUAG,Quercus agrifolia,accepted,Quercus agrifolia,3251,Quercus agrifolia N‚e
+QUAG,Quercus agrifolia,accepted,Quercus agrifolia,3252,Quercus agrifolia var. agrifolia
+QUBI,Quercus bicolor,accepted,Quercus bicolor,3254,Quercus bicolor Willd.
+QUDO,Quercus douglasii,accepted,Quercus douglasii,3256,Quercus douglasii Hook. & Arn.
+QUKE,Quercus kelloggii,accepted,Quercus kelloggii,3270,Quercus kelloggii Newberry
+QURU,Quercus rubra,accepted,Quercus rubra,3285,Quercus rubra L.
+QURU,Quercus rubra,accepted,Quercus rubra,3286,Quercus rubra var. ambigua (Gray) Fern.
+QURU,Quercus rubra,accepted,Quercus rubra,3287,Quercus rubra var. rubra
+QUWI2,Quercus wislizeni,accepted,Quercus wislizeni,3295,Quercus wislizeni A. DC.
+QUWI2,Quercus wislizeni,accepted,Quercus wislizeni,3296,Quercus wislizeni var. frutescens Engelm.
+RACO3,Ratibida columnifera,accepted,Ratibida columnifera,3322,Ratibida columnifera (Nutt.) Woot. & Standl.
+RHAR4,Rhus aromatica,accepted,Rhus aromatica,3344,Rhus aromatica Ait.
+RHARA,Rhus aromatica var. arenaria,accepted,Rhus aromatica,3344,Rhus aromatica Ait.
+RHARA2,Rhus aromatica var. aromatica,accepted,Rhus aromatica,3344,Rhus aromatica Ait.
+RHARS,Rhus aromatica var. serotina,accepted,Rhus aromatica,3344,Rhus aromatica Ait.
+RHGL,Rhus glabra,accepted,Rhus glabra,3347,Rhus glabra L.
+RHTR,Rhus trilobata,accepted,Rhus trilobata,3352,Rhus trilobata Nutt.
+RHTR,Rhus trilobata,accepted,Rhus trilobata,3353,Rhus trilobata var. pilosissima Engelm.
+RHTR,Rhus trilobata,accepted,Rhus trilobata,3354,Rhus trilobata var. trilobata
+RHTRA,Rhus trilobata var. anisophylla,accepted,Rhus trilobata,3352,Rhus trilobata Nutt.
+RHTRA,Rhus trilobata var. anisophylla,accepted,Rhus trilobata,3353,Rhus trilobata var. pilosissima Engelm.
+RHTRA,Rhus trilobata var. anisophylla,accepted,Rhus trilobata,3354,Rhus trilobata var. trilobata
+RHTRP,Rhus trilobata var. pilosissima,accepted,Rhus trilobata,3352,Rhus trilobata Nutt.
+RHTRP,Rhus trilobata var. pilosissima,accepted,Rhus trilobata,3353,Rhus trilobata var. pilosissima Engelm.
+RHTRP,Rhus trilobata var. pilosissima,accepted,Rhus trilobata,3354,Rhus trilobata var. trilobata
+RHTRQ,Rhus trilobata var. quinata,accepted,Rhus trilobata,3352,Rhus trilobata Nutt.
+RHTRQ,Rhus trilobata var. quinata,accepted,Rhus trilobata,3353,Rhus trilobata var. pilosissima Engelm.
+RHTRQ,Rhus trilobata var. quinata,accepted,Rhus trilobata,3354,Rhus trilobata var. trilobata
+RHTRR,Rhus trilobata var. racemulosa,accepted,Rhus trilobata,3352,Rhus trilobata Nutt.
+RHTRR,Rhus trilobata var. racemulosa,accepted,Rhus trilobata,3353,Rhus trilobata var. pilosissima Engelm.
+RHTRR,Rhus trilobata var. racemulosa,accepted,Rhus trilobata,3354,Rhus trilobata var. trilobata
+RHTRS,Rhus trilobata var. simplicifolia,accepted,Rhus trilobata,3352,Rhus trilobata Nutt.
+RHTRS,Rhus trilobata var. simplicifolia,accepted,Rhus trilobata,3353,Rhus trilobata var. pilosissima Engelm.
+RHTRS,Rhus trilobata var. simplicifolia,accepted,Rhus trilobata,3354,Rhus trilobata var. trilobata
+RHTRT,Rhus trilobata var. trilobata,accepted,Rhus trilobata,3352,Rhus trilobata Nutt.
+RHTRT,Rhus trilobata var. trilobata,accepted,Rhus trilobata,3353,Rhus trilobata var. pilosissima Engelm.
+RHTRT,Rhus trilobata var. trilobata,accepted,Rhus trilobata,3354,Rhus trilobata var. trilobata
+RIAU,Ribes aureum,accepted,Ribes aureum,3359,Ribes aureum Pursh
+RIAU,Ribes aureum,accepted,Ribes aureum,3360,Ribes aureum var. villosum DC.
+RIAUA,Ribes aureum var. aureum,accepted,Ribes aureum,3359,Ribes aureum Pursh
+RIAUA,Ribes aureum var. aureum,accepted,Ribes aureum,3360,Ribes aureum var. villosum DC.
+RIAUG,Ribes aureum var. gracillimum,accepted,Ribes aureum,3359,Ribes aureum Pursh
+RIAUG,Ribes aureum var. gracillimum,accepted,Ribes aureum,3360,Ribes aureum var. villosum DC.
+RIAUV,Ribes aureum var. villosum,accepted,Ribes aureum,3359,Ribes aureum Pursh
+RIAUV,Ribes aureum var. villosum,accepted,Ribes aureum,3360,Ribes aureum var. villosum DC.
+ROVI2,Rosa virginiana,accepted,Rosa virginiana,3433,Rosa virginiana P. Mill.
+ROVIL,Rosa virginiana var. lamprophylla,accepted,Rosa virginiana,3433,Rosa virginiana P. Mill.
+ROVIV2,Rosa virginiana var. virginiana,accepted,Rosa virginiana,3433,Rosa virginiana P. Mill.
+ROWOG,Rosa woodsii var. glabrata,accepted,Rosa woodsii,3434,Rosa woodsii Lindl.
+ROWOG,Rosa woodsii var. glabrata,accepted,Rosa woodsii,3435,Rosa woodsii var. ultramontana (S. Wats.) Jepson
+ROWOG,Rosa woodsii var. glabrata,accepted,Rosa woodsii,3436,Rosa woodsii var. woodsii
+ROWOG2,Rosa woodsii var. gratissima,accepted,Rosa woodsii,3434,Rosa woodsii Lindl.
+ROWOG2,Rosa woodsii var. gratissima,accepted,Rosa woodsii,3435,Rosa woodsii var. ultramontana (S. Wats.) Jepson
+ROWOG2,Rosa woodsii var. gratissima,accepted,Rosa woodsii,3436,Rosa woodsii var. woodsii
+ROWOU,Rosa woodsii var. ultramontana,accepted,Rosa woodsii,3434,Rosa woodsii Lindl.
+ROWOU,Rosa woodsii var. ultramontana,accepted,Rosa woodsii,3435,Rosa woodsii var. ultramontana (S. Wats.) Jepson
+ROWOU,Rosa woodsii var. ultramontana,accepted,Rosa woodsii,3436,Rosa woodsii var. woodsii
+ROWOW,Rosa woodsii var. woodsii,accepted,Rosa woodsii,3434,Rosa woodsii Lindl.
+ROWOW,Rosa woodsii var. woodsii,accepted,Rosa woodsii,3435,Rosa woodsii var. ultramontana (S. Wats.) Jepson
+ROWOW,Rosa woodsii var. woodsii,accepted,Rosa woodsii,3436,Rosa woodsii var. woodsii
+RUID,Rubus idaeus,accepted,Rubus idaeus,3453,Rubus idaeus L.
+RUID,Rubus idaeus,accepted,Rubus idaeus,3454,Rubus idaeus ssp. strigosus (Michx.) Focke
+RUSP,Rubus spectabilis,accepted,Rubus spectabilis,3470,Rubus spectabilis Pursh
+SAAL5,Sassafras albidum,accepted,Sassafras albidum,3589,Sassafras albidum (Nutt.) Nees
+SAAM2,Salix amygdaloides,accepted,Salix amygdaloides,3518,Salix amygdaloides Anderss.
+SAAP2,Salvia apiana,accepted,Salvia apiana,3555,Salvia apiana Jepson
+SABE2,Salix bebbiana,accepted,Salix bebbiana,3520,Salix bebbiana Sarg.
+SACO6,Salvia columbariae,accepted,Salvia columbariae,3557,Salvia columbariae Benth.
+SACU,Sagittaria cuneata,accepted,Sagittaria cuneata,3508,Sagittaria cuneata Sheldon
+SAEX,Salix exigua,accepted,Salix exigua,3527,Salix exigua Nutt.
+SAHU2,Salix humilis,accepted,Salix humilis,3532,Salix humilis Marsh.
+SAHU2,Salix humilis,accepted,Salix humilis,3533,Salix humilis var. tristis (Ait.) Griggs
+SALA2,Sagittaria latifolia,accepted,Sagittaria latifolia,3510,Sagittaria latifolia Willd.
+SALU,Salix lucida,accepted,Salix lucida,3538,Salix lucida Muhl.
+SALU,Salix lucida,accepted,Salix lucida,3539,Salix lucida ssp. lasiandra (Benth.) E. Murr.
+SALUL,Salix lucida ssp. lasiandra,accepted,Salix lucida,3538,Salix lucida Muhl.
+SALUL,Salix lucida ssp. lasiandra,accepted,Salix lucida,3539,Salix lucida ssp. lasiandra (Benth.) E. Murr.
+SAMI8,Sabal minor,accepted,Sabal minor,3502,Sabal minor (Jacq.) Pers.
+SANIC4,Sambucus nigra ssp. canadensis,accepted,Sambucus nigra,3564,Sambucus nigra L.
+SANIC4,Sambucus nigra ssp. canadensis,accepted,Sambucus nigra,3565,Sambucus nigra ssp. caerulea (Raf.) R. Bolli
+SANIC4,Sambucus nigra ssp. canadensis,accepted,Sambucus nigra,3566,Sambucus nigra ssp. canadensis (L.) R. Bolli
+SANIC5,Sambucus nigra ssp. cerulea,accepted,Sambucus nigra,3564,Sambucus nigra L.
+SANIC5,Sambucus nigra ssp. cerulea,accepted,Sambucus nigra,3565,Sambucus nigra ssp. caerulea (Raf.) R. Bolli
+SANIC5,Sambucus nigra ssp. cerulea,accepted,Sambucus nigra,3566,Sambucus nigra ssp. canadensis (L.) R. Bolli
+SAPA,Sabal palmetto,accepted,Sabal palmetto,3503,Sabal palmetto (Walt.) Lodd. ex J.A. & J.H. Schultes
+SASI2,Salix sitchensis,accepted,Salix sitchensis,3550,Salix sitchensis Sanson ex Bong.
+SCACO2,Schoenoplectus acutus var. occidentalis,accepted,Schoenoplectus acutus,3603,Schoenoplectus acutus var. acutus
+SCAM6,Schoenoplectus americanus,accepted,Schoenoplectus americanus,3604,Schoenoplectus americanus (Pers.) Volk. ex Schinz & R. Keller
+SCCY,Scirpus cyperinus,accepted,Scirpus cyperinus,3610,Scirpus cyperinus (L.) Kunth
+SCTA2,Schoenoplectus tabernaemontani,accepted,Schoenoplectus tabernaemontani,3609,Schoenoplectus tabernaemontani (K.C. Gmel.) Palla
+SERE2,Serenoa repens,accepted,Serenoa repens,3655,Serenoa repens (Bartr.) Small
+SHCA,Shepherdia canadensis,accepted,Shepherdia canadensis,3658,Shepherdia canadensis (L.) Nutt.
+SIPE2,Silphium perfoliatum,accepted,Silphium perfoliatum,3687,Silphium perfoliatum L.
+SIPEC2,Silphium perfoliatum var. connatum,accepted,Silphium perfoliatum,3687,Silphium perfoliatum L.
+SIPEP,Silphium perfoliatum var. perfoliatum,accepted,Silphium perfoliatum,3687,Silphium perfoliatum L.
+SPAI,Sporobolus airoides,accepted,Sporobolus airoides,3804,Sporobolus airoides (Torr.) Torr.
+SPEU,Sparganium eurycarpum,accepted,Sparganium eurycarpum,3767,Sparganium eurycarpum Engelm. ex Gray
+SYAL,Symphoricarpos albus,accepted,Symphoricarpos albus,3849,Symphoricarpos albus (L.) Blake
+SYAL,Symphoricarpos albus,accepted,Symphoricarpos albus,3850,Symphoricarpos albus var. albus
+SYAL,Symphoricarpos albus,accepted,Symphoricarpos albus,3851,Symphoricarpos albus var. laevigatus (Fern.) Blake
+SYLAL4,Symphyotrichum lanceolatum ssp. lanceolatum var. lanceolatum,accepted,Symphyotrichum lanceolatum,3869,Symphyotrichum lanceolatum ssp. hesperium var. hesperium (Gray) Nesom
+SYLAL4,Symphyotrichum lanceolatum ssp. lanceolatum var. lanceolatum,accepted,Symphyotrichum lanceolatum,3870,Symphyotrichum lanceolatum ssp. lanceolatum var. lanceolatum
+SYNO2,Symphyotrichum novae-angliae,accepted,Symphyotrichum novae-angliae,3872,Symphyotrichum novae-angliae (L.) Nesom
+SYVU,Syringa vulgaris,accepted,Syringa vulgaris,3882,Syringa vulgaris L.
+THOC2,Thuja occidentalis,accepted,Thuja occidentalis,3950,Thuja occidentalis L.
+THPL,Thuja plicata,accepted,Thuja plicata,3951,Thuja plicata Donn ex D. Don
+TIAM,Tilia americana,accepted,Tilia americana,3959,Tilia americana L.
+TIAM,Tilia americana,accepted,Tilia americana,3960,Tilia americana var. americana
+TIAM,Tilia americana,accepted,Tilia americana,3961,Tilia americana var. heterophylla (Vent.) Loud.
+TIAMA,Tilia americana var. americana,accepted,Tilia americana,3959,Tilia americana L.
+TIAMA,Tilia americana var. americana,accepted,Tilia americana,3960,Tilia americana var. americana
+TIAMA,Tilia americana var. americana,accepted,Tilia americana,3961,Tilia americana var. heterophylla (Vent.) Loud.
+TIAMC,Tilia americana var. caroliniana,accepted,Tilia americana,3959,Tilia americana L.
+TIAMC,Tilia americana var. caroliniana,accepted,Tilia americana,3960,Tilia americana var. americana
+TIAMC,Tilia americana var. caroliniana,accepted,Tilia americana,3961,Tilia americana var. heterophylla (Vent.) Loud.
+TIAMH,Tilia americana var. heterophylla,accepted,Tilia americana,3959,Tilia americana L.
+TIAMH,Tilia americana var. heterophylla,accepted,Tilia americana,3960,Tilia americana var. americana
+TIAMH,Tilia americana var. heterophylla,accepted,Tilia americana,3961,Tilia americana var. heterophylla (Vent.) Loud.
+TIUS,Tillandsia usneoides,accepted,Tillandsia usneoides,3963,Tillandsia usneoides (L.) L.
+TRHY3,Triteleia hyacinthina,accepted,Triteleia hyacinthina,4032,Triteleia hyacinthina (Lindl.) Greene
+TRIX,Triteleia ixioides,accepted,Triteleia ixioides,4033,Triteleia ixioides (Ait. f.) Greene
+TRIX,Triteleia ixioides,accepted,Triteleia ixioides,4034,Triteleia ixioides ssp. scabra (Greene) Lenz
+TRLA16,Triteleia laxa,accepted,Triteleia laxa,4035,Triteleia laxa Benth.
+TRLA4,Trichostema lanceolatum,accepted,Trichostema lanceolatum,3995,Trichostema lanceolatum Benth.
+TRVI,Tradescantia virginiana,accepted,Tradescantia virginiana,3982,Tradescantia virginiana L.
+TRWO,Trifolium wormskioldii,accepted,Trifolium wormskioldii,4016,Trifolium wormskioldii Lehm.
+TSCA,Tsuga canadensis,accepted,Tsuga canadensis,4041,Tsuga canadensis (L.) Carr.
+TSHE,Tsuga heterophylla,accepted,Tsuga heterophylla,4043,Tsuga heterophylla (Raf.) Sarg.
+TYAN,Typha angustifolia,accepted,Typha angustifolia,4047,Typha angustifolia L.
+TYDO,Typha domingensis,accepted,Typha domingensis,4048,Typha domingensis Pers.
+TYLA,Typha latifolia,accepted,Typha latifolia,4049,Typha latifolia L.
+ULRU,Ulmus rubra,accepted,Ulmus rubra,4052,Ulmus rubra Muhl.
+UMCA,Umbellularia californica,accepted,Umbellularia californica,4056,Umbellularia californica (Hook. & Arn.) Nutt.
+VADE,Vaccinium deliciosum,accepted,Vaccinium deliciosum,4075,Vaccinium deliciosum Piper
+VAME,Vaccinium membranaceum,accepted,Vaccinium membranaceum,4077,Vaccinium membranaceum Dougl. ex Torr.
+VAOV2,Vaccinium ovatum,accepted,Vaccinium ovatum,4083,Vaccinium ovatum Pursh
+VAOX,Vaccinium oxycoccos,accepted,Vaccinium oxycoccos,4084,Vaccinium oxycoccos L.
+VAPA,Vaccinium parvifolium,accepted,Vaccinium parvifolium,4085,Vaccinium parvifolium Sm.
+VASC,Vaccinium scoparium,accepted,Vaccinium scoparium,4086,Vaccinium scoparium Leib. ex Coville
+VIOPA2,Viburnum opulus var. americanum,accepted,Viburnum opulus,4134,Viburnum opulus L.
+VIOPA2,Viburnum opulus var. americanum,accepted,Viburnum opulus,4135,Viburnum opulus var. americanum Ait.
+WAFI,Washingtonia filifera,accepted,Washingtonia filifera,4190,Washingtonia filifera (L. Linden) H. Wendl.
+YUFI,Yucca filamentosa,accepted,Yucca filamentosa,4229,Yucca filamentosa L.
+ZAAM,Zanthoxylum americanum,accepted,Zanthoxylum americanum,4241,Zanthoxylum americanum P. Mill.
+ZAPU,Zamia pumila,accepted,Zamia pumila,4240,Zamia pumila L.
+CAGI10,Carnegia gigantea,csp_synonym,Carnegia gigantea,757,Carnegia gigantea (Engelm.) Britt. & Rose
+CYACA2,Opuntia acanthocarpa,csp_synonym,Opuntia acanthocarpa,2643,Opuntia acanthocarpa Engelm. & Bigelow
+HEWH,Yucca whipplei,csp_synonym,Yucca whipplei,4238,Yucca whipplei Torr.
+HEWH,Yucca whipplei,csp_synonym,Yucca whipplei,4239,Yucca whipplei var. caespitosa M.E. Jones
+JUARL,Juncus balticus,csp_synonym,Juncus balticus,2038,Juncus balticus Willd.
+NODE3,Lithocarpus densiflorus,csp_synonym,Lithocarpus densiflorus,2212,Lithocarpus densiflorus (Hook. & Arn.) Rehd.
+STHE9,Strophostyles helvula,csp_synonym,Strophostyles helvula,3841,Strophostyles helvula (L.) Ell.
+CASU3,Calochortus luteus var. citrinus,usda_synonym,Calochortus luteus,675,Calochortus luteus Dougl. ex Lindl.
+CEOR9,Cercis canadensis var. orbiculata,usda_synonym,Cercis canadensis,837,Cercis canadensis L.
+CEOR9,Cercis canadensis var. orbiculata,usda_synonym,Cercis canadensis,838,Cercis canadensis var. texensis (S. Wats.) M. Hopkins
+HIHIA,Hierochloe odorata ssp. arctica,usda_synonym,Hierochloe odorata,1896,Hierochloe odorata (L.) Beauv.
+IRPU,Iris macrosiphon var. purdyi,usda_synonym,Iris macrosiphon,2010,Iris macrosiphon Torr.
+JUPI,Juniperus monosperma var. pinchotii,usda_synonym,Juniperus monosperma,2058,Juniperus monosperma (Engelm.) Sarg.
+JUSC2,Juniperus virginiana var. montana,usda_synonym,Juniperus virginiana,2064,Juniperus virginiana L.
+JUSC2,Juniperus virginiana var. montana,usda_synonym,Juniperus virginiana,2065,Juniperus virginiana var. silicicola (Small) J. Silba
+JUSC2,Juniperus virginiana var. montana,usda_synonym,Juniperus virginiana,2066,Juniperus virginiana var. virginiana
+LEGR,Ledum palustre ssp. groenlandicum,usda_synonym,Ledum palustre,2126,Ledum palustre L.
+LEGR,Ledum palustre ssp. groenlandicum,usda_synonym,Ledum palustre,2127,Ledum palustre ssp. decumbens (Ait.) Hult‚n
+PIMO,Pinus edulis var. fallax,usda_synonym,Pinus edulis,2959,Pinus edulis Engelm.
+POAN3,Populus balsamifera var. angustifolia,usda_synonym,Populus balsamifera,3095,Populus balsamifera L.
+POAN3,Populus balsamifera var. angustifolia,usda_synonym,Populus balsamifera,3096,Populus balsamifera ssp. balsamifera
+POAN3,Populus balsamifera var. angustifolia,usda_synonym,Populus balsamifera,3097,Populus balsamifera ssp. trichocarpa (Torr. & Gray ex Hook.) Brayshaw
+PRVE,Prosopis chilensis var. velutina,usda_synonym,Prosopis chilensis,3152,Prosopis chilensis (Molina) Stuntz
+RHARA,Rhus trilobata var. arenaria,usda_synonym,Rhus trilobata,3352,Rhus trilobata Nutt.
+RHARA,Rhus trilobata var. arenaria,usda_synonym,Rhus trilobata,3353,Rhus trilobata var. pilosissima Engelm.
+RHARA,Rhus trilobata var. arenaria,usda_synonym,Rhus trilobata,3354,Rhus trilobata var. trilobata
+RHARS,Rhus trilobata var. serotina,usda_synonym,Rhus trilobata,3352,Rhus trilobata Nutt.
+RHARS,Rhus trilobata var. serotina,usda_synonym,Rhus trilobata,3353,Rhus trilobata var. pilosissima Engelm.
+RHARS,Rhus trilobata var. serotina,usda_synonym,Rhus trilobata,3354,Rhus trilobata var. trilobata
+RHTRP,Rhus aromatica var. mollis,usda_synonym,Rhus aromatica,3344,Rhus aromatica Ait.
+RHTRS,Rhus aromatica var. simplicifolia,usda_synonym,Rhus aromatica,3344,Rhus aromatica Ait.
+RHTRT,Rhus aromatica var. flabelliformis,usda_synonym,Rhus aromatica,3344,Rhus aromatica Ait.
+SAAM2,Salix nigra var. amygdaloides,usda_synonym,Salix nigra,3542,Salix nigra Marsh.
+SAEX,Salix interior var. angustissima,usda_synonym,Salix interior,3534,Salix interior Rowlee
+SAEX,Salix sessilifolia var. hindsiana,usda_synonym,Salix sessilifolia,3549,Salix sessilifolia Nutt.
+SPERS2,Sparganium eurycarpum var. greenei,usda_synonym,Sparganium eurycarpum,3767,Sparganium eurycarpum Engelm. ex Gray

@@ -159,61 +159,61 @@
 <text x="452.5" y="495.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">2</text>
 <text x="542.5" y="495.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">exact</text>
 <text x="747.5" y="495.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">“…decoction of bark taken for colds.”</text>
-<text x="60" y="638" font-size="20" text-anchor="start" font-weight="normal" fill="#111">tribe</text>
-<text x="125.0" y="638" font-size="14" text-anchor="start" font-weight="normal" fill="#666" font-style="italic">dimension · 237 entries → 191 nations</text>
-<rect x="60" y="650" width="345" height="34" fill="#dedede"/>
-<rect x="60" y="650" width="345" height="102" fill="none" stroke="#333" stroke-width="1.2"/>
-<line x1="60" y1="684" x2="405" y2="684" stroke="#333" stroke-width="1"/>
-<line x1="60" y1="718" x2="405" y2="718" stroke="#333" stroke-width="1"/>
-<line x1="145" y1="650" x2="145" y2="752" stroke="#333" stroke-width="1"/>
-<line x1="300" y1="650" x2="300" y2="752" stroke="#333" stroke-width="1"/>
-<text x="102.5" y="673.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">tribe_id</text>
-<text x="222.5" y="673.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">tribe_name</text>
-<text x="352.5" y="673.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">nation</text>
-<text x="102.5" y="707.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">166</text>
-<text x="222.5" y="707.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Nitinaht</text>
-<text x="352.5" y="707.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Nitinaht</text>
-<text x="102.5" y="741.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">56</text>
-<text x="222.5" y="741.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Cree, Hudson Bay</text>
-<text x="352.5" y="741.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Cree</text>
-<text x="475" y="638" font-size="20" text-anchor="start" font-weight="normal" fill="#111">use_type</text>
-<text x="573.8" y="638" font-size="14" text-anchor="start" font-weight="normal" fill="#666" font-style="italic">dimension · 177 category × subcategory pairs</text>
-<rect x="475" y="650" width="345" height="34" fill="#dedede"/>
-<rect x="475" y="650" width="345" height="102" fill="none" stroke="#333" stroke-width="1.2"/>
-<line x1="475" y1="684" x2="820" y2="684" stroke="#333" stroke-width="1"/>
-<line x1="475" y1="718" x2="820" y2="718" stroke="#333" stroke-width="1"/>
-<line x1="570" y1="650" x2="570" y2="752" stroke="#333" stroke-width="1"/>
-<line x1="655" y1="650" x2="655" y2="752" stroke="#333" stroke-width="1"/>
-<text x="522.5" y="673.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">use_type_id</text>
-<text x="612.5" y="673.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">category</text>
-<text x="737.5" y="673.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">subcategory</text>
-<text x="522.5" y="707.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">25</text>
-<text x="612.5" y="707.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Drug</text>
-<text x="737.5" y="707.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Dermatological Aid</text>
-<text x="522.5" y="741.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">22</text>
-<text x="612.5" y="741.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Drug</text>
-<text x="737.5" y="741.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Cold Remedy</text>
-<text x="950" y="638" font-size="20" text-anchor="start" font-weight="normal" fill="#111">source</text>
-<text x="1025.6" y="638" font-size="14" text-anchor="start" font-weight="normal" fill="#666" font-style="italic">dimension · 187 publications, 1874–1993</text>
-<rect x="950" y="650" width="555" height="34" fill="#dedede"/>
-<rect x="950" y="650" width="555" height="102" fill="none" stroke="#333" stroke-width="1.2"/>
-<line x1="950" y1="684" x2="1505" y2="684" stroke="#333" stroke-width="1"/>
-<line x1="950" y1="718" x2="1505" y2="718" stroke="#333" stroke-width="1"/>
-<line x1="1035" y1="650" x2="1035" y2="752" stroke="#333" stroke-width="1"/>
-<line x1="1165" y1="650" x2="1165" y2="752" stroke="#333" stroke-width="1"/>
-<line x1="1230" y1="650" x2="1230" y2="752" stroke="#333" stroke-width="1"/>
-<text x="992.5" y="673.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">source_id</text>
-<text x="1100.0" y="673.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">authors</text>
-<text x="1197.5" y="673.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">year</text>
-<text x="1367.5" y="673.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">title</text>
-<text x="992.5" y="707.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">169</text>
-<text x="1100.0" y="707.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Turner et al.</text>
-<text x="1197.5" y="707.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">1983</text>
-<text x="1367.5" y="707.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Ethnobotany of the Nitinaht…</text>
-<text x="992.5" y="741.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">2</text>
-<text x="1100.0" y="741.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Holmes, E.M.</text>
-<text x="1197.5" y="741.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">1884</text>
-<text x="1367.5" y="741.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Medicinal Plants Used by Cree…</text>
+<text x="50" y="638" font-size="20" text-anchor="start" font-weight="normal" fill="#111">tribe</text>
+<text x="115.0" y="638" font-size="14" text-anchor="start" font-weight="normal" fill="#666" font-style="italic">dimension · 237 entries → 191 nations</text>
+<rect x="50" y="650" width="345" height="34" fill="#dedede"/>
+<rect x="50" y="650" width="345" height="102" fill="none" stroke="#333" stroke-width="1.2"/>
+<line x1="50" y1="684" x2="395" y2="684" stroke="#333" stroke-width="1"/>
+<line x1="50" y1="718" x2="395" y2="718" stroke="#333" stroke-width="1"/>
+<line x1="135" y1="650" x2="135" y2="752" stroke="#333" stroke-width="1"/>
+<line x1="290" y1="650" x2="290" y2="752" stroke="#333" stroke-width="1"/>
+<text x="92.5" y="673.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">tribe_id</text>
+<text x="212.5" y="673.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">tribe_name</text>
+<text x="342.5" y="673.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">nation</text>
+<text x="92.5" y="707.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">166</text>
+<text x="212.5" y="707.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Nitinaht</text>
+<text x="342.5" y="707.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Nitinaht</text>
+<text x="92.5" y="741.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">56</text>
+<text x="212.5" y="741.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Cree, Hudson Bay</text>
+<text x="342.5" y="741.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Cree</text>
+<text x="495" y="638" font-size="20" text-anchor="start" font-weight="normal" fill="#111">use_type</text>
+<text x="593.8" y="638" font-size="14" text-anchor="start" font-weight="normal" fill="#666" font-style="italic">dimension · 177 category × subcategory</text>
+<rect x="495" y="650" width="345" height="34" fill="#dedede"/>
+<rect x="495" y="650" width="345" height="102" fill="none" stroke="#333" stroke-width="1.2"/>
+<line x1="495" y1="684" x2="840" y2="684" stroke="#333" stroke-width="1"/>
+<line x1="495" y1="718" x2="840" y2="718" stroke="#333" stroke-width="1"/>
+<line x1="590" y1="650" x2="590" y2="752" stroke="#333" stroke-width="1"/>
+<line x1="675" y1="650" x2="675" y2="752" stroke="#333" stroke-width="1"/>
+<text x="542.5" y="673.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">use_type_id</text>
+<text x="632.5" y="673.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">category</text>
+<text x="757.5" y="673.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">subcategory</text>
+<text x="542.5" y="707.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">25</text>
+<text x="632.5" y="707.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Drug</text>
+<text x="757.5" y="707.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Dermatological Aid</text>
+<text x="542.5" y="741.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">22</text>
+<text x="632.5" y="741.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Drug</text>
+<text x="757.5" y="741.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Cold Remedy</text>
+<text x="965" y="638" font-size="20" text-anchor="start" font-weight="normal" fill="#111">source</text>
+<text x="1040.6" y="638" font-size="14" text-anchor="start" font-weight="normal" fill="#666" font-style="italic">dimension · 187 publications, 1874–1993</text>
+<rect x="965" y="650" width="555" height="34" fill="#dedede"/>
+<rect x="965" y="650" width="555" height="102" fill="none" stroke="#333" stroke-width="1.2"/>
+<line x1="965" y1="684" x2="1520" y2="684" stroke="#333" stroke-width="1"/>
+<line x1="965" y1="718" x2="1520" y2="718" stroke="#333" stroke-width="1"/>
+<line x1="1050" y1="650" x2="1050" y2="752" stroke="#333" stroke-width="1"/>
+<line x1="1180" y1="650" x2="1180" y2="752" stroke="#333" stroke-width="1"/>
+<line x1="1245" y1="650" x2="1245" y2="752" stroke="#333" stroke-width="1"/>
+<text x="1007.5" y="673.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">source_id</text>
+<text x="1115.0" y="673.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">authors</text>
+<text x="1212.5" y="673.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">year</text>
+<text x="1382.5" y="673.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">title</text>
+<text x="1007.5" y="707.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">169</text>
+<text x="1115.0" y="707.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Turner et al.</text>
+<text x="1212.5" y="707.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">1983</text>
+<text x="1382.5" y="707.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Ethnobotany of the Nitinaht…</text>
+<text x="1007.5" y="741.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">2</text>
+<text x="1115.0" y="741.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Holmes, E.M.</text>
+<text x="1212.5" y="741.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">1884</text>
+<text x="1382.5" y="741.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Medicinal Plants Used by Cree…</text>
 <text x="60" y="853" font-size="20" text-anchor="start" font-weight="normal" fill="#111">v_shared_use</text>
 <text x="203.2" y="853" font-size="14" text-anchor="start" font-weight="normal" fill="#666" font-style="italic">view · 11,552 pairs · same tribe + use_type</text>
 <rect x="60" y="865" width="520" height="34" fill="#dedede"/>
@@ -291,27 +291,27 @@
 <text x="1278" y="991" font-size="15" text-anchor="start" font-weight="normal" fill="#555">plant-silhouettes/ — paused visual layer (separate folder)</text>
 <text x="1278" y="1014" font-size="14" text-anchor="start" font-weight="normal" fill="#888" font-style="italic">259 CSP silhouettes · 132 picked · joins on plant_id when rendered</text>
 <circle cx="140.0" cy="199.0" r="3.6" fill="#111"/>
-<path d="M140.0,199.0 C145.0,290.0 425.0,290.0 476.0,127.0" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M140,199 C140,285 385,285 425,205 C445,165 430,124 476,124" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
 <circle cx="1292.0" cy="233.0" r="3.6" fill="#111"/>
 <path d="M1292.0,233.0 C1360.0,250.0 1360.0,199.0 1309.0,199.0" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
 <circle cx="1434.0" cy="131.0" r="3.6" fill="#111"/>
 <path d="M1434.0,131.0 C1370.0,131.0 1355.0,131.0 1309.0,131.0" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
 <circle cx="1602.0" cy="199.0" r="3.6" fill="#111"/>
-<path d="M1602,199 C1602,275 1480,275 1390,305 C1350,318 1350,410 1406,445" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M1602,199 C1602,275 1480,275 1390,305 C1345,320 1345,445 1406,445" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
 <circle cx="1914.0" cy="445.0" r="3.6" fill="#111"/>
 <path d="M1914.0,445.0 C1958.0,460.0 1958.0,411.0 1934.0,411.0" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
 <circle cx="220.0" cy="421.0" r="3.6" fill="#111"/>
-<path d="M220.0,421.0 C222.0,330.0 435.0,295.0 476.0,137.0" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M220,421 C225,320 400,305 440,235 C458,195 435,138 476,138" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
 <circle cx="294.0" cy="489.0" r="3.6" fill="#111"/>
-<path d="M294.0,489.0 C415.0,540.0 465.0,725.0 409.0,735.0" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M294,489 C294,555 425,585 432,665 C436,710 438,735 399,735" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
 <circle cx="386.0" cy="489.0" r="3.6" fill="#111"/>
-<path d="M386.0,489.0 C395.0,595.0 435.0,735.0 471.0,735.0" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M386,489 C386,555 454,585 458,665 C460,710 458,735 491,735" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
 <circle cx="465.0" cy="489.0" r="3.6" fill="#111"/>
-<path d="M465.0,489.0 C535.0,575.0 885.0,540.0 946.0,735.0" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
+<path d="M465,489 C525,570 895,540 918,630 C928,670 910,735 961,735" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
 <circle cx="72.0" cy="916.0" r="3.6" fill="#111"/>
-<path d="M72.0,916.0 C16.0,875.0 16.0,460.0 46.0,421.0" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)" stroke-dasharray="6 4"/>
+<path d="M72.0,916.0 C16.0,875.0 16.0,421.0 46.0,421.0" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)" stroke-dasharray="6 4"/>
 <circle cx="672.0" cy="916.0" r="3.6" fill="#111"/>
-<path d="M672,916 C595,916 595,805 660,805 C780,805 885,805 885,740 L875,510" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)" stroke-dasharray="6 4"/>
+<path d="M672,916 C595,916 595,805 660,805 C780,805 885,805 885,740 L885,510" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)" stroke-dasharray="6 4"/>
 <circle cx="372.0" cy="1096.0" r="3.6" fill="#111"/>
 <path d="M372.0,1096.0 C280.0,1065.0 280.0,995.0 280.0,937.0" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)" stroke-dasharray="6 4"/>
 <circle cx="922.0" cy="1130.0" r="3.6" fill="#111"/>

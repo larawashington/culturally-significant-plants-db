@@ -1,0 +1,260 @@
+Symbol,MasterId,ScientificName,ScientificNameFull,Rank,Family,FamilyCommon,SpeciesSymbol,SpeciesName,Group,GrowthHabits,Durations,NativeTo,IntroducedTo,HasSynonyms
+ACMI2,31206,Achillea millefolium,Achillea millefolium L.,Species,Asteraceae,Aster family,,,Dicot,Forb/herb,Perennial,AK; CAN; GL; L48; SPM,CAN; HI; L48; SPM,False
+AECA,93129,Aesculus californica,Aesculus californica (Spach) Nutt.,Species,Hippocastanaceae,Horse-chestnut family,,,Dicot,Shrub; Tree,Perennial,L48,,False
+ALBIB,27848,Allium bisceptrum var. bisceptrum,Allium bisceptrum S. Watson var. bisceptrum,Variety,Liliaceae,Lily family,ALBI2,Allium bisceptrum,Monocot,Forb/herb,Perennial,L48,,False
+ALHY,27976,Allium hyalinum,Allium hyalinum Curran,Species,Liliaceae,Lily family,,,Monocot,Forb/herb,Perennial,L48,,False
+ALIN2,69903,Alnus incana,Alnus incana (L.) Moench,Species,Betulaceae,Birch family,,,Dicot,Shrub; Tree,Perennial,AK; CAN; L48; SPM,,False
+ALINR,69905,Alnus incana ssp. rugosa,Alnus incana (L.) Moench ssp. rugosa (Du Roi) R.T. Clausen,Subspecies,Betulaceae,Birch family,ALIN2,Alnus incana,Dicot,Shrub; Tree,Perennial,CAN; L48; SPM,,True
+ALRU2,69925,Alnus rubra,Alnus rubra Bong.,Species,Betulaceae,Birch family,,,Dicot,Tree,Perennial,AK; CAN; L48,,True
+ALUN,28093,Allium unifolium,Allium unifolium Kellogg,Species,Liliaceae,Lily family,,,Monocot,Forb/herb,Perennial,L48,,False
+AMBR2,76911,Amphicarpaea bracteata,Amphicarpaea bracteata (L.) Fernald,Species,Fabaceae,Pea family,,,Dicot,Forb/herb; Vine,Annual; Perennial,CAN; L48,,False
+ANCA10,72285,Anemopsis californica,Anemopsis californica (Nutt.) Hook. & Arn.,Species,Saururaceae,Lizard's-tail family,,,Dicot,Forb/herb,Perennial,L48,,True
+APAM,76939,Apios americana,Apios americana Medik.,Species,Fabaceae,Pea family,,,Dicot,Forb/herb; Vine,Perennial,CAN; L48,,True
+APCA,43262,Apocynum cannabinum,Apocynum cannabinum L.,Species,Apocynaceae,Dogbane family,,,Dicot,Forb/herb,Perennial,CAN; L48,,True
+ARCAC,32225,Artemisia campestris ssp. caudata,Artemisia campestris L. ssp. caudata (Michx.) H.M. Hall & Clem.,Subspecies,Asteraceae,Aster family,ARCA12,Artemisia campestris,Dicot,Forb/herb,Biennial; Perennial,CAN; GL; L48,,True
+ARDR4,32258,Artemisia dracunculus,Artemisia dracunculus L.,Species,Asteraceae,Aster family,,,Dicot,Forb/herb; Subshrub,Perennial,CAN; L48,,True
+AREG,88752,Argentina egedii,Argentina egedii (Wormsk.) Rydb.,Species,Rosaceae,Rose family,,,Dicot,Forb/herb,Perennial,AK; CAN; GL; L48,,False
+ARFR4,32271,Artemisia frigida,Artemisia frigida Willd.,Species,Asteraceae,Aster family,,,Dicot,Subshrub,Perennial,AK; CAN; L48,,False
+ARGI,20561,Arundinaria gigantea,Arundinaria gigantea (Walter) Muhl.,Species,Poaceae,Grass family,,,Monocot,Graminoid; Shrub; Subshrub,Perennial,L48,,True
+ARLU,32298,Artemisia ludoviciana,Artemisia ludoviciana Nutt.,Species,Asteraceae,Aster family,,,Dicot,Forb/herb; Subshrub,Perennial,CAN; L48,L48,False
+ARME,64849,Arbutus menziesii,Arbutus menziesii Pursh,Species,Ericaceae,Heath family,,,Dicot,Tree,Perennial,CAN; L48,,False
+ARVI4,65080,Arctostaphylos viscida,Arctostaphylos viscida Parry,Species,Ericaceae,Heath family,,,Dicot,Shrub; Tree,Perennial,L48,,False
+ASCA,71268,Asarum canadense,Asarum canadense L.,Species,Aristolochiaceae,Birthwort family,,,Dicot,Forb/herb,Perennial,CAN; L48,,True
+ASCO,43500,Asclepias cordifolia,Asclepias cordifolia (Benth.) Jeps.,Species,Asclepiadaceae,Milkweed family,,,Dicot,Forb/herb,Perennial,L48,,True
+ASFA,43525,Asclepias fascicularis,Asclepias fascicularis Decne.,Species,Asclepiadaceae,Milkweed family,,,Dicot,Forb/herb,Perennial,L48,,True
+ASSP,43589,Asclepias speciosa,Asclepias speciosa Torr.,Species,Asclepiadaceae,Milkweed family,,,Dicot,Forb/herb,Perennial,CAN; L48,,True
+ASSY,43599,Asclepias syriaca,Asclepias syriaca L.,Species,Asclepiadaceae,Milkweed family,,,Dicot,Forb/herb,Perennial,CAN; L48,,True
+ASTR,71503,Asimina triloba,Asimina triloba (L.) Dunal,Species,Annonaceae,Custard-apple family,,,Dicot,Shrub; Tree,Perennial,CAN; L48,,True
+ASTU,43605,Asclepias tuberosa,Asclepias tuberosa L.,Species,Asclepiadaceae,Milkweed family,,,Dicot,Forb/herb,Perennial,CAN; L48,,False
+BAAU,78033,Baptisia australis,Baptisia australis (L.) R. Br.,Species,Fabaceae,Pea family,,,Dicot,Forb/herb,Perennial,L48,CAN,False
+BRCO3,28173,Brodiaea coronaria,Brodiaea coronaria (Salisb.) Engl.,Species,Liliaceae,Lily family,,,Monocot,Forb/herb,Perennial,CAN; L48,,False
+CAAM2,46985,Callicarpa americana,Callicarpa americana L.,Species,Verbenaceae,Verbena family,,,Dicot,Shrub,Perennial,L48,,True
+CABA4,18219,Carex barbarae,Carex barbarae Dewey,Species,Cyperaceae,Sedge family,,,Monocot,Graminoid,Perennial,L48,,False
+CACI2,59684,Calandrinia ciliata,Calandrinia ciliata (Ruiz & Pav.) DC.,Species,Portulacaceae,Purslane family,,,Dicot,Forb/herb,Annual,CAN; L48,,True
+CAGI10,56035,Carnegiea gigantea,Carnegiea gigantea (Engelm.) Britton & Rose,Species,Cactaceae,Cactus family,,,Dicot,Tree,Perennial,L48,,True
+CAIL2,70608,Carya illinoinensis,Carya illinoinensis (Wangenh.) K. Koch,Species,Juglandaceae,Walnut family,,,Dicot,Tree,Perennial,L48,,True
+CALU9,28268,Calochortus luteus,Calochortus luteus Douglas ex Lindl.,Species,Liliaceae,Lily family,,,Monocot,Forb/herb,Perennial,L48,,False
+CAOB3,17597,Carex obnupta,Carex obnupta L.H. Bailey,Species,Cyperaceae,Sedge family,,,Monocot,Graminoid,Perennial,CAN; L48,,True
+CAQUB2,28343,Camassia quamash ssp. breviflora,Camassia quamash (Pursh) Greene ssp. breviflora Gould,Subspecies,Liliaceae,Lily family,CAQU2,Camassia quamash,Monocot,Forb/herb,Perennial,L48,,True
+CAQUQ,28351,Camassia quamash ssp. quamash,Camassia quamash (Pursh) Greene ssp. quamash,Subspecies,Liliaceae,Lily family,CAQU2,Camassia quamash,Monocot,Forb/herb,Perennial,CAN; L48,,True
+CASU3,28303,Calochortus superbus,Calochortus superbus Purdy ex J.T. Howell,Species,Liliaceae,Lily family,,,Monocot,Forb/herb,Perennial,L48,,True
+CAVE3,28316,Calochortus venustus,Calochortus venustus Douglas ex Benth.,Species,Liliaceae,Lily family,,,Monocot,Forb/herb,Perennial,L48,,True
+CEAM,87033,Ceanothus americanus,Ceanothus americanus L.,Species,Rhamnaceae,Buckthorn family,,,Dicot,Shrub; Subshrub,Perennial,CAN; L48,,True
+CECA4,78328,Cercis canadensis,Cercis canadensis L.,Species,Fabaceae,Pea family,,,Dicot,Shrub; Tree,Perennial,CAN; L48,,False
+CECU,87047,Ceanothus cuneatus,Ceanothus cuneatus (Hook.) Nutt.,Species,Rhamnaceae,Buckthorn family,,,Dicot,Shrub,Perennial,L48,,False
+CEHE,87095,Ceanothus herbaceus,Ceanothus herbaceus Raf.,Species,Rhamnaceae,Buckthorn family,,,Dicot,Shrub,Perennial,CAN; L48,,True
+CELA,70928,Celtis laevigata,Celtis laevigata Willd.,Species,Ulmaceae,Elm family,,,Dicot,Shrub; Tree,Perennial,L48,,True
+CEOR9,78335,Cercis orbiculata,Cercis orbiculata Greene,Species,Fabaceae,Pea family,,,Dicot,Shrub; Tree,Perennial,L48,,True
+CHPO3,28378,Chlorogalum pomeridianum,Chlorogalum pomeridianum (DC.) Kunth,Species,Liliaceae,Lily family,,,Monocot,Forb/herb,Perennial,L48,,False
+COES,16337,Colocasia esculenta,Colocasia esculenta (L.) Schott,Species,Araceae,Arum family,,,Monocot,Forb/herb,Perennial,,HI; L48; PB; PR,False
+COSE16,75206,Cornus sericea,Cornus sericea L.,Species,Cornaceae,Dogwood family,,,Dicot,Shrub; Tree,Perennial,AK; CAN; L48; SPM,,False
+COSEO,75207,Cornus sericea ssp. occidentalis,Cornus sericea L. ssp. occidentalis (Torr. & A. Gray) Fosberg,Subspecies,Cornaceae,Dogwood family,COSE16,Cornus sericea,Dicot,Shrub; Tree,Perennial,AK; L48,,True
+COSES,75214,Cornus sericea ssp. sericea,Cornus sericea L. ssp. sericea,Subspecies,Cornaceae,Dogwood family,COSE16,Cornus sericea,Dicot,Shrub; Tree,Perennial,AK; CAN; L48; SPM,,True
+CYACA2,56104,Cylindropuntia acanthocarpa var. acanthocarpa,Cylindropuntia acanthocarpa (Engelm. & J.M. Bigelow) F.M. Knuth var. acanthocarpa,Variety,Cactaceae,Cactus family,CYAC8,Cylindropuntia acanthocarpa,Dicot,Shrub,Perennial,L48,,True
+CYER,18586,Cyperus eragrostis,Cyperus eragrostis Lam.,Species,Cyperaceae,Sedge family,,,Monocot,Graminoid,Perennial,L48,CAN,True
+DICA14,28461,Dichelostemma capitatum,Dichelostemma capitatum (Benth.) Alph. Wood,Species,Liliaceae,Lily family,,,Monocot,Forb/herb,Perennial,L48,,False
+DICAC5,28462,Dichelostemma capitatum ssp. capitatum,Dichelostemma capitatum (Benth.) Alph. Wood ssp. capitatum,Subspecies,Liliaceae,Lily family,DICA14,Dichelostemma capitatum,Monocot,Forb/herb,Perennial,L48,,True
+DICAP,28469,Dichelostemma capitatum ssp. pauciflorum,Dichelostemma capitatum (Benth.) Alph. Wood ssp. pauciflorum (Torr.) G. Keator,Subspecies,Liliaceae,Lily family,DICA14,Dichelostemma capitatum,Monocot,Forb/herb,Perennial,L48,,True
+ECAN2,34459,Echinacea angustifolia,Echinacea angustifolia DC.,Species,Asteraceae,Aster family,,,Dicot,Forb/herb,Perennial,CAN; L48,,False
+ECPU,34475,Echinacea purpurea,Echinacea purpurea (L.) Moench,Species,Asteraceae,Aster family,,,Dicot,Forb/herb,Perennial,L48,CAN,True
+EPNE,15715,Ephedra nevadensis,Ephedra nevadensis S. Watson,Species,Ephedraceae,Mormon-tea family,,,Gymnosperm,Shrub; Subshrub,Perennial,L48,,False
+EPVI,15722,Ephedra viridis,Ephedra viridis Coville,Species,Ephedraceae,Mormon-tea family,,,Gymnosperm,Shrub,Perennial,L48,,False
+ERAQ,73969,Eryngium aquaticum,Eryngium aquaticum L.,Species,Apiaceae,Carrot family,,,Dicot,Forb/herb,Biennial,L48,CAN,False
+ERCA6,53312,Eriodictyon californicum,Eriodictyon californicum (Hook. & Arn.) Torr.,Species,Hydrophyllaceae,Waterleaf family,,,Dicot,Shrub,Perennial,L48,,False
+ERPH,35138,Erigeron philadelphicus,Erigeron philadelphicus L.,Species,Asteraceae,Aster family,,,Dicot,Forb/herb,Biennial; Perennial,CAN; L48,,False
+FRAF2,28552,Fritillaria affinis,Fritillaria affinis (Schult.) Sealy,Species,Liliaceae,Lily family,,,Monocot,Forb/herb,Perennial,CAN; L48,,False
+FRAM2,49739,Fraxinus americana,Fraxinus americana L.,Species,Oleaceae,Olive family,,,Dicot,Tree,Perennial,CAN; L48,HI,True
+FRCA5,28572,Fritillaria camschatcensis,Fritillaria camschatcensis (L.) Ker Gawl.,Species,Liliaceae,Lily family,,,Monocot,Forb/herb,Perennial,AK; CAN; L48,,True
+FRCA6,66596,Fremontodendron californicum,Fremontodendron californicum (Torr.) Coville,Species,Sterculiaceae,Cacao family,,,Dicot,Shrub; Tree,Perennial,L48,,True
+FRCH,89728,Fragaria chiloensis,Fragaria chiloensis (L.) Mill.,Species,Rosaceae,Rose family,,,Dicot,Forb/herb,Perennial,CAN; HI; L48,AK; L48,False
+FRCHC,89729,Fragaria chiloensis ssp. chiloensis,Fragaria chiloensis (L.) Mill. ssp. chiloensis (L.) Mill. [excluded],Subspecies,Rosaceae,Rose family,FRCH,Fragaria chiloensis,Dicot,Forb/herb,Perennial,,,True
+FRCHL,89731,Fragaria chiloensis ssp. lucida,Fragaria chiloensis (L.) Mill. ssp. lucida (Vilm.) Staudt,Subspecies,Rosaceae,Rose family,FRCH,Fragaria chiloensis,Dicot,Forb/herb,Perennial,CAN,L48,False
+FRCHP,89732,Fragaria chiloensis ssp. pacifica,Fragaria chiloensis (L.) Mill. ssp. pacifica Staudt,Subspecies,Rosaceae,Rose family,FRCH,Fragaria chiloensis,Dicot,Forb/herb,Perennial,CAN; L48,AK,False
+FRCHS2,89733,Fragaria chiloensis ssp. sandwicensis,Fragaria chiloensis (L.) Mill. ssp. sandwicensis (Decne.) Staudt,Subspecies,Rosaceae,Rose family,FRCH,Fragaria chiloensis,Dicot,Forb/herb,Perennial,HI,,True
+FRNI,49771,Fraxinus nigra,Fraxinus nigra Marshall,Species,Oleaceae,Olive family,,,Dicot,Tree,Perennial,CAN; L48,,False
+FRVE,89736,Fragaria vesca,Fragaria vesca L.,Species,Rosaceae,Rose family,,,Dicot,Forb/herb,Perennial,CAN; L48,HI,False
+FRVI,89751,Fragaria virginiana,Fragaria virginiana Duchesne,Species,Rosaceae,Rose family,,,Dicot,Forb/herb,Perennial,AK; CAN; L48; SPM,,False
+GUSA2,36008,Gutierrezia sarothrae,Gutierrezia sarothrae (Pursh) Britton & Rusby,Species,Asteraceae,Aster family,,,Dicot,Forb/herb; Shrub; Subshrub,Perennial,CAN; L48,,True
+GYDI,79411,Gymnocladus dioicus,Gymnocladus dioicus (L.) K. Koch,Species,Fabaceae,Pea family,,,Dicot,Tree,Perennial,CAN; L48,,False
+HEAN3,36188,Helianthus annuus,Helianthus annuus L.,Species,Asteraceae,Aster family,,,Dicot,Forb/herb,Annual,L48,AK; CAN; HI; PR; SPM,True
+HEAR5,89859,Heteromeles arbutifolia,Heteromeles arbutifolia (Lindl.) M. Roem.,Species,Rosaceae,Rose family,,,Dicot,Shrub; Tree,Perennial,L48,HI,False
+HEFA,36406,Hemizonia fasciculata,Hemizonia fasciculata (DC.) Torr. & A. Gray,Species,Asteraceae,Aster family,,,Dicot,Forb/herb,Annual,L48,,True
+HEWH,27112,Hesperoyucca whipplei,Hesperoyucca whipplei (Torr.) Baker,Species,Agavaceae,Century-plant family,,,Monocot,Forb/herb; Shrub; Subshrub,Perennial,L48,,True
+HIHIA,23350,Hierochloe hirta ssp. arctica,Hierochloe hirta (Schrank) Borbás ssp. arctica (J. Presl) G. Weim.,Subspecies,Poaceae,Grass family,HIHI,Hierochloe hirta,Monocot,Graminoid,Perennial,AK; L48,,True
+HIOD,23359,Hierochloe odorata,Hierochloe odorata (L.) P. Beauv.,Species,Poaceae,Grass family,,,Monocot,Graminoid,Perennial,AK; CAN; GL; L48; SPM,,True
+HYHYH,68486,Hypericum hypericoides ssp. hypericoides,Hypericum hypericoides (L.) Crantz ssp. hypericoides,Subspecies,Clusiaceae,Mangosteen family,HYHY,Hypericum hypericoides,Dicot,Shrub; Subshrub,Perennial,L48; PR,,True
+ILVO,74982,Ilex vomitoria,Ilex vomitoria Aiton,Species,Aquifoliaceae,Holly family,,,Dicot,Shrub; Tree,Perennial,L48,,False
+IRDO,27435,Iris douglasiana,Iris douglasiana Herb.,Species,Iridaceae,Iris family,,,Monocot,Forb/herb,Perennial,L48,,True
+IRFE,27440,Iris fernaldii,Iris fernaldii R.C. Foster,Species,Iridaceae,Iris family,,,Monocot,Forb/herb,Perennial,L48,,False
+IRMA,27552,Iris macrosiphon,Iris macrosiphon Torr.,Species,Iridaceae,Iris family,,,Monocot,Forb/herb,Perennial,L48,,True
+IRMI,27555,Iris missouriensis,Iris missouriensis Nutt.,Species,Iridaceae,Iris family,,,Monocot,Forb/herb,Perennial,CAN; L48,,True
+IRPU,27569,Iris purdyi,Iris purdyi Eastw.,Species,Iridaceae,Iris family,,,Monocot,Forb/herb,Perennial,L48,,True
+IRVI,27620,Iris virginica,Iris virginica L.,Species,Iridaceae,Iris family,,,Monocot,Forb/herb,Perennial,CAN; L48,,False
+JUARL,26572,Juncus arcticus ssp. littoralis,Juncus arcticus Willd. ssp. littoralis (Engelm.) Hultén,Subspecies,Juncaceae,Rush family,JUAR2,Juncus arcticus,Monocot,Graminoid,Perennial,AK; CAN; GL; L48; SPM,,True
+JUEF,26651,Juncus effusus,Juncus effusus L.,Species,Juncaceae,Rush family,,,Monocot,Graminoid,Perennial,AK; CAN; L48; SPM,HI,False
+JULE,26711,Juncus lesueurii,Juncus lesueurii Bol.,Species,Juncaceae,Rush family,,,Monocot,Graminoid,Perennial,CAN; L48,,True
+JUNI,70684,Juglans nigra,Juglans nigra L.,Species,Juglandaceae,Walnut family,,,Dicot,Tree,Perennial,CAN; L48,,True
+JUPI,15243,Juniperus pinchotii,Juniperus pinchotii Sudw.,Species,Cupressaceae,Cypress family,,,Gymnosperm,Shrub; Tree,Perennial,L48,,True
+JUSC2,15254,Juniperus scopulorum,Juniperus scopulorum Sarg.,Species,Cupressaceae,Cypress family,,,Gymnosperm,Shrub; Tree,Perennial,CAN; L48,,True
+JUTE2,26803,Juncus textilis,Juncus textilis Buchenau,Species,Juncaceae,Rush family,,,Monocot,Graminoid,Perennial,L48,,False
+JUVI,15261,Juniperus virginiana,Juniperus virginiana L.,Species,Cupressaceae,Cypress family,,,Gymnosperm,Tree,Perennial,CAN; L48,,False
+LECA8,79847,Lespedeza capitata,Lespedeza capitata Michx.,Species,Fabaceae,Pea family,,,Dicot,Forb/herb,Perennial,CAN; L48,,True
+LEGR,65229,Ledum groenlandicum,Ledum groenlandicum Oeder,Species,Ericaceae,Heath family,,,Dicot,Shrub,Perennial,AK; CAN; GL; L48; SPM,,True
+LERE7,59889,Lewisia rediviva,Lewisia rediviva Pursh,Species,Portulacaceae,Purslane family,,,Dicot,Forb/herb,Perennial,CAN; L48,,False
+LIPA,28810,Lilium pardalinum,Lilium pardalinum Kellogg,Species,Liliaceae,Lily family,,,Monocot,Forb/herb,Perennial,L48,,False
+LIST2,70557,Liquidambar styraciflua,Liquidambar styraciflua L.,Species,Hamamelidaceae,Witch-hazel family,,,Dicot,Tree,Perennial,L48,,False
+LOCA2,42478,Lobelia cardinalis,Lobelia cardinalis L.,Species,Campanulaceae,Bellflower family,,,Dicot,Forb/herb,Perennial,CAN; L48,,True
+LOIN,42525,Lobelia inflata,Lobelia inflata L.,Species,Campanulaceae,Bellflower family,,,Dicot,Forb/herb,Annual,CAN; L48,,False
+LOSI,42561,Lobelia siphilitica,Lobelia siphilitica L.,Species,Campanulaceae,Bellflower family,,,Dicot,Forb/herb,Perennial,CAN; L48,,False
+LUNO,80808,Lupinus nootkatensis,Lupinus nootkatensis Donn ex Sims,Species,Fabaceae,Pea family,,,Dicot,Forb/herb,Perennial,AK; CAN; L48,,False
+LUPE3,80872,Lupinus perennis,Lupinus perennis L.,Species,Fabaceae,Pea family,,,Dicot,Forb/herb,Perennial,CAN; L48,SPM,False
+MAEL,37888,Madia elegans,Madia elegans D. Don ex Lindl.,Species,Asteraceae,Aster family,,,Dicot,Forb/herb,Annual,L48,,False
+MAES,76380,Manihot esculenta,Manihot esculenta Crantz,Species,Euphorbiaceae,Spurge family,,,Dicot,Forb/herb; Shrub; Subshrub; Tree,Perennial,,HI; L48; NAV; PB; PR; VI,True
+MAIN3,92916,Mangifera indica,Mangifera indica L.,Species,Anacardiaceae,Sumac family,,,Dicot,Tree,Perennial,,HI; L48; PB; PR; VI,False
+MASA,37902,Madia sativa,Madia sativa Molina,Species,Asteraceae,Aster family,,,Dicot,Forb/herb,Annual,AK; L48,CAN; HI,True
+MEDI,69215,Mentzelia dispersa,Mentzelia dispersa S. Watson,Species,Loasaceae,Loasa family,,,Dicot,Forb/herb,Annual,CAN; L48,,False
+MOCA6,70710,Morella californica,Morella californica (Cham.) Wilbur,Species,Myricaceae,Bayberry family,,,Dicot,Shrub; Tree,Perennial,CAN; L48,,True
+MOFI,45955,Monarda fistulosa,Monarda fistulosa L.,Species,Lamiaceae,Mint family,,,Dicot,Forb/herb; Subshrub,Perennial,CAN; L48,,False
+MOPU,45974,Monarda punctata,Monarda punctata L.,Species,Lamiaceae,Mint family,,,Dicot,Forb/herb; Subshrub,Annual; Biennial; Perennial,CAN; L48,,False
+MORU2,70892,Morus rubra,Morus rubra L.,Species,Moraceae,Mulberry family,,,Dicot,Tree,Perennial,CAN; L48,,True
+MURI2,24073,Muhlenbergia rigens,Muhlenbergia rigens (Benth.) Hitchc.,Species,Poaceae,Grass family,,,Monocot,Graminoid,Perennial,L48,,True
+NODE3,70151,Notholithocarpus densiflorus,"Notholithocarpus densiflorus (Hook. & Arn.) P.S. Manos, C.H. Cannon, & S.H. Oh",Species,Fagaceae,Beech family,,,Dicot,Shrub; Tree,Perennial,L48,,True
+NOMI,28976,Nolina microcarpa,Nolina microcarpa S. Watson,Species,Liliaceae,Lily family,,,Monocot,Shrub; Subshrub,Perennial,L48,,False
+OEBI,86182,Oenothera biennis,Oenothera biennis L.,Species,Onagraceae,Evening Primrose family,,,Dicot,Forb/herb,Biennial,CAN; L48,,True
+PAIN3,38610,Parthenium integrifolium,Parthenium integrifolium L.,Species,Asteraceae,Aster family,,,Dicot,Forb/herb,Perennial,L48,,False
+PAIN6,69379,Passiflora incarnata,Passiflora incarnata L.,Species,Passifloraceae,Passion-flower family,,,Dicot,Forb/herb; Vine,Perennial,L48,,False
+PAQU,74763,Panax quinquefolius,Panax quinquefolius L.,Species,Araliaceae,Ginseng family,,,Dicot,Forb/herb,Perennial,CAN; L48,,False
+PEGR7,52019,Penstemon grandiflorus,Penstemon grandiflorus Nutt.,Species,Scrophulariaceae,Figwort family,,,Dicot,Forb/herb,Perennial,L48,,True
+PIED,15449,Pinus edulis,Pinus edulis Engelm.,Species,Pinaceae,Pine family,,,Gymnosperm,Tree,Perennial,L48,,True
+PIMO,15489,Pinus monophylla,Pinus monophylla Torr. & Frém.,Species,Pinaceae,Pine family,,,Gymnosperm,Tree,Perennial,L48,,True
+PIPA2,15522,Pinus palustris,Pinus palustris Mill.,Species,Pinaceae,Pine family,,,Gymnosperm,Tree,Perennial,L48,,True
+PIRA2,15549,Pinus radiata,Pinus radiata D. Don,Species,Pinaceae,Pine family,,,Gymnosperm,Tree,Perennial,L48,,True
+PIRE,15551,Pinus resinosa,Pinus resinosa Aiton,Species,Pinaceae,Pine family,,,Gymnosperm,Tree,Perennial,CAN; L48,,False
+PISA2,15560,Pinus sabiniana,Pinus sabiniana Douglas ex Douglas,Species,Pinaceae,Pine family,,,Gymnosperm,Tree,Perennial,L48,,False
+PISI,15398,Picea sitchensis,Picea sitchensis (Bong.) Carrière,Species,Pinaceae,Pine family,,,Gymnosperm,Tree,Perennial,AK; CAN; L48,,False
+PLCI2,30420,Platanthera ciliaris,Platanthera ciliaris (L.) Lindl.,Species,Orchidaceae,Orchid family,,,Monocot,Forb/herb,Perennial,CAN; L48,,True
+PLOC,70568,Platanus occidentalis,Platanus occidentalis L.,Species,Platanaceae,Plane-tree family,,,Dicot,Tree,Perennial,CAN; L48,,True
+POAN3,67382,Populus angustifolia,Populus angustifolia James,Species,Salicaceae,Willow family,,,Dicot,Tree,Perennial,CAN; L48,,True
+POBAT,67402,Populus balsamifera ssp. trichocarpa,Populus balsamifera L. ssp. trichocarpa (Torr. & A. Gray ex Hook.) Brayshaw,Subspecies,Salicaceae,Willow family,POBA2,Populus balsamifera,Dicot,Tree,Perennial,AK; CAN; L48,,True
+POFR2,67451,Populus fremontii,Populus fremontii S. Watson,Species,Salicaceae,Willow family,,,Dicot,Tree,Perennial,L48,,False
+POIN3,46294,Poliomintha incana,Poliomintha incana (Torr.) A. Gray,Species,Lamiaceae,Mint family,,,Dicot,Shrub; Subshrub,Perennial,L48,,True
+POTR5,67496,Populus tremuloides,Populus tremuloides Michx.,Species,Salicaceae,Willow family,,,Dicot,Tree,Perennial,AK; CAN; L48; SPM,,True
+PRAM,90536,Prunus americana,Prunus americana Marshall,Species,Rosaceae,Rose family,,,Dicot,Shrub; Tree,Perennial,CAN; L48,,False
+PREM,90567,Prunus emarginata,Prunus emarginata (Douglas ex Hook.) D. Dietr.,Species,Rosaceae,Rose family,,,Dicot,Shrub; Tree,Perennial,CAN; L48,,False
+PRGL2,81932,Prosopis glandulosa,Prosopis glandulosa Torr.,Species,Fabaceae,Pea family,,,Dicot,Shrub; Tree,Perennial,L48,HI; VI,False
+PRGLT,81937,Prosopis glandulosa var. torreyana,Prosopis glandulosa Torr. var. torreyana (L.D. Benson) M.C. Johnst.,Variety,Fabaceae,Pea family,PRGL2,Prosopis glandulosa,Dicot,Shrub; Tree,Perennial,L48,,True
+PRIL,90584,Prunus ilicifolia,Prunus ilicifolia (Nutt. ex Hook. & Arn.) D. Dietr.,Species,Rosaceae,Rose family,,,Dicot,Shrub; Tree,Perennial,L48,,False
+PRPA2,50048,Proboscidea parviflora,Proboscidea parviflora (Wooton) Wooton & Standl.,Species,Pedaliaceae,Sesame family,,,Dicot,Forb/herb,Annual,L48,,False
+PRPU,81949,Prosopis pubescens,Prosopis pubescens Benth.,Species,Fabaceae,Pea family,,,Dicot,Shrub; Tree,Perennial,L48,,True
+PRVE,81961,Prosopis velutina,Prosopis velutina Wooton,Species,Fabaceae,Pea family,,,Dicot,Shrub; Tree,Perennial,L48,HI,True
+PRVI,90686,Prunus virginiana,Prunus virginiana L.,Species,Rosaceae,Rose family,,,Dicot,Shrub; Tree,Perennial,AK; CAN; L48; SPM,AK,False
+PSME,15595,Pseudotsuga menziesii,Pseudotsuga menziesii (Mirb.) Franco,Species,Pinaceae,Pine family,,,Gymnosperm,Tree,Perennial,CAN; L48,,False
+QUAG,70165,Quercus agrifolia,Quercus agrifolia Née,Species,Fagaceae,Beech family,,,Dicot,Shrub; Tree,Perennial,L48,,False
+QUBI,70193,Quercus bicolor,Quercus bicolor Willd.,Species,Fagaceae,Beech family,,,Dicot,Tree,Perennial,CAN; L48,,False
+QUDO,70236,Quercus douglasii,Quercus douglasii Hook. & Arn.,Species,Fagaceae,Beech family,,,Dicot,Tree,Perennial,L48,,False
+QUKE,70332,Quercus kelloggii,Quercus kelloggii Newberry,Species,Fagaceae,Beech family,,,Dicot,Shrub; Tree,Perennial,L48,,True
+QURU,70448,Quercus rubra,Quercus rubra L.,Species,Fagaceae,Beech family,,,Dicot,Tree,Perennial,CAN; L48,,False
+QUSH,70468,Quercus shumardii,Quercus shumardii Buckley,Species,Fagaceae,Beech family,,,Dicot,Shrub; Tree,Perennial,CAN; L48,,False
+QUWI2,70532,Quercus wislizeni,Quercus wislizeni A. DC.,Species,Fagaceae,Beech family,,,Dicot,Shrub; Tree,Perennial,L48,,False
+RACO3,39375,Ratibida columnifera,Ratibida columnifera (Nutt.) Wooton & Standl.,Species,Asteraceae,Aster family,,,Dicot,Forb/herb,Perennial,CAN; L48,,True
+RAPI,39388,Ratibida pinnata,Ratibida pinnata (Vent.) Barnhart,Species,Asteraceae,Aster family,,,Dicot,Forb/herb,Perennial,CAN; L48,,True
+RHAR4,92934,Rhus aromatica,Rhus aromatica Aiton,Species,Anacardiaceae,Sumac family,,,Dicot,Shrub,Perennial,CAN; L48,,False
+RHARA,92935,Rhus aromatica var. arenaria,Rhus aromatica Aiton var. arenaria (Greene) Fernald,Variety,Anacardiaceae,Sumac family,RHAR4,Rhus aromatica,Dicot,Shrub,Perennial,L48,,True
+RHARA2,92938,Rhus aromatica var. aromatica,Rhus aromatica Aiton var. aromatica,Variety,Anacardiaceae,Sumac family,RHAR4,Rhus aromatica,Dicot,Shrub,Perennial,CAN; L48,,True
+RHARS,92941,Rhus aromatica var. serotina,Rhus aromatica Aiton var. serotina (Greene) Rehder,Variety,Anacardiaceae,Sumac family,RHAR4,Rhus aromatica,Dicot,Shrub,Perennial,L48,,True
+RHGL,92963,Rhus glabra,Rhus glabra L.,Species,Anacardiaceae,Sumac family,,,Dicot,Shrub; Tree,Perennial,CAN; L48,,True
+RHTR,92983,Rhus trilobata,Rhus trilobata Nutt.,Species,Anacardiaceae,Sumac family,,,Dicot,Shrub,Perennial,CAN; L48,,False
+RHTRA,92984,Rhus trilobata var. anisophylla,Rhus trilobata Nutt. var. anisophylla (Greene) Jeps.,Variety,Anacardiaceae,Sumac family,RHTR,Rhus trilobata,Dicot,Shrub,Perennial,L48,,True
+RHTRP,92987,Rhus trilobata var. pilosissima,Rhus trilobata Nutt. var. pilosissima Engelm.,Variety,Anacardiaceae,Sumac family,RHTR,Rhus trilobata,Dicot,Shrub,Perennial,L48,,True
+RHTRQ,92992,Rhus trilobata var. quinata,Rhus trilobata Nutt. var. quinata (Greene) Jeps.,Variety,Anacardiaceae,Sumac family,RHTR,Rhus trilobata,Dicot,Shrub,Perennial,L48,,False
+RHTRR,92993,Rhus trilobata var. racemulosa,Rhus trilobata Nutt. var. racemulosa (Greene) F.A. Barkley,Variety,Anacardiaceae,Sumac family,RHTR,Rhus trilobata,Dicot,Shrub,Perennial,L48,,True
+RHTRS,92995,Rhus trilobata var. simplicifolia,Rhus trilobata Nutt. var. simplicifolia (Greene) F.A. Barkley,Variety,Anacardiaceae,Sumac family,RHTR,Rhus trilobata,Dicot,Shrub,Perennial,L48,,True
+RHTRT,92997,Rhus trilobata var. trilobata,Rhus trilobata Nutt. var. trilobata,Variety,Anacardiaceae,Sumac family,RHTR,Rhus trilobata,Dicot,Shrub,Perennial,CAN; L48,,True
+RIAU,88126,Ribes aureum,Ribes aureum Pursh,Species,Grossulariaceae,Currant family,,,Dicot,Shrub,Perennial,CAN; L48,CAN,False
+RIAUA,88127,Ribes aureum var. aureum,Ribes aureum Pursh var. aureum,Variety,Grossulariaceae,Currant family,RIAU,Ribes aureum,Dicot,Shrub,Perennial,CAN; L48,,True
+RIAUG,88129,Ribes aureum var. gracillimum,Ribes aureum Pursh var. gracillimum (Coville & Britton) Jeps.,Variety,Grossulariaceae,Currant family,RIAU,Ribes aureum,Dicot,Shrub,Perennial,L48,,True
+RIAUV,88131,Ribes aureum var. villosum,Ribes aureum Pursh var. villosum DC.,Variety,Grossulariaceae,Currant family,RIAU,Ribes aureum,Dicot,Shrub,Perennial,L48,CAN,True
+ROVI2,90954,Rosa virginiana,Rosa virginiana Mill.,Species,Rosaceae,Rose family,,,Dicot,Subshrub,Perennial,CAN; L48; SPM,,False
+ROVIL,90955,Rosa virginiana var. lamprophylla,Rosa virginiana Mill. var. lamprophylla (Rydb.) Fernald,Variety,Rosaceae,Rose family,ROVI2,Rosa virginiana,Dicot,Subshrub,Perennial,L48,,False
+ROVIV2,90956,Rosa virginiana var. virginiana,Rosa virginiana Mill. var. virginiana,Variety,Rosaceae,Rose family,ROVI2,Rosa virginiana,Dicot,Subshrub,Perennial,CAN; L48; SPM,,False
+ROWOG,90967,Rosa woodsii var. glabrata,Rosa woodsii Lindl. var. glabrata (Parish) Cole,Variety,Rosaceae,Rose family,ROWO,Rosa woodsii,Dicot,Subshrub,Perennial,L48,,True
+ROWOG2,90969,Rosa woodsii var. gratissima,Rosa woodsii Lindl. var. gratissima (Greene) Cole,Variety,Rosaceae,Rose family,ROWO,Rosa woodsii,Dicot,Subshrub,Perennial,L48,,True
+ROWOU,90971,Rosa woodsii var. ultramontana,Rosa woodsii Lindl. var. ultramontana (S. Watson) Jeps.,Variety,Rosaceae,Rose family,ROWO,Rosa woodsii,Dicot,Subshrub,Perennial,CAN; L48,,True
+ROWOW,90981,Rosa woodsii var. woodsii,Rosa woodsii Lindl. var. woodsii,Variety,Rosaceae,Rose family,ROWO,Rosa woodsii,Dicot,Subshrub,Perennial,AK; CAN; L48,,True
+RUID,91260,Rubus idaeus,Rubus idaeus L.,Species,Rosaceae,Rose family,,,Dicot,Subshrub,Perennial,AK; CAN; L48; SPM,AK; CAN; L48,False
+RUSP,91587,Rubus spectabilis,Rubus spectabilis Pursh,Species,Rosaceae,Rose family,,,Dicot,Subshrub; Vine,Perennial,AK; CAN; L48,,False
+SAAL5,71455,Sassafras albidum,Sassafras albidum (Nutt.) Nees,Species,Lauraceae,Laurel family,,,Dicot,Shrub; Tree,Perennial,CAN; L48,,True
+SAAM2,67526,Salix amygdaloides,Salix amygdaloides Andersson,Species,Salicaceae,Willow family,,,Dicot,Shrub; Tree,Perennial,CAN; L48,,True
+SAAP2,46394,Salvia apiana,Salvia apiana Jeps.,Species,Lamiaceae,Mint family,,,Dicot,Subshrub,Perennial,L48,,False
+SABE2,67590,Salix bebbiana,Salix bebbiana Sarg.,Species,Salicaceae,Willow family,,,Dicot,Shrub; Tree,Perennial,AK; CAN; L48,,True
+SACO6,46415,Salvia columbariae,Salvia columbariae Benth.,Species,Lamiaceae,Mint family,,,Dicot,Forb/herb,Annual,L48,,False
+SACU,15798,Sagittaria cuneata,Sagittaria cuneata Sheldon,Species,Alismataceae,Water-plantain family,,,Monocot,Forb/herb,Perennial,AK; CAN; L48,,True
+SAEX,67735,Salix exigua,Salix exigua Nutt.,Species,Salicaceae,Willow family,,,Dicot,Shrub; Tree,Perennial,CAN; L48,,True
+SAHU2,67871,Salix humilis,Salix humilis Marshall,Species,Salicaceae,Willow family,,,Dicot,Shrub,Perennial,CAN; L48,,False
+SALA2,15829,Sagittaria latifolia,Sagittaria latifolia Willd.,Species,Alismataceae,Water-plantain family,,,Monocot,Forb/herb,Perennial,CAN; L48; PR,HI,True
+SALU,67956,Salix lucida,Salix lucida Muhl.,Species,Salicaceae,Willow family,,,Dicot,Shrub; Tree,Perennial,AK; CAN; L48; SPM,,False
+SALUL,67966,Salix lucida ssp. lasiandra,Salix lucida Muhl. ssp. lasiandra (Benth.) A.E. Murray,Subspecies,Salicaceae,Willow family,SALU,Salix lucida,Dicot,Shrub; Tree,Perennial,AK; CAN; L48,,True
+SAMI8,16772,Sabal minor,Sabal minor (Jacq.) Pers.,Species,Arecaceae,Palm family,,,Monocot,Shrub; Tree,Perennial,L48,,True
+SANIC4,42834,Sambucus nigra ssp. canadensis,Sambucus nigra L. ssp. canadensis (L.) R. Bolli,Subspecies,Caprifoliaceae,Honeysuckle family,SANI4,Sambucus nigra,Dicot,Shrub; Tree,Perennial,CAN; L48; PR,HI; PB; VI,True
+SANIC5,42843,Sambucus nigra ssp. cerulea,Sambucus nigra L. ssp. cerulea (Raf.) R. Bolli,Subspecies,Caprifoliaceae,Honeysuckle family,SANI4,Sambucus nigra,Dicot,Shrub; Tree,Perennial,CAN; L48,,True
+SAPA,16778,Sabal palmetto,Sabal palmetto (Walter) Lodd. ex Schult. & Schult. f.,Species,Arecaceae,Palm family,,,Monocot,Tree,Perennial,L48,,True
+SASI2,68306,Salix sitchensis,Salix sitchensis Sanson ex Bong.,Species,Salicaceae,Willow family,,,Dicot,Shrub; Tree,Perennial,AK; CAN; L48,,True
+SCACO2,19611,Schoenoplectus acutus var. occidentalis,Schoenoplectus acutus (Muhl. ex Bigelow) Á. Löve & D. Löve var. occidentalis (S. Watson) S.G. Sm.,Variety,Cyperaceae,Sedge family,SCAC3,Schoenoplectus acutus,Monocot,Graminoid,Perennial,CAN; L48,,True
+SCAM6,19616,Schoenoplectus americanus,Schoenoplectus americanus (Pers.) Volkart ex Schinz & R. Keller,Species,Cyperaceae,Sedge family,,,Monocot,Graminoid,Perennial,AK; CAN; L48; PR; VI,,True
+SCCA11,19622,Schoenoplectus californicus,Schoenoplectus californicus (C.A. Mey.) Palla,Species,Cyperaceae,Sedge family,,,Monocot,Graminoid,Perennial,L48,HI,True
+SCCY,19736,Scirpus cyperinus,Scirpus cyperinus (L.) Kunth,Species,Cyperaceae,Sedge family,,,Monocot,Graminoid,Perennial,CAN; L48; SPM,,True
+SCTA2,19669,Schoenoplectus tabernaemontani,Schoenoplectus tabernaemontani (C.C. Gmel.) Palla,Species,Cyperaceae,Sedge family,,,Monocot,Graminoid,Perennial,AK; CAN; HI; L48; PR; SPM; VI,,True
+SERE2,16785,Serenoa repens,Serenoa repens (W. Bartram) Small,Species,Arecaceae,Palm family,,,Monocot,Shrub; Tree,Perennial,L48,,True
+SHCA,87008,Shepherdia canadensis,Shepherdia canadensis (L.) Nutt.,Species,Elaeagnaceae,Oleaster family,,,Dicot,Shrub,Perennial,AK; CAN; L48,,True
+SIPE2,39867,Silphium perfoliatum,Silphium perfoliatum L.,Species,Asteraceae,Aster family,,,Dicot,Forb/herb,Perennial,CAN; L48,,False
+SIPEC2,39868,Silphium perfoliatum var. connatum,Silphium perfoliatum L. var. connatum (L.) Cronquist,Variety,Asteraceae,Aster family,SIPE2,Silphium perfoliatum,Dicot,Forb/herb,Perennial,L48,,True
+SIPEP,39872,Silphium perfoliatum var. perfoliatum,Silphium perfoliatum L. var. perfoliatum,Variety,Asteraceae,Aster family,SIPE2,Silphium perfoliatum,Dicot,Forb/herb,Perennial,CAN; L48,,False
+SPAI,25805,Sporobolus airoides,Sporobolus airoides (Torr.) Torr.,Species,Poaceae,Grass family,,,Monocot,Graminoid,Perennial,CAN; L48,,True
+SPAM,26962,Sparganium americanum,Sparganium americanum Nutt.,Species,Sparganiaceae,Bur-reed family,,,Monocot,Forb/herb,Perennial,CAN; L48; SPM,,False
+SPAN,26963,Sparganium androcladum,Sparganium androcladum (Engelm.) Morong,Species,Sparganiaceae,Bur-reed family,,,Monocot,Forb/herb,Perennial,CAN; L48,,True
+SPAN2,26965,Sparganium angustifolium,Sparganium angustifolium Michx.,Species,Sparganiaceae,Bur-reed family,,,Monocot,Forb/herb,Perennial,AK; CAN; GL; L48; SPM,,True
+SPER,26975,Sparganium erectum,Sparganium erectum L.,Species,Sparganiaceae,Bur-reed family,,,Monocot,Forb/herb,Perennial,,L48,False
+SPERS2,26976,Sparganium erectum ssp. stoloniferum,Sparganium erectum L. ssp. stoloniferum (Graebn.) H. Hara,Subspecies,Sparganiaceae,Bur-reed family,SPER,Sparganium erectum,Monocot,Forb/herb,Perennial,,L48,True
+SPEU,26979,Sparganium eurycarpum,Sparganium eurycarpum Engelm.,Species,Sparganiaceae,Bur-reed family,,,Monocot,Forb/herb,Perennial,CAN; L48; SPM,,True
+SPFL,26982,Sparganium fluctuans,Sparganium fluctuans (Engelm. ex Morong) B.L. Rob.,Species,Sparganiaceae,Bur-reed family,,,Monocot,Forb/herb,Perennial,CAN; L48,,True
+SPGL,26984,Sparganium glomeratum,Sparganium glomeratum (Beurling ex Laest.) L. Neum.,Species,Sparganiaceae,Bur-reed family,,,Monocot,Forb/herb,Perennial,CAN; L48,,True
+SPHY,26986,Sparganium hyperboreum,Sparganium hyperboreum Beurling ex Laest.,Species,Sparganiaceae,Bur-reed family,,,Monocot,Forb/herb,Perennial,AK; CAN; GL; SPM,,False
+SPNA,26987,Sparganium natans,Sparganium natans L.,Species,Sparganiaceae,Bur-reed family,,,Monocot,Forb/herb,Perennial,AK; CAN; L48; SPM,,True
+STHE9,82571,Strophostyles helvola,Strophostyles helvola (L.) Elliott,Species,Fabaceae,Pea family,,,Dicot,Forb/herb; Vine,Annual,CAN; L48,,True
+SYAL,42887,Symphoricarpos albus,Symphoricarpos albus (L.) S.F. Blake,Species,Caprifoliaceae,Honeysuckle family,,,Dicot,Shrub; Subshrub,Perennial,AK; CAN; L48,,False
+SYLAL4,40736,Symphyotrichum lanceolatum ssp. lanceolatum var. lanceolatum,Symphyotrichum lanceolatum (Willd.) G.L. Nesom ssp. lanceolatum var. lanceolatum,Variety,Asteraceae,Aster family,SYLA6,Symphyotrichum lanceolatum,Dicot,Forb/herb,Perennial,CAN; L48,,True
+SYNO2,40770,Symphyotrichum novae-angliae,Symphyotrichum novae-angliae (L.) G.L. Nesom,Species,Asteraceae,Aster family,,,Dicot,Forb/herb,Perennial,CAN; L48,,True
+SYNON,40782,Symphyotrichum novi-belgii var. novi-belgii,Symphyotrichum novi-belgii (L.) G.L. Nesom var. novi-belgii,Variety,Asteraceae,Aster family,SYNO3,Symphyotrichum novi-belgii,Dicot,Forb/herb,Perennial,CAN; L48; SPM,,True
+SYVU,49903,Syringa vulgaris,Syringa vulgaris L.,Species,Oleaceae,Olive family,,,Dicot,Shrub,Perennial,,CAN; L48,False
+THOC2,15299,Thuja occidentalis,Thuja occidentalis L.,Species,Cupressaceae,Cypress family,,,Gymnosperm,Tree,Perennial,CAN; L48,,True
+THPL,15304,Thuja plicata,Thuja plicata Donn ex D. Don,Species,Cupressaceae,Cypress family,,,Gymnosperm,Tree,Perennial,AK; CAN; L48,,False
+TIAM,66729,Tilia americana,Tilia americana L.,Species,Tiliaceae,Linden family,,,Dicot,Tree,Perennial,CAN; L48,CAN,False
+TIAMA,66730,Tilia americana var. americana,Tilia americana L. var. americana,Variety,Tiliaceae,Linden family,TIAM,Tilia americana,Dicot,Tree,Perennial,CAN; L48,,True
+TIAMC,66737,Tilia americana var. caroliniana,Tilia americana L. var. caroliniana (Mill.) Castigl.,Variety,Tiliaceae,Linden family,TIAM,Tilia americana,Dicot,Tree,Perennial,L48,,True
+TIAMH,66751,Tilia americana var. heterophylla,Tilia americana L. var. heterophylla (Vent.) Loudon,Variety,Tiliaceae,Linden family,TIAM,Tilia americana,Dicot,Tree,Perennial,L48,CAN,True
+TIUS,30962,Tillandsia usneoides,Tillandsia usneoides (L.) L.,Species,Bromeliaceae,Bromeliad family,,,Monocot,Forb/herb; Vine,Perennial,L48; PR; VI,,True
+TRHY3,29301,Triteleia hyacinthina,Triteleia hyacinthina (Lindl.) Greene,Species,Liliaceae,Lily family,,,Monocot,Forb/herb,Perennial,CAN; L48,,True
+TRIX,29306,Triteleia ixioides,Triteleia ixioides (W.T. Aiton) Greene,Species,Liliaceae,Lily family,,,Monocot,Forb/herb,Perennial,L48,,False
+TRLA16,29325,Triteleia laxa,Triteleia laxa Benth.,Species,Liliaceae,Lily family,,,Monocot,Forb/herb,Perennial,L48,,True
+TRLA4,46921,Trichostema lanceolatum,Trichostema lanceolatum Benth.,Species,Lamiaceae,Mint family,,,Dicot,Forb/herb,Annual,L48,,False
+TRVI,17027,Tradescantia virginiana,Tradescantia virginiana L.,Species,Commelinaceae,Spiderwort family,,,Monocot,Forb/herb,Perennial,L48,CAN,True
+TRWO,83201,Trifolium wormskioldii,Trifolium wormskioldii Lehm.,Species,Fabaceae,Pea family,,,Dicot,Forb/herb,Annual; Perennial,CAN; L48,,True
+TSCA,15604,Tsuga canadensis,Tsuga canadensis (L.) Carrière,Species,Pinaceae,Pine family,,,Gymnosperm,Tree,Perennial,CAN; L48,,False
+TSHE,15606,Tsuga heterophylla,Tsuga heterophylla (Raf.) Sarg.,Species,Pinaceae,Pine family,,,Gymnosperm,Tree,Perennial,AK; CAN; L48,,False
+TYAN,26993,Typha angustifolia,Typha angustifolia L.,Species,Typhaceae,Cat-tail family,,,Monocot,Forb/herb,Perennial,CAN; L48,L48,True
+TYDO,26998,Typha domingensis,Typha domingensis Pers.,Species,Typhaceae,Cat-tail family,,,Monocot,Forb/herb,Perennial,L48; PR; VI,HI,True
+TYLA,27001,Typha latifolia,Typha latifolia L.,Species,Typhaceae,Cat-tail family,,,Monocot,Forb/herb,Perennial,AK; CAN; L48,HI,False
+ULPU,71003,Ulmus pumila,Ulmus pumila L.,Species,Ulmaceae,Elm family,,,Dicot,Shrub; Tree,Perennial,,CAN; L48,False
+ULRU,71006,Ulmus rubra,Ulmus rubra Muhl.,Species,Ulmaceae,Elm family,,,Dicot,Tree,Perennial,CAN; L48,,True
+UMCA,71463,Umbellularia californica,Umbellularia californica (Hook. & Arn.) Nutt.,Species,Lauraceae,Laurel family,,,Dicot,Shrub; Tree,Perennial,L48,,False
+VADE,65459,Vaccinium deliciosum,Vaccinium deliciosum Piper,Species,Ericaceae,Heath family,,,Dicot,Shrub; Subshrub,Perennial,CAN; L48,,False
+VAME,65485,Vaccinium membranaceum,Vaccinium membranaceum Douglas ex Torr.,Species,Ericaceae,Heath family,,,Dicot,Shrub,Perennial,CAN; L48,,True
+VAOV2,65502,Vaccinium ovatum,Vaccinium ovatum Pursh,Species,Ericaceae,Heath family,,,Dicot,Shrub; Subshrub,Perennial,CAN; L48,,True
+VAOX,65504,Vaccinium oxycoccos,Vaccinium oxycoccos L.,Species,Ericaceae,Heath family,,,Dicot,Shrub; Subshrub,Perennial,AK; CAN; GL; L48; SPM,,True
+VAPA,65522,Vaccinium parvifolium,Vaccinium parvifolium Sm.,Species,Ericaceae,Heath family,,,Dicot,Shrub,Perennial,AK; CAN; L48,,False
+VASC,65539,Vaccinium scoparium,Vaccinium scoparium Leiberg ex Coville,Species,Ericaceae,Heath family,,,Dicot,Shrub; Subshrub,Perennial,CAN; L48,,False
+VIOPA2,43003,Viburnum opulus var. americanum,Viburnum opulus L. var. americanum Aiton,Variety,Caprifoliaceae,Honeysuckle family,VIOP,Viburnum opulus,Dicot,Shrub; Tree,Perennial,CAN; L48; SPM,,True
+WAFI,16803,Washingtonia filifera,Washingtonia filifera (Linden ex André) H. Wendl.,Species,Arecaceae,Palm family,,,Monocot,Tree,Perennial,L48,VI,True
+YUFI,27210,Yucca filamentosa,Yucca filamentosa L.,Species,Agavaceae,Century-plant family,,,Monocot,Forb/herb; Shrub; Subshrub,Perennial,L48,,True
+ZAAM,93609,Zanthoxylum americanum,Zanthoxylum americanum Mill.,Species,Rutaceae,Rue family,,,Dicot,Shrub; Tree,Perennial,CAN; L48,,False
+ZAPU,15670,Zamia pumila,Zamia pumila L.,Species,Zamiaceae,Sago-palm family,,,Gymnosperm,Subshrub,Perennial,L48; PR,,False
