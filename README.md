@@ -2,7 +2,7 @@
 
 Pipeline that collects, cleans, and loads ethnobotanical uses and plant distribution data for the 259 plants on the USDA Culturally Significant Plants (CSP) list into a SQLite database (`ethnobotany.db`) and Parquet exports.
 
-Published dataset on Hugging Face: `<HF_DATASET_URL>`
+Published dataset on Hugging Face: https://huggingface.co/datasets/larawashington/usda-csp-ethnobotany
 
 ## Repository layout
 
