@@ -3,8 +3,7 @@
 Every request goes through `cached_get` / `cached_post`:
 
 * The raw response body is saved to `data/raw/cache/` the first time.
-* Later calls with the same request read the file instead of hitting the site
-  (so re-running a notebook is fast, offline-safe, and polite).
+* Later calls with the same request read the file instead of hitting the site.
 * Real network hits wait `DELAY` seconds first and retry on timeouts / 5xx.
 
 Both functions return the response body as a **string**. You decide how to

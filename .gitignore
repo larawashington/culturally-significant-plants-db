@@ -4,12 +4,10 @@ data/raw/cache/
 hf_upload/
 export/
 
-# local-only folders
+#local-only
+docs/
 archive/
-pdfs/
 plant-silhouettes/
-
-# notebook / editor / OS clutter
 .ipynb_checkpoints/
 __pycache__/
 .DS_Store

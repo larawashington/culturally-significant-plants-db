@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1960" height="1200" viewBox="0 0 1960 1200" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1960" height="1060" viewBox="0 0 1960 1060" font-family="Helvetica, Arial, sans-serif">
 <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker></defs>
 <rect width="100%" height="100%" fill="#fff"/>
 <text x="50" y="68" font-size="20" text-anchor="start" font-weight="normal" fill="#111">plant_name</text>
-<text x="174.0" y="68" font-size="14" text-anchor="start" font-weight="normal" fill="#666" font-style="italic">lookup · 994 rows</text>
+<text x="174.0" y="68" font-size="14" text-anchor="start" font-weight="normal" fill="#666" font-style="italic">lookup · 994 rows · synonyms &amp; aliases</text>
 <rect x="50" y="80" width="365" height="34" fill="#dedede"/>
 <rect x="50" y="80" width="365" height="136" fill="none" stroke="#333" stroke-width="1.2"/>
 <line x1="50" y1="114" x2="415" y2="114" stroke="#333" stroke-width="1"/>
@@ -23,7 +23,7 @@
 <text x="237.5" y="205.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Alnus rubra</text>
 <text x="367.5" y="205.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">accepted</text>
 <text x="480" y="68" font-size="20" text-anchor="start" font-weight="normal" fill="#111">plant</text>
-<text x="545.0" y="68" font-size="14" text-anchor="start" font-weight="normal" fill="#666" font-style="italic">dimension · 273 rows (259 CSP + 14 parent)</text>
+<text x="545.0" y="68" font-size="14" text-anchor="start" font-weight="normal" fill="#666" font-style="italic">dimension · 273 rows (259 CSP + 14 parent species)</text>
 <rect x="480" y="80" width="825" height="34" fill="#dedede"/>
 <rect x="480" y="80" width="825" height="170" fill="none" stroke="#333" stroke-width="1.2"/>
 <line x1="480" y1="114" x2="1305" y2="114" stroke="#333" stroke-width="1"/>
@@ -72,7 +72,7 @@
 <text x="1167.5" y="239.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">1</text>
 <text x="1252.5" y="239.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">COSE16</text>
 <text x="1420" y="68" font-size="20" text-anchor="start" font-weight="normal" fill="#111">plant_place</text>
-<text x="1550.6" y="68" font-size="14" text-anchor="start" font-weight="normal" fill="#666" font-style="italic">bridge · 107,770 rows · plant × place</text>
+<text x="1550.6" y="68" font-size="14" text-anchor="start" font-weight="normal" fill="#666" font-style="italic">bridge · 107,770 rows · plant × place range</text>
 <rect x="1420" y="80" width="200" height="34" fill="#dedede"/>
 <rect x="1420" y="80" width="200" height="136" fill="none" stroke="#333" stroke-width="1.2"/>
 <line x1="1420" y1="114" x2="1620" y2="114" stroke="#333" stroke-width="1"/>
@@ -160,7 +160,7 @@
 <text x="542.5" y="495.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">exact</text>
 <text x="747.5" y="495.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">“…decoction of bark taken for colds.”</text>
 <text x="50" y="638" font-size="20" text-anchor="start" font-weight="normal" fill="#111">tribe</text>
-<text x="115.0" y="638" font-size="14" text-anchor="start" font-weight="normal" fill="#666" font-style="italic">dimension · 237 entries → 191 nations</text>
+<text x="115.0" y="638" font-size="14" text-anchor="start" font-weight="normal" fill="#666" font-style="italic">dimension · 237 NAEB entries → 191 nations</text>
 <rect x="50" y="650" width="345" height="34" fill="#dedede"/>
 <rect x="50" y="650" width="345" height="102" fill="none" stroke="#333" stroke-width="1.2"/>
 <line x1="50" y1="684" x2="395" y2="684" stroke="#333" stroke-width="1"/>
@@ -214,82 +214,76 @@
 <text x="1115.0" y="741.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Holmes, E.M.</text>
 <text x="1212.5" y="741.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">1884</text>
 <text x="1382.5" y="741.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Medicinal Plants Used by Cree…</text>
-<text x="60" y="853" font-size="20" text-anchor="start" font-weight="normal" fill="#111">v_shared_use</text>
-<text x="203.2" y="853" font-size="14" text-anchor="start" font-weight="normal" fill="#666" font-style="italic">view · 11,552 pairs · same tribe + use_type</text>
-<rect x="60" y="865" width="520" height="34" fill="#dedede"/>
-<rect x="60" y="865" width="520" height="68" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4"/>
-<line x1="60" y1="899" x2="580" y2="899" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
-<line x1="155" y1="865" x2="155" y2="933" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
-<line x1="235" y1="865" x2="235" y2="933" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
-<line x1="315" y1="865" x2="315" y2="933" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
-<line x1="410" y1="865" x2="410" y2="933" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
-<line x1="495" y1="865" x2="495" y2="933" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
-<text x="107.5" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">plant_a</text>
-<text x="195.0" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">plant_b</text>
-<text x="275.0" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">tribe_id</text>
-<text x="362.5" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">use_type_id</text>
-<text x="452.5" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">n_uses_a</text>
-<text x="537.5" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">n_uses_b</text>
-<text x="107.5" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">ALRU2</text>
-<text x="195.0" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">TSHE</text>
-<text x="275.0" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">166</text>
-<text x="362.5" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">25</text>
-<text x="452.5" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">1</text>
-<text x="537.5" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">1</text>
-<text x="660" y="853" font-size="20" text-anchor="start" font-weight="normal" fill="#111">v_co_ingredient</text>
-<text x="837.0" y="853" font-size="14" text-anchor="start" font-weight="normal" fill="#666" font-style="italic">view · 32 pairs · co-mentioned in use.notes</text>
-<rect x="660" y="865" width="535" height="34" fill="#dedede"/>
-<rect x="660" y="865" width="535" height="68" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4"/>
-<line x1="660" y1="899" x2="1195" y2="899" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
-<line x1="755" y1="865" x2="755" y2="933" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
-<line x1="835" y1="865" x2="835" y2="933" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
-<line x1="915" y1="865" x2="915" y2="933" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
-<line x1="1045" y1="865" x2="1045" y2="933" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
-<text x="707.5" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">use_id</text>
-<text x="795.0" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">plant_a</text>
-<text x="875.0" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">plant_b</text>
-<text x="980.0" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">source_plant_id</text>
-<text x="1120.0" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">mentioned_plant_id</text>
-<text x="707.5" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">2542</text>
-<text x="795.0" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">ALRU2</text>
-<text x="875.0" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">TSHE</text>
-<text x="980.0" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">ALRU2</text>
-<text x="1120.0" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">TSHE</text>
-<text x="360" y="1033" font-size="20" text-anchor="start" font-weight="normal" fill="#111">v_plant_connection</text>
-<text x="570.8" y="1033" font-size="14" text-anchor="start" font-weight="normal" fill="#666" font-style="italic">view · 11,584 rows · UNION ALL of both views</text>
-<rect x="360" y="1045" width="575" height="34" fill="#dedede"/>
-<rect x="360" y="1045" width="575" height="102" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4"/>
-<line x1="360" y1="1079" x2="935" y2="1079" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
-<line x1="360" y1="1113" x2="935" y2="1113" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
-<line x1="455" y1="1045" x2="455" y2="1147" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
-<line x1="535" y1="1045" x2="535" y2="1147" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
-<line x1="665" y1="1045" x2="665" y2="1147" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
-<line x1="745" y1="1045" x2="745" y2="1147" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
-<line x1="840" y1="1045" x2="840" y2="1147" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
-<text x="407.5" y="1068.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">plant_a</text>
-<text x="495.0" y="1068.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">plant_b</text>
-<text x="600.0" y="1068.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">connection_type</text>
-<text x="705.0" y="1068.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">tribe_id</text>
-<text x="792.5" y="1068.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">use_type_id</text>
-<text x="887.5" y="1068.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">use_id</text>
-<text x="407.5" y="1102.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">ALRU2</text>
-<text x="495.0" y="1102.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">TSHE</text>
-<text x="600.0" y="1102.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">shared_use</text>
-<text x="705.0" y="1102.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">166</text>
-<text x="792.5" y="1102.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">25</text>
-<text x="887.5" y="1102.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">—</text>
-<text x="407.5" y="1136.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">ALRU2</text>
-<text x="495.0" y="1136.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">TSHE</text>
-<text x="600.0" y="1136.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">co_ingredient</text>
-<text x="705.0" y="1136.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">166</text>
-<text x="792.5" y="1136.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">25</text>
-<text x="887.5" y="1136.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">2542</text>
-<rect x="1260" y="870" width="640" height="66" fill="none" stroke="#888" stroke-dasharray="3 4"/>
-<text x="1278" y="896" font-size="15" text-anchor="start" font-weight="normal" fill="#555">use ↛ plant_place — no direct join</text>
-<text x="1278" y="919" font-size="14" text-anchor="start" font-weight="normal" fill="#888" font-style="italic">NAEB uses have no location; plant_place records botanical range only</text>
-<rect x="1260" y="965" width="640" height="66" fill="none" stroke="#888" stroke-dasharray="3 4"/>
-<text x="1278" y="991" font-size="15" text-anchor="start" font-weight="normal" fill="#555">plant-silhouettes/ — paused visual layer (separate folder)</text>
-<text x="1278" y="1014" font-size="14" text-anchor="start" font-weight="normal" fill="#888" font-style="italic">259 CSP silhouettes · 132 picked · joins on plant_id when rendered</text>
+<text x="50" y="853" font-size="20" text-anchor="start" font-weight="normal" fill="#111">v_shared_use</text>
+<text x="193.2" y="853" font-size="14" text-anchor="start" font-weight="normal" fill="#666" font-style="italic">view · 11,552 pairs · same tribe + use_type</text>
+<rect x="50" y="865" width="520" height="34" fill="#dedede"/>
+<rect x="50" y="865" width="520" height="68" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="50" y1="899" x2="570" y2="899" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
+<line x1="145" y1="865" x2="145" y2="933" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
+<line x1="225" y1="865" x2="225" y2="933" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
+<line x1="305" y1="865" x2="305" y2="933" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
+<line x1="400" y1="865" x2="400" y2="933" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
+<line x1="485" y1="865" x2="485" y2="933" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="97.5" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">plant_a</text>
+<text x="185.0" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">plant_b</text>
+<text x="265.0" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">tribe_id</text>
+<text x="352.5" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">use_type_id</text>
+<text x="442.5" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">n_uses_a</text>
+<text x="527.5" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">n_uses_b</text>
+<text x="97.5" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">ALRU2</text>
+<text x="185.0" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">TSHE</text>
+<text x="265.0" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">166</text>
+<text x="352.5" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">25</text>
+<text x="442.5" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">1</text>
+<text x="527.5" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">1</text>
+<text x="640" y="853" font-size="20" text-anchor="start" font-weight="normal" fill="#111">v_co_ingredient</text>
+<text x="817.0" y="853" font-size="14" text-anchor="start" font-weight="normal" fill="#666" font-style="italic">view · 32 pairs · co-mentioned in use.notes</text>
+<rect x="640" y="865" width="535" height="34" fill="#dedede"/>
+<rect x="640" y="865" width="535" height="68" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="640" y1="899" x2="1175" y2="899" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
+<line x1="735" y1="865" x2="735" y2="933" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
+<line x1="815" y1="865" x2="815" y2="933" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
+<line x1="895" y1="865" x2="895" y2="933" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
+<line x1="1025" y1="865" x2="1025" y2="933" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="687.5" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">use_id</text>
+<text x="775.0" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">plant_a</text>
+<text x="855.0" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">plant_b</text>
+<text x="960.0" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">source_plant_id</text>
+<text x="1100.0" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">mentioned_plant_id</text>
+<text x="687.5" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">2542</text>
+<text x="775.0" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">ALRU2</text>
+<text x="855.0" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">TSHE</text>
+<text x="960.0" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">ALRU2</text>
+<text x="1100.0" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">TSHE</text>
+<text x="1275" y="853" font-size="20" text-anchor="start" font-weight="normal" fill="#111">v_plant_connection</text>
+<text x="1485.8" y="853" font-size="14" text-anchor="start" font-weight="normal" fill="#666" font-style="italic">view · 11,584 rows · UNION ALL of both views</text>
+<rect x="1275" y="865" width="575" height="34" fill="#dedede"/>
+<rect x="1275" y="865" width="575" height="102" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="1275" y1="899" x2="1850" y2="899" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
+<line x1="1275" y1="933" x2="1850" y2="933" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
+<line x1="1370" y1="865" x2="1370" y2="967" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
+<line x1="1450" y1="865" x2="1450" y2="967" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
+<line x1="1580" y1="865" x2="1580" y2="967" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
+<line x1="1660" y1="865" x2="1660" y2="967" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
+<line x1="1755" y1="865" x2="1755" y2="967" stroke="#333" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="1322.5" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">plant_a</text>
+<text x="1410.0" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">plant_b</text>
+<text x="1515.0" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">connection_type</text>
+<text x="1620.0" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">tribe_id</text>
+<text x="1707.5" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">use_type_id</text>
+<text x="1802.5" y="888.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">use_id</text>
+<text x="1322.5" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">ALRU2</text>
+<text x="1410.0" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">TSHE</text>
+<text x="1515.0" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">co_ingredient</text>
+<text x="1620.0" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">166</text>
+<text x="1707.5" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">25</text>
+<text x="1802.5" y="922.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">2542</text>
+<text x="1322.5" y="956.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">ALRU2</text>
+<text x="1410.0" y="956.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">TSHE</text>
+<text x="1515.0" y="956.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">shared_use</text>
+<text x="1620.0" y="956.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">166</text>
+<text x="1707.5" y="956.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">25</text>
+<text x="1802.5" y="956.12" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">—</text>
 <circle cx="140.0" cy="199.0" r="3.6" fill="#111"/>
 <path d="M140,199 C140,285 385,285 425,205 C445,165 430,124 476,124" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
 <circle cx="1292.0" cy="233.0" r="3.6" fill="#111"/>
@@ -308,13 +302,13 @@
 <path d="M386,489 C386,555 454,585 458,665 C460,710 458,735 491,735" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
 <circle cx="465.0" cy="489.0" r="3.6" fill="#111"/>
 <path d="M465,489 C525,570 895,540 918,630 C928,670 910,735 961,735" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
-<circle cx="72.0" cy="916.0" r="3.6" fill="#111"/>
-<path d="M72.0,916.0 C16.0,875.0 16.0,421.0 46.0,421.0" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)" stroke-dasharray="6 4"/>
-<circle cx="672.0" cy="916.0" r="3.6" fill="#111"/>
-<path d="M672,916 C595,916 595,805 660,805 C780,805 885,805 885,740 L885,510" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)" stroke-dasharray="6 4"/>
-<circle cx="372.0" cy="1096.0" r="3.6" fill="#111"/>
-<path d="M372.0,1096.0 C280.0,1065.0 280.0,995.0 280.0,937.0" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)" stroke-dasharray="6 4"/>
-<circle cx="922.0" cy="1130.0" r="3.6" fill="#111"/>
-<path d="M922.0,1130.0 C985.0,1105.0 925.0,1005.0 925.0,937.0" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)" stroke-dasharray="6 4"/>
-<text x="40" y="1180" font-size="13" fill="#888">Ethnobotany of USDA Culturally Significant Plants · ethnobotany.db data model. Real sample rows shown (key columns; 11 indexes omitted). Dashed = SQL views; dotted = query &amp; project notes.</text>
+<circle cx="62.0" cy="916.0" r="3.6" fill="#111"/>
+<path d="M62.0,916.0 C14.0,875.0 14.0,421.0 46.0,421.0" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)" stroke-dasharray="6 4"/>
+<circle cx="652.0" cy="916.0" r="3.6" fill="#111"/>
+<path d="M652,916 C590,916 590,805 645,805 C775,805 885,805 885,740 L885,510" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)" stroke-dasharray="6 4"/>
+<circle cx="1288.0" cy="916.0" r="3.6" fill="#111"/>
+<path d="M1288.0,916.0 C1235.0,916.0 1215.0,916.0 1179.0,916.0" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)" stroke-dasharray="6 4"/>
+<circle cx="1288.0" cy="950.0" r="3.6" fill="#111"/>
+<path d="M1288,950 C1230,950 1230,992 1170,992 L355,992 C310,992 310,975 310,937" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)" stroke-dasharray="6 4"/>
+<text x="40" y="1040" font-size="13" fill="#888">Ethnobotany of USDA Culturally Significant Plants · ethnobotany.db relational model (8 tables, 11 indexes, 3 views). Real sample rows shown; key columns displayed. Dashed = derived SQL views.</text>
 </svg>
