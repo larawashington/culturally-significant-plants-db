@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="690" viewBox="0 0 1650 690" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#111">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="40" y="50" font-size="20">1 · collect</text>
+<text x="40" y="72" font-size="14" fill="#666" font-style="italic">remote APIs &amp; HTML → data/raw/</text>
+<text x="420" y="50" font-size="20">2 · clean &amp; normalize</text>
+<text x="420" y="72" font-size="14" fill="#666" font-style="italic">notebooks/02_clean.ipynb → data/clean/</text>
+<text x="820" y="50" font-size="20">3 · build &amp; query</text>
+<text x="820" y="72" font-size="14" fill="#666" font-style="italic">schema.sql + notebooks/03_database.ipynb</text>
+<text x="1335" y="50" font-size="20">4 · publish &amp; export</text>
+<text x="1335" y="72" font-size="14" fill="#666" font-style="italic">GitHub (code) · Hugging Face (data)</text>
+<rect x="40" y="100" width="310" height="155" fill="none" stroke="#888" stroke-dasharray="3 4"/>
+<text x="56" y="130">USDA PLANTS + BRIT NAEB</text>
+<text x="56" y="158" font-size="14" fill="#555">USDA API: 259 CSP, profiles, synonyms</text>
+<text x="56" y="180" font-size="14" fill="#555">USDA API: 107.8k distribution rows</text>
+<text x="56" y="202" font-size="14" fill="#555">NAEB site: 4,260 species, 9,876 uses</text>
+<text x="56" y="232" font-size="13" fill="#888" font-family="Menlo, monospace">plants.usda.gov · naeb.brit.org</text>
+<rect x="40" y="295" width="310" height="129" fill="none" stroke="#333"/>
+<text x="56" y="325">notebooks/01_collect.ipynb</text>
+<text x="56" y="352" font-size="14" fill="#555">helpers.py cached HTTP (resumable)</text>
+<text x="56" y="374" font-size="14" fill="#555">writes 8 raw CSVs → data/raw/</text>
+<text x="56" y="396" font-size="14" fill="#555">9,876 note pages (~3h cold cache)</text>
+<path d="M195,257 L195,291" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="204" y="279" font-size="13" fill="#666">fetch</text>
+<g font-size="14">
+  <rect x="420" y="100" width="325" height="36" fill="#dedede" stroke="#333"/>
+  <text x="436" y="123" font-family="Menlo, monospace">data/clean/</text>
+  <text x="729" y="123" text-anchor="end" fill="#666" font-style="italic">8 tidy CSVs</text>
+  <rect x="420" y="136" width="325" height="36" fill="none" stroke="#333"/>
+  <text x="436" y="159" font-family="Menlo, monospace">plant.csv</text>
+  <text x="729" y="159" text-anchor="end" fill="#666" font-style="italic">dim · 273</text>
+  <rect x="420" y="172" width="325" height="36" fill="none" stroke="#333"/>
+  <text x="436" y="195" font-family="Menlo, monospace">plant_name.csv</text>
+  <text x="729" y="195" text-anchor="end" fill="#666" font-style="italic">lookup · 994</text>
+  <rect x="420" y="208" width="325" height="36" fill="none" stroke="#333"/>
+  <text x="436" y="231" font-family="Menlo, monospace">tribe.csv</text>
+  <text x="729" y="231" text-anchor="end" fill="#666" font-style="italic">dim · 235</text>
+  <rect x="420" y="244" width="325" height="36" fill="none" stroke="#333"/>
+  <text x="436" y="267" font-family="Menlo, monospace">source.csv</text>
+  <text x="729" y="267" text-anchor="end" fill="#666" font-style="italic">dim · 185</text>
+  <rect x="420" y="280" width="325" height="36" fill="none" stroke="#333"/>
+  <text x="436" y="303" font-family="Menlo, monospace">use_type.csv</text>
+  <text x="729" y="303" text-anchor="end" fill="#666" font-style="italic">dim · 177</text>
+  <rect x="420" y="316" width="325" height="36" fill="none" stroke="#333"/>
+  <text x="436" y="339" font-family="Menlo, monospace">place.csv</text>
+  <text x="729" y="339" text-anchor="end" fill="#666" font-style="italic">dim · 3,177</text>
+  <rect x="420" y="352" width="325" height="36" fill="none" stroke="#333"/>
+  <text x="436" y="375" font-family="Menlo, monospace">plant_place.csv</text>
+  <text x="729" y="375" text-anchor="end" fill="#666" font-style="italic">bridge · 107.8k</text>
+  <rect x="420" y="388" width="325" height="36" fill="none" stroke="#333"/>
+  <text x="436" y="411" font-family="Menlo, monospace">use.csv</text>
+  <text x="729" y="411" text-anchor="end" fill="#666" font-style="italic">fact · 9,862</text>
+</g>
+<text x="420" y="446" font-size="13" fill="#666">text repair · exact / synonym / broader match</text>
+<text x="420" y="466" font-size="13" fill="#666">235 tribes → 191 nations · county → state FIPS</text>
+<path d="M352,360 C384,360 384,260 416,260" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="358" y="382" font-size="13" fill="#666">02_clean</text>
+<rect x="820" y="100" width="415" height="174" fill="#f6f6f6" stroke="#333"/>
+<text x="836" y="124" font-size="13" fill="#666" font-family="Menlo, monospace">schema.sql · 8 tables · 11 indexes · 3 views</text>
+<g font-family="Menlo, monospace" font-size="13" xml:space="preserve">
+  <text x="836" y="154">PRAGMA foreign_keys = ON;</text>
+  <text x="836" y="180">CREATE VIEW v_shared_use      <tspan fill="#888">-- 11,552 pairs</tspan></text>
+  <text x="836" y="202">CREATE VIEW v_co_ingredient   <tspan fill="#888">-- 32 pairs</tspan></text>
+  <text x="836" y="224">CREATE VIEW v_plant_connection <tspan fill="#888">-- 11,584 rows</tspan></text>
+  <text x="836" y="252" fill="#888">-- PK/FK &amp; CHECK constraints enforced</text>
+</g>
+<path d="M1027,276 L1027,304" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="1036" y="294" font-size="13" fill="#666">schema</text>
+<rect x="820" y="308" width="415" height="116" fill="none" stroke="#333"/>
+<text x="836" y="338">ethnobotany.db</text>
+<text x="1219" y="338" text-anchor="end" font-size="13" fill="#666" font-style="italic">SQLite · 8.1 MiB</text>
+<text x="836" y="368" font-size="14" fill="#555">built &amp; checked by notebooks/03_database.ipynb</text>
+<text x="836" y="392" font-size="14" fill="#555">integrity checks + 8 research Qs + geography</text>
+<path d="M747,366 L816,366" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="781" y="356" text-anchor="middle" font-size="13" fill="#666">load</text>
+<text x="820" y="446" font-size="13" fill="#666">views run on query · single portable SQLite file</text>
+<text x="820" y="466" font-size="13" fill="#666">rebuildable anytime from data/clean/ + schema.sql</text>
+<rect x="1335" y="100" width="275" height="156" fill="none" stroke="#333"/>
+<text x="1351" y="130">GitHub repository</text>
+<text x="1351" y="158" font-size="14" fill="#555">notebooks/01–03 + helpers.py</text>
+<text x="1351" y="180" font-size="14" fill="#555">schema.sql + scripts/export_hf.py</text>
+<text x="1351" y="202" font-size="14" fill="#555">data/raw/ + data/clean/ (16 CSVs)</text>
+<text x="1351" y="232" font-size="13" fill="#666" font-family="Menlo, monospace">images/ · README.md · MIT</text>
+<rect x="1335" y="282" width="275" height="142" fill="none" stroke="#333"/>
+<text x="1351" y="312">Hugging Face dataset</text>
+<text x="1351" y="340" font-size="14" fill="#555">10 typed Snappy Parquet files</text>
+<text x="1351" y="362" font-size="14" fill="#555">ethnobotany.db + schema.sql</text>
+<text x="1351" y="384" font-size="14" fill="#555">Arrow schema + FIPS verified</text>
+<text x="1351" y="408" font-size="13" fill="#666" font-family="Menlo, monospace">hf_upload/ · 10 configs</text>
+<path d="M1237,178 L1331,178" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="1284" y="168" text-anchor="middle" font-size="13" fill="#666">code &amp; CSVs</text>
+<path d="M1237,366 L1331,366" stroke="#111" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="1284" y="356" text-anchor="middle" font-size="13" fill="#666">export_hf.py</text>
+<line x1="40" y1="505" x2="1610" y2="505" stroke="#ccc"/>
+<g font-size="14">
+  <text x="40" y="538" font-weight="bold">GitHub (reproducible)</text>
+  <text x="225" y="538">notebooks 01–03, helpers.py, schema.sql, export_hf.py, and all 16 raw + clean CSVs (HTTP cache &amp; .db git-ignored)</text>
+  <text x="40" y="568" font-weight="bold">ethnobotany.db</text>
+  <text x="225" y="568">normalized SQLite database (8 tables, 11 indexes, 3 SQL views) · PK/FK &amp; CHECK verified · answers 8 research questions</text>
+  <text x="40" y="598" font-weight="bold">Hugging Face (dataset)</text>
+  <text x="225" y="598">10 Snappy Parquet files (~700 KB) + SQLite DB + schema.sql + dataset card README for SQL, Python &amp; DuckDB users</text>
+</g>
+<text x="40" y="662" font-size="13" fill="#888">Ethnobotany of USDA Culturally Significant Plants · end-to-end data pipeline &amp; publishing architecture (2026-12-07). Dotted = remote source.</text>
+</svg>

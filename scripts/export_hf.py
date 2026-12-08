@@ -1,5 +1,3 @@
-"""Export tables and views from ethnobotany.db into typed Parquet files for Hugging Face."""
-
 import shutil
 import sqlite3
 from pathlib import Path
@@ -99,6 +97,39 @@ SCHEMAS = {
 }
 
 
+def export_table(con, name, arrow_schema):
+    df = pd.read_sql_query(f"SELECT * FROM {name}", con)
+    for field in arrow_schema:
+        if pa.types.is_integer(field.type):
+            df[field.name] = df[field.name].astype("Int64")
+        elif pa.types.is_string(field.type):
+            df[field.name] = df[field.name].astype("string")
+
+    table = pa.Table.from_pandas(df, schema=arrow_schema, preserve_index=False)
+    out_file = PARQUET_DIR / f"{name}.parquet"
+    pq.write_table(table, out_file, compression="snappy")
+
+    check = pq.read_table(out_file)
+    assert check.num_rows == len(df), f"{name}: row mismatch {check.num_rows} != {len(df)}"
+    assert check.schema.equals(arrow_schema), f"{name}: schema mismatch"
+    print(f"{name:16s} {check.num_rows:>7d} rows -> {out_file.relative_to(ROOT)}")
+
+
+def verify_exports():
+    place_table = pq.read_table(PARQUET_DIR / "place.parquet")
+    place_ids = place_table.column("place_id").to_pylist()
+    assert "01013" in place_ids, "Leading-zero FIPS '01013' missing from place.parquet"
+
+    plant_table = pq.read_table(PARQUET_DIR / "plant.parquet")
+    master_col = plant_table.column("usda_master_id")
+    expected_nulls = plant_table.column("is_csp").to_pylist().count(0)
+    assert pa.types.is_int64(master_col.type), f"Unexpected type: {master_col.type}"
+    assert master_col.null_count == expected_nulls, (
+        f"Expected {expected_nulls} nulls, got {master_col.null_count}"
+    )
+    print(f"Verified place_id='01013' (string) and plant.usda_master_id (int64, {expected_nulls} nulls)")
+
+
 def export_all():
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     PARQUET_DIR.mkdir(parents=True, exist_ok=True)
@@ -106,38 +137,14 @@ def export_all():
     shutil.copy2(DB_PATH, OUT_DIR / "ethnobotany.db")
     shutil.copy2(SCHEMA_PATH, OUT_DIR / "schema.sql")
 
-    con = sqlite3.connect(f"file:{DB_PATH}?mode=ro", uri=True)
+    con = sqlite3.connect(DB_PATH)
     try:
         for name, arrow_schema in SCHEMAS.items():
-            df = pd.read_sql_query(f"SELECT * FROM {name}", con)
-            for field in arrow_schema:
-                if pa.types.is_integer(field.type):
-                    df[field.name] = df[field.name].astype("Int64")
-                elif pa.types.is_string(field.type):
-                    df[field.name] = df[field.name].astype("string")
-
-            table = pa.Table.from_pandas(df, schema=arrow_schema, preserve_index=False)
-            out_file = PARQUET_DIR / f"{name}.parquet"
-            pq.write_table(table, out_file, compression="snappy")
-
-            # Read back and verify row count and schema
-            check = pq.read_table(out_file)
-            assert check.num_rows == len(df), f"{name}: row mismatch {check.num_rows} != {len(df)}"
-            assert check.schema.equals(arrow_schema), f"{name}: schema mismatch"
-            print(f"{name:16s} {check.num_rows:>7d} rows -> {out_file.relative_to(ROOT)}")
-
-        # Spot-checks for CSV type-loss hazards
-        place_tbl = pq.read_table(PARQUET_DIR / "place.parquet")
-        place_ids = place_tbl.column("place_id").to_pylist()
-        assert "01013" in place_ids, "Leading-zero FIPS '01013' missing from place.parquet"
-
-        plant_tbl = pq.read_table(PARQUET_DIR / "plant.parquet")
-        master_col = plant_tbl.column("usda_master_id")
-        assert pa.types.is_int64(master_col.type), f"Unexpected type: {master_col.type}"
-        assert master_col.null_count == 14, f"Expected 14 nulls, got {master_col.null_count}"
-        print("Verified place_id='01013' (string) and plant.usda_master_id (int64, 14 nulls)")
+            export_table(con, name, arrow_schema)
     finally:
         con.close()
+
+    verify_exports()
 
 
 if __name__ == "__main__":

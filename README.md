@@ -4,6 +4,14 @@ Pipeline that collects, cleans, and loads ethnobotanical uses and plant distribu
 
 Published dataset on Hugging Face: https://huggingface.co/datasets/larawashington/usda-csp-ethnobotany
 
+## Pipeline
+
+![End-to-end data pipeline](images/pipeline.svg)
+
+## Data model
+
+![Relational data model](images/data_model.svg)
+
 ## Repository layout
 
 | Path | What it does |
@@ -14,8 +22,9 @@ Published dataset on Hugging Face: https://huggingface.co/datasets/larawashingto
 | `helpers.py` | Cached HTTP helpers (`cached_get`, `cached_post`) with polite delays and retries |
 | `schema.sql` | SQLite DDL: 8 tables, 11 indexes, and 3 connection views |
 | `scripts/export_hf.py` | Exports typed Parquet files and copies `ethnobotany.db` + `schema.sql` into `hf_upload/` |
+| `images/` | Pipeline and relational data model diagrams |
 
-The raw and clean CSVs in `data/raw/` and `data/clean/` are included in the repository; the HTTP scrape cache (`data/raw/cache/`), generated database (`*.db`), `hf_upload/`, and local reference folders (`archive/`, `pdfs/`, `plant-silhouettes/`) are excluded by `.gitignore`.
+The raw and clean CSVs in `data/raw/` and `data/clean/` are included in the repository; the HTTP scrape cache (`data/raw/cache/`), generated database (`*.db`), `hf_upload/`, and local reference folders (`archive/`, `docs/`, `plant-silhouettes/`) are excluded by `.gitignore`.
 
 ## How to rebuild locally
 
@@ -23,7 +32,7 @@ The raw and clean CSVs in `data/raw/` and `data/clean/` are included in the repo
    ```bash
    pip install -r requirements.txt
    ```
-2. Run the notebooks in order (`notebooks/01_collect.ipynb` → `02_clean.ipynb` → `03_database.ipynb`). Note that scraping all 9,862 NAEB detail pages in notebook 01 takes about 1.5 hours on a cold cache.
+2. Run the notebooks in order (`notebooks/01_collect.ipynb` → `02_clean.ipynb` → `03_database.ipynb`). Note that scraping all 9,862 NAEB detail pages in notebook 01 takes about 3 hours on a cold cache.
 3. Export the Hugging Face bundle (`hf_upload/`):
    ```bash
    python scripts/export_hf.py
@@ -32,7 +41,7 @@ The raw and clean CSVs in `data/raw/` and `data/clean/` are included in the repo
 ## Sources and citations
 
 - **USDA PLANTS Database** (`https://plants.usda.gov`): CSP list, plant profiles, synonyms, and state/county distribution (U.S. federal government public domain).
-- **Native American Ethnobotany Database** (`http://naeb.brit.org`): compiled by Daniel E. Moerman and hosted by the Botanical Research Institute of Texas (BRIT). Each of the 187 underlying publications is stored in the `source` table.
+- **Native American Ethnobotany Database** (`http://naeb.brit.org`): compiled by Daniel E. Moerman and hosted by the Botanical Research Institute of Texas (BRIT). Each of the 185 underlying publications is stored in the `source` table.
 
 ## Historical sources note
 

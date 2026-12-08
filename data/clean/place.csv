@@ -1865,7 +1865,7 @@ US-74,state,U.S. Minor Outlying Islands,United States,
 51035,county,Carroll,United States,US-51
 51036,county,Charles City,United States,US-51
 51037,county,Charlotte,United States,US-51
-51550,county,Chesapeake ,United States,US-51
+51550,county,Chesapeake,United States,US-51
 51041,county,Chesterfield,United States,US-51
 51043,county,Clarke,United States,US-51
 51045,county,Craig,United States,US-51
@@ -1887,7 +1887,7 @@ US-74,state,U.S. Minor Outlying Islands,United States,
 51079,county,Greene,United States,US-51
 51081,county,Greensville,United States,US-51
 51083,county,Halifax,United States,US-51
-51650,county,Hampton ,United States,US-51
+51650,county,Hampton,United States,US-51
 51085,county,Hanover,United States,US-51
 51087,county,Henrico,United States,US-51
 51089,county,Henry,United States,US-51
@@ -1909,7 +1909,7 @@ US-74,state,U.S. Minor Outlying Islands,United States,
 51121,county,Montgomery,United States,US-51
 51125,county,Nelson,United States,US-51
 51127,county,New Kent,United States,US-51
-51700,county,Newport News ,United States,US-51
+51700,county,Newport News,United States,US-51
 51131,county,Northampton,United States,US-51
 51133,county,Northumberland,United States,US-51
 51135,county,Nottoway,United States,US-51
@@ -1934,11 +1934,11 @@ US-74,state,U.S. Minor Outlying Islands,United States,
 51175,county,Southampton,United States,US-51
 51177,county,Spotsylvania,United States,US-51
 51179,county,Stafford,United States,US-51
-51800,county,Suffolk ,United States,US-51
+51800,county,Suffolk,United States,US-51
 51181,county,Surry,United States,US-51
 51183,county,Sussex,United States,US-51
 51185,county,Tazewell,United States,US-51
-51810,county,Virginia Beach ,United States,US-51
+51810,county,Virginia Beach,United States,US-51
 51187,county,Warren,United States,US-51
 51191,county,Washington,United States,US-51
 51193,county,Westmoreland,United States,US-51
@@ -3118,7 +3118,7 @@ US-74,state,U.S. Minor Outlying Islands,United States,
 13163,county,Jefferson,United States,US-13
 13023,county,Bleckley,United States,US-13
 13113,county,Fayette,United States,US-13
-24510,county,Baltimore ,United States,US-24
+24510,county,Baltimore,United States,US-24
 13161,county,Jeff Davis,United States,US-13
 13259,county,Stewart,United States,US-13
 13235,county,Pulaski,United States,US-13
