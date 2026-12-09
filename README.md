@@ -4,6 +4,8 @@ Pipeline that collects, cleans, and loads ethnobotanical uses and plant distribu
 
 Published dataset on Hugging Face: https://huggingface.co/datasets/larawashington/usda-csp-ethnobotany
 
+[![Live Visualization](https://img.shields.io/badge/Live_Site-Launch_3D_Visualization_%E2%86%92-84a96e?style=for-the-badge&labelColor=0e0d0b)](https://psam5505-javascript.github.io/CSP-viz/)
+
 ## Pipeline
 
 ![End-to-end data pipeline](images/pipeline.svg)
